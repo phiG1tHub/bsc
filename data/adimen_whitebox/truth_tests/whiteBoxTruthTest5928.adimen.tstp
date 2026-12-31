@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest5928, conjecture,
+	(?[C]: 
+		(
+			(![S,R]: 
+				(
+					(
+						~ (
+							p__d__instance(S,c__SelfConnectedObject)
+						)
+					 |
+						~ (
+							p__d__instance(S,c__Sidewalk)
+						)
+					 |
+						~ (
+							p__d__instance(R,c__Roadway)
+						)
+					 |
+						~ (
+							p__connects(C,S,R)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest7308, conjecture,
+	(?[IMPRISON,AGENT]: 
+		(
+			p__detainee(IMPRISON,AGENT)
+		)
+	)
+).
+

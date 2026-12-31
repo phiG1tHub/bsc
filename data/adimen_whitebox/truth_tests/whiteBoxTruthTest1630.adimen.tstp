@@ -1,0 +1,38 @@
+fof( whiteBoxTruthTest1630, conjecture,
+	(?[INTERVALTYPE,INTERVAL,CLASS,TIME1]: 
+		(
+			(
+				(
+					p__d__subclass(INTERVALTYPE,c__TimeInterval)
+				)
+			 &
+				(
+					p__d__instance(INTERVAL,c__TimeInterval)
+				)
+			 &
+				(
+					p__d__subclass(CLASS,c__TimeInterval)
+				)
+			 &
+				(
+					( f__TemporalCompositionFn2(INTERVAL,INTERVALTYPE) = CLASS )
+				)
+			 &
+				(
+					p__d__instance(TIME1,c__TimeInterval)
+				)
+			 &
+				(
+					p__d__instance(TIME1,CLASS)
+				)
+			 &
+				(
+					~ (
+						p__starts(TIME1,INTERVAL)
+					)
+				)
+			)
+		)
+	)
+).
+

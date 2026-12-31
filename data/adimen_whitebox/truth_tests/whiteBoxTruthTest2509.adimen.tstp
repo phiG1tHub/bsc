@@ -1,0 +1,34 @@
+fof( whiteBoxTruthTest2509, conjecture,
+	(?[DECLARE]: 
+		(
+			(![PROP,NORM]: 
+				(
+					(
+						~ (
+							p__d__instance(NORM,c__ObjectiveNorm)
+						)
+					 |
+						~ (
+							p__d__instance(PROP,c__Formula)
+						)
+					 |
+						(
+							(
+								~ (
+									p__confersNorm(DECLARE,PROP,NORM)
+								)
+							)
+						 &
+							(
+								~ (
+									p__deprivesNorm(DECLARE,PROP,NORM)
+								)
+							)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

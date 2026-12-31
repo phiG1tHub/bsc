@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest1888, conjecture,
+	(?[OBJ1,HOLE]: 
+		(
+			~ (
+				( OBJ1 = f__HoleSkinFn1(HOLE) )
+			)
+		)
+	)
+).
+

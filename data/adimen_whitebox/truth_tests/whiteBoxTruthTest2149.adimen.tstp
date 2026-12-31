@@ -1,0 +1,52 @@
+fof( whiteBoxTruthTest2149, conjecture,
+	(?[D1,O1,D2,P,T1,T2]: 
+		(
+			(
+				~ (
+					p__d__instance(O1,c__Object)
+				)
+			 |
+				~ (
+					p__d__instance(D1,c__Object)
+				)
+			 |
+				~ (
+					p__d__instance(P,c__Agent)
+				)
+			 |
+				~ (
+					p__d__instance(T1,c__Translocation)
+				)
+			 |
+				~ (
+					p__d__instance(T2,c__Translocation)
+				)
+			 |
+				~ (
+					p__origin(T1,O1)
+				)
+			 |
+				~ (
+					p__origin(T2,D1)
+				)
+			 |
+				~ (
+					p__destination(T1,D1)
+				)
+			 |
+				~ (
+					p__destination(T2,D2)
+				)
+			 |
+				~ (
+					p__experiencer(T1,P)
+				)
+			 |
+				~ (
+					p__experiencer(T2,P)
+				)
+			)
+		)
+	)
+).
+

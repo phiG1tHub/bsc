@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest0733, conjecture,
+	(?[REP,ENTITY]: 
+		(
+			(![AGENT]: 
+				(
+					(
+						~ (
+							p__d__instance(AGENT,c__Agent)
+						)
+					 |
+						~ (
+							p__representsForAgent(REP,ENTITY,AGENT)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

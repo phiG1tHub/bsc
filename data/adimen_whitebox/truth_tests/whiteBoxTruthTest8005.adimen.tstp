@@ -1,0 +1,44 @@
+fof( whiteBoxTruthTest8005, conjecture,
+	(?[O1,O2,O3,PATH,T]: 
+		(
+			(
+				(
+					p__d__instance(PATH,c__Object)
+				)
+			 &
+				(
+					p__d__instance(O3,c__Object)
+				)
+			 &
+				(
+					p__d__instance(O2,c__Object)
+				)
+			 &
+				(
+					p__d__instance(O1,c__Object)
+				)
+			 &
+				(
+					p__betweenOnPath(O1,O2,O3,PATH)
+				)
+			 &
+				(
+					p__d__instance(T,c__Transfer)
+				)
+			 &
+				(
+					p__path(T,PATH)
+				)
+			 &
+				(
+					p__origin(T,O1)
+				)
+			 &
+				(
+					p__destination(T,O3)
+				)
+			)
+		)
+	)
+).
+

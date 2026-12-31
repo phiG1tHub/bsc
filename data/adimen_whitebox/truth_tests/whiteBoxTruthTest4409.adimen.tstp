@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest4409, conjecture,
+	(?[S,SOLE]: 
+		(
+			(
+				(
+					p__d__instance(SOLE,c__ShoeSole)
+				)
+			 &
+				(
+					p__part(SOLE,S)
+				)
+			 &
+				(
+					p__attribute(SOLE,c__Flat)
+				)
+			)
+		)
+	)
+).
+

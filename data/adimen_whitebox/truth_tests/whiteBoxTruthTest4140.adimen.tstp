@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest4140, conjecture,
+	(?[PLUG]: 
+		(
+			p__d__instance(PLUG,c__Plug)
+		)
+	)
+).
+

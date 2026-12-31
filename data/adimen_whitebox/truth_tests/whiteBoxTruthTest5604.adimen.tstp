@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest5604, conjecture,
+	(?[F]: 
+		(
+			p__d__instance(F,c__NationalFlag)
+		)
+	)
+).
+

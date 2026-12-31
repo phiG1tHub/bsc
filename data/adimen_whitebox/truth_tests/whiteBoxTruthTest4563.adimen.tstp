@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest4563, conjecture,
+	(?[COMPOUND1,COMPOUND2]: 
+		(
+			(
+				~ (
+					p__d__instance(COMPOUND2,c__CompoundSubstance)
+				)
+			 |
+				~ (
+					p__d__instance(COMPOUND1,c__CompoundSubstance)
+				)
+			 |
+				~ (
+					p__conjugate(COMPOUND1,COMPOUND2)
+				)
+			)
+		)
+	)
+).
+

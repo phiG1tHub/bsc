@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest6772, conjecture,
+	(?[L]: 
+		(
+			~ (
+				p__attribute(L,c__NonFullyFormed)
+			)
+		)
+	)
+).
+

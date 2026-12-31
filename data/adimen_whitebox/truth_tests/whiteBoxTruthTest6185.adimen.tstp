@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest6185, conjecture,
+	(?[CALL]: 
+		(
+			~ (
+				p__d__instance(CALL,c__GameCall)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest7678, conjecture,
+	(?[X,ATTR,PERSON]: 
+		(
+			(
+				(
+					p__d__instance(ATTR,c__Disability)
+				)
+			 &
+				(
+					p__d__instance(PERSON,c__Human)
+				)
+			 &
+				(
+					p__attribute(PERSON,ATTR)
+				)
+			 &
+				(
+					p__inScopeOfInterest(PERSON,X)
+				)
+			)
+		)
+	)
+).
+

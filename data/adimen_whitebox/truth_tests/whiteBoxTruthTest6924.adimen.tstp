@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest6924, conjecture,
+	(?[WORK,PERSON]: 
+		(
+			~ (
+				p__hasOccupation(PERSON,WORK)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,36 @@
+fof( whiteBoxTruthTest1974, conjecture,
+	(?[REP,ORGANISM,PARENT1,PARENT2]: 
+		(
+			(
+				(
+					p__d__instance(ORGANISM,c__Organism)
+				)
+			 &
+				(
+					p__d__instance(PARENT1,c__Organism)
+				)
+			 &
+				(
+					p__d__instance(PARENT2,c__Organism)
+				)
+			 &
+				(
+					p__d__instance(REP,c__AsexualReproduction)
+				)
+			 &
+				(
+					p__result(REP,ORGANISM)
+				)
+			 &
+				(
+					p__parent(ORGANISM,PARENT1)
+				)
+			 &
+				(
+					p__parent(ORGANISM,PARENT2)
+				)
+			)
+		)
+	)
+).
+

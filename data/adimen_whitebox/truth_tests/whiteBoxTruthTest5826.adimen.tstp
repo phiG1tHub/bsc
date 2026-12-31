@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest5826, conjecture,
+	(?[X]: 
+		(
+			~ (
+				p__capability(c__RadiatingLight,c__patient,X)
+			)
+		)
+	)
+).
+

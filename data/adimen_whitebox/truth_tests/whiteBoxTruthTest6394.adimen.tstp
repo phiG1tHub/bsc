@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest6394, conjecture,
+	(?[DEPTH,AREA]: 
+		(
+			(
+				(
+					p__d__instance(DEPTH,c__LengthMeasure)
+				)
+			 &
+				(
+					p__d__instance(AREA,c__WaterArea)
+				)
+			 &
+				(
+					p__d__instance(AREA,c__SelfConnectedObject)
+				)
+			 &
+				(
+					p__waterDepth(AREA,DEPTH)
+				)
+			)
+		)
+	)
+).
+

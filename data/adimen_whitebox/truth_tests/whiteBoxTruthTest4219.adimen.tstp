@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest4219, conjecture,
+	(?[DEVICE]: 
+		(
+			~ (
+				p__d__instance(DEVICE,c__Holder)
+			)
+		)
+	)
+).
+

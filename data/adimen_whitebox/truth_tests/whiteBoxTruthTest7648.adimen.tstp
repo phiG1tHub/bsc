@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest7648, conjecture,
+	(?[POWER,DEVICE,RE]: 
+		(
+			(
+				(
+					p__d__instance(RE,c__RadiatingElectromagnetic)
+				)
+			 &
+				(
+					p__origin(RE,POWER)
+				)
+			 &
+				(
+					p__destination(RE,DEVICE)
+				)
+			)
+		)
+	)
+).
+

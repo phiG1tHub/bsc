@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest1241, conjecture,
+	(?[DIRECTION]: 
+		(
+			p__d__instance(DIRECTION,c__DirectionalAttribute)
+		)
+	)
+).
+

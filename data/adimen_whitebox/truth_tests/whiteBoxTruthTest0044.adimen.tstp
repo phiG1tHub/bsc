@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest0044, conjecture,
+	(?[PRED1,PRED2]: 
+		(
+			p__subrelation(PRED1,PRED2)
+		)
+	)
+).
+

@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest1350, conjecture,
+	(?[HEIGHT,OBJ1,OBJ2]: 
+		(
+			~ (
+				p__altitude(OBJ1,OBJ2,HEIGHT)
+			)
+		)
+	)
+).
+

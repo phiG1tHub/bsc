@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest0287, conjecture,
+	(?[COLL]: 
+		(
+			p__d__instance(COLL,c__Collection)
+		)
+	)
+).
+

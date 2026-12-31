@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest2398, conjecture,
+	(?[LIGHT]: 
+		(
+			~ (
+				p__d__instance(LIGHT,c__RadiatingLight)
+			)
+		)
+	)
+).
+

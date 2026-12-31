@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest1822, conjecture,
+	(?[OBJ1,OBJ2]: 
+		(
+			~ (
+				( f__MereologicalSumFn2(OBJ1,f__MereologicalComplementFn1(OBJ1)) = f__MereologicalComplementFn1(f__MereologicalProductFn2(OBJ2,f__MereologicalComplementFn1(OBJ2))) )
+			)
+		)
+	)
+).
+

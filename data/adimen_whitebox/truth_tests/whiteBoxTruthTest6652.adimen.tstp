@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest6652, conjecture,
+	(?[PERSON]: 
+		(
+			~ (
+				p__attribute(PERSON,c__Anger)
+			)
+		)
+	)
+).
+

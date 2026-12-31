@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest6668, conjecture,
+	(?[COLLECTION]: 
+		(
+			(
+				(
+					p__d__instance(COLLECTION,c__Object)
+				)
+			 &
+				(
+					p__attribute(COLLECTION,c__LineFormation)
+				)
+			)
+		)
+	)
+).
+

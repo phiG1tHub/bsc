@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest0515, conjecture,
+	(?[AGENT,OBJECT]: 
+		(
+			(
+				~ (
+					p__d__instance(AGENT,c__CognitiveAgent)
+				)
+			 |
+				~ (
+					p__inScopeOfInterest(AGENT,OBJECT)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,32 @@
+fof( whiteBoxTruthTest7623, conjecture,
+	(?[STEAM]: 
+		(
+			(![BOIL,WATER]: 
+				(
+					(
+						~ (
+							p__d__instance(BOIL,c__Boiling)
+						)
+					 |
+						~ (
+							p__d__instance(WATER,c__Water)
+						)
+					 |
+						~ (
+							p__patient(BOIL,WATER)
+						)
+					 |
+						~ (
+							p__result(BOIL,STEAM)
+						)
+					 |
+						~ (
+							p__attribute(STEAM,c__Gas)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

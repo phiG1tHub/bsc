@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest2643, conjecture,
+	(?[COND]: 
+		(
+			~ (
+				p__d__instance(COND,c__Condensing)
+			)
+		)
+	)
+).
+

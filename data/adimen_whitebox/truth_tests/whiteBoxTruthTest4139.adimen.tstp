@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest4139, conjecture,
+	(?[T1]: 
+		(
+			p__d__instance(T1,c__Telegraph)
+		)
+	)
+).
+

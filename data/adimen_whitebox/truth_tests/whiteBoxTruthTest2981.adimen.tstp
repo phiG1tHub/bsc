@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest2981, conjecture,
+	(?[WI]: 
+		(
+			p__d__instance(WI,c__WearableItem)
+		)
+	)
+).
+

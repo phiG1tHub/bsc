@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest4989, conjecture,
+	(?[P]: 
+		(
+			~ (
+				p__d__instance(P,c__Protein)
+			)
+		)
+	)
+).
+

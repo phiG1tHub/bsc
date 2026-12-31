@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest4610, conjecture,
+	(?[PERSON1,PERSON2]: 
+		(
+			(
+				(
+					p__d__instance(PERSON2,c__Human)
+				)
+			 &
+				(
+					p__d__instance(PERSON1,c__Human)
+				)
+			 &
+				(
+					p__neighbor(PERSON1,PERSON2)
+				)
+			)
+		)
+	)
+).
+

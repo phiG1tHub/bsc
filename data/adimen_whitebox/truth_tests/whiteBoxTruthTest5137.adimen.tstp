@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest5137, conjecture,
+	(?[L,I]: 
+		(
+			(
+				(
+					p__d__instance(I,c__Injuring)
+				)
+			 &
+				(
+					p__result(I,L)
+				)
+			)
+		)
+	)
+).
+

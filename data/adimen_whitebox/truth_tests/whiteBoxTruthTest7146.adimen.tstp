@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest7146, conjecture,
+	(?[PERSON2,ORG,PERSON1]: 
+		(
+			(
+				~ (
+					p__d__instance(PERSON2,c__Human)
+				)
+			 |
+				~ (
+					p__d__instance(PERSON1,c__Human)
+				)
+			 |
+				~ (
+					p__d__instance(ORG,c__Organization)
+				)
+			 |
+				~ (
+					p__subordinateInOrganization(ORG,PERSON1,PERSON2)
+				)
+			)
+		)
+	)
+).
+

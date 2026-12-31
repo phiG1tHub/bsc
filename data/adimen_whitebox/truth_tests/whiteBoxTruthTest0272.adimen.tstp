@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest0272, conjecture,
+	(?[PURE1]: 
+		(
+			p__d__instance(PURE1,c__PureSubstance)
+		)
+	)
+).
+

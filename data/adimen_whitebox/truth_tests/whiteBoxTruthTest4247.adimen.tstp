@@ -1,0 +1,48 @@
+fof( whiteBoxTruthTest4247, conjecture,
+	(?[BOTTLE,BOTTOM,TOP,WIDTH2,WIDTH1]: 
+		(
+			(
+				~ (
+					p__d__instance(BOTTLE,c__SelfConnectedObject)
+				)
+			 |
+				~ (
+					p__d__instance(BOTTOM,c__SelfConnectedObject)
+				)
+			 |
+				~ (
+					p__d__instance(TOP,c__SelfConnectedObject)
+				)
+			 |
+				~ (
+					p__d__instance(WIDTH1,c__LengthMeasure)
+				)
+			 |
+				~ (
+					p__d__instance(WIDTH2,c__LengthMeasure)
+				)
+			 |
+				~ (
+					p__d__instance(BOTTLE,c__Bottle)
+				)
+			 |
+				~ (
+					p__bottom(BOTTOM,BOTTLE)
+				)
+			 |
+				~ (
+					p__top(TOP,BOTTLE)
+				)
+			 |
+				~ (
+					p__width(BOTTOM,WIDTH1)
+				)
+			 |
+				~ (
+					p__width(TOP,WIDTH2)
+				)
+			)
+		)
+	)
+).
+

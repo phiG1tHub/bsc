@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest2699, conjecture,
+	(?[ALGA,WATER]: 
+		(
+			(
+				(
+					p__inhabits(ALGA,WATER)
+				)
+			 &
+				(
+					p__d__instance(WATER,c__Water)
+				)
+			)
+		)
+	)
+).
+

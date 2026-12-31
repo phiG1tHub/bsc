@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest0130, conjecture,
+	(?[ROW1,ROW2,ROW3,ROW4]: 
+		(
+			(
+				(
+					p__d__instance(ROW4,c__Attribute)
+				)
+			 &
+				(
+					p__d__instance(ROW3,c__Attribute)
+				)
+			 &
+				(
+					p__d__instance(ROW2,c__Attribute)
+				)
+			 &
+				(
+					p__d__instance(ROW1,c__Attribute)
+				)
+			 &
+				(
+					p__contraryAttribute4(ROW1,ROW2,ROW3,ROW4)
+				)
+			)
+		)
+	)
+).
+

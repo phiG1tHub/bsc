@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest5298, conjecture,
+	(?[MOUTH]: 
+		(
+			(![FACE]: 
+				(
+					(
+						~ (
+							p__d__instance(FACE,c__Face)
+						)
+					 |
+						~ (
+							p__part(MOUTH,FACE)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest6912, conjecture,
+	(?[PERSON,FIELD]: 
+		(
+			(
+				(
+					p__d__instance(FIELD,c__FieldOfStudy)
+				)
+			 &
+				(
+					p__d__instance(PERSON,c__Human)
+				)
+			 &
+				(
+					p__hasExpertise(PERSON,FIELD)
+				)
+			)
+		)
+	)
+).
+

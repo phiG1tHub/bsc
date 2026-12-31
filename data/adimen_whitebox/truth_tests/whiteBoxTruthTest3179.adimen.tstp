@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest3179, conjecture,
+	(?[PREMISES,ARGUMENT,PROPOSITION]: 
+		(
+			(
+				~ (
+					p__d__instance(PREMISES,c__Proposition)
+				)
+			 |
+				~ (
+					p__d__instance(PROPOSITION,c__Proposition)
+				)
+			 |
+				~ (
+					p__d__instance(ARGUMENT,c__Argument)
+				)
+			 |
+				~ (
+					( PREMISES = f__PremisesFn1(ARGUMENT) )
+				)
+			)
+		)
+	)
+).
+

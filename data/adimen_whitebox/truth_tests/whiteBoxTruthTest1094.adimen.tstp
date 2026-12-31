@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest1094, conjecture,
+	(?[PATH,ARC3]: 
+		(
+			(
+				(
+					p__d__instance(ARC3,c__GraphArc)
+				)
+			 &
+				(
+					p__graphPart(ARC3,PATH)
+				)
+			)
+		)
+	)
+).
+

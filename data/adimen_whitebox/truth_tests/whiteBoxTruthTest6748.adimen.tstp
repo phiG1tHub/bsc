@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest6748, conjecture,
+	(?[P]: 
+		(
+			p__d__instance(P,c__ReflexiveProcess)
+		)
+	)
+).
+

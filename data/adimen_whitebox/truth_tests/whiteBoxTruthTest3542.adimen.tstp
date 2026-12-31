@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest3542, conjecture,
+	(?[ANSWER]: 
+		(
+			(![QUESTION]: 
+				(
+					(
+						~ (
+							p__d__instance(QUESTION,c__Questioning)
+						)
+					 |
+						~ (
+							p__refers(ANSWER,QUESTION)
+						)
+					 |
+						~ (
+							p__earlier(f__WhenFn1(QUESTION),f__WhenFn1(ANSWER))
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

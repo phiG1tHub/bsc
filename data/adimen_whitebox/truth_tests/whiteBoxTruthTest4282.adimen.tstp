@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest4282, conjecture,
+	(?[POLYGON]: 
+		(
+			~ (
+				p__d__instance(POLYGON,c__Polygon)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest2716, conjecture,
+	(?[BACTERIUM,CELL2]: 
+		(
+			(
+				(
+					p__component(CELL2,BACTERIUM)
+				)
+			 &
+				(
+					p__d__instance(CELL2,c__Cell)
+				)
+			)
+		)
+	)
+).
+

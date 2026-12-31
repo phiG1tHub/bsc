@@ -1,0 +1,22 @@
+fof( whiteBoxTruthTest2883, conjecture,
+	(?[TEXT,AGENT,CONTENT]: 
+		(
+			(
+				(
+					p__subsumesContentInstance(TEXT,CONTENT)
+				)
+			 &
+				(
+					p__d__instance(CONTENT,c__Formula)
+				)
+			 &
+				(
+					~ (
+						p__believes(AGENT,CONTENT)
+					)
+				)
+			)
+		)
+	)
+).
+

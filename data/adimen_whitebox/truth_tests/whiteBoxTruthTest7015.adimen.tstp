@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest7015, conjecture,
+	(?[X,BOMB,CAR]: 
+		(
+			(
+				(
+					p__d__instance(BOMB,c__Bomb)
+				)
+			 &
+				(
+					p__d__instance(CAR,c__TransportationDevice)
+				)
+			 &
+				(
+					p__instrument(X,CAR)
+				)
+			 &
+				(
+					p__instrument(X,BOMB)
+				)
+			 &
+				(
+					p__connected(CAR,BOMB)
+				)
+			)
+		)
+	)
+).
+

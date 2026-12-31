@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest2481, conjecture,
+	(?[COMMUNICATE]: 
+		(
+			(![OBJ]: 
+				(
+					(
+						~ (
+							p__represents(COMMUNICATE,OBJ)
+						)
+					 |
+						~ (
+							p__d__instance(OBJ,c__LinguisticExpression)
+						)
+					 |
+						~ (
+							p__patient(COMMUNICATE,OBJ)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

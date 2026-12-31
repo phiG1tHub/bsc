@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest6137, conjecture,
+	(?[G,P,D]: 
+		(
+			(
+				~ (
+					p__d__instance(P,c__Proposition)
+				)
+			 |
+				~ (
+					p__d__instance(D,c__Process)
+				)
+			 |
+				~ (
+					p__d__instance(G,c__Choreographing)
+				)
+			 |
+				~ (
+					p__result(G,P)
+				)
+			 |
+				~ (
+					p__realization(D,P)
+				)
+			)
+		)
+	)
+).
+

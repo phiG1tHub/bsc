@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest4757, conjecture,
+	(?[C,P1,P2]: 
+		(
+			(
+				~ (
+					p__d__instance(P1,c__Organism)
+				)
+			 |
+				~ (
+					p__d__instance(P2,c__Organism)
+				)
+			 |
+				~ (
+					p__d__instance(C,c__FamilyBusiness)
+				)
+			 |
+				~ (
+					p__possesses(P1,C)
+				)
+			 |
+				~ (
+					p__possesses(P2,C)
+				)
+			)
+		)
+	)
+).
+

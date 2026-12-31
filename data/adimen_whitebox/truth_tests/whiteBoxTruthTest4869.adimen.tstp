@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest4869, conjecture,
+	(?[Agent,Obj,Money]: 
+		(
+			(
+				~ (
+					p__d__instance(Agent,c__Agent)
+				)
+			 |
+				~ (
+					p__d__instance(Money,c__CurrencyMeasure)
+				)
+			 |
+				~ (
+					p__d__instance(Obj,c__Physical)
+				)
+			 |
+				~ (
+					p__price(Obj,Money,Agent)
+				)
+			)
+		)
+	)
+).
+

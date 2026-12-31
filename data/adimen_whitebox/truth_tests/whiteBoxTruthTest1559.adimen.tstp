@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest1559, conjecture,
+	(?[INTERVAL]: 
+		(
+			p__finishes(f__ImmediatePastFn1(INTERVAL),f__PastFn1(INTERVAL))
+		)
+	)
+).
+

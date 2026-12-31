@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest4293, conjecture,
+	(?[T,A]: 
+		(
+			(
+				(
+					p__d__instance(A,c__RightAngle)
+				)
+			 &
+				(
+					p__angleOfFigure(A,T)
+				)
+			)
+		)
+	)
+).
+

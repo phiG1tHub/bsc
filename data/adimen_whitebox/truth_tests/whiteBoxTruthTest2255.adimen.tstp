@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest2255, conjecture,
+	(?[TRANS,AMOUNT]: 
+		(
+			(
+				~ (
+					p__d__instance(AMOUNT,c__CurrencyMeasure)
+				)
+			 |
+				~ (
+					p__d__instance(TRANS,c__FinancialTransaction)
+				)
+			 |
+				~ (
+					p__transactionAmount(TRANS,AMOUNT)
+				)
+			)
+		)
+	)
+).
+

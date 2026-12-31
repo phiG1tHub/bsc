@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest2599, conjecture,
+	(?[TACTILE]: 
+		(
+			~ (
+				p__d__instance(TACTILE,c__TactilePerception)
+			)
+		)
+	)
+).
+

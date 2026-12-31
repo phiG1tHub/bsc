@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest1118, conjecture,
+	(?[NUMBER,PATH]: 
+		(
+			~ (
+				p__pathLength(PATH,NUMBER)
+			)
+		)
+	)
+).
+

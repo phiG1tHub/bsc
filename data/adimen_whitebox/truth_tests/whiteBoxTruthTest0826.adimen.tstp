@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest0826, conjecture,
+	(?[NUMBER,INT]: 
+		(
+			(
+				~ (
+					p__d__instance(NUMBER,c__RealNumber)
+				)
+			 |
+				~ (
+					p__d__instance(INT,c__Integer)
+				)
+			 |
+				~ (
+					( f__CeilingFn1(NUMBER) = INT )
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest2663, conjecture,
+	(?[BED,HOLE]: 
+		(
+			( f__HoleHostFn1(HOLE) = BED )
+		)
+	)
+).
+

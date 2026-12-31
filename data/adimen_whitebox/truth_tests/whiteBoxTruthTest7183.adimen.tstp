@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest7183, conjecture,
+	(?[A,H]: 
+		(
+			~ (
+				p__aunt(A,H)
+			)
+		)
+	)
+).
+

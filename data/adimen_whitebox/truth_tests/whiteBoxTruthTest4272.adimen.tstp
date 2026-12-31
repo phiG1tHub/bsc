@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest4272, conjecture,
+	(?[LINE,CIRCLE]: 
+		(
+			~ (
+				p__tangent(LINE,CIRCLE)
+			)
+		)
+	)
+).
+

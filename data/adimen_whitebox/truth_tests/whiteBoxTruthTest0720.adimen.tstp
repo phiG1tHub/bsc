@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest0720, conjecture,
+	(?[OBJ1,OBJ2]: 
+		(
+			~ (
+				p__penetrates(OBJ1,OBJ2)
+			)
+		)
+	)
+).
+

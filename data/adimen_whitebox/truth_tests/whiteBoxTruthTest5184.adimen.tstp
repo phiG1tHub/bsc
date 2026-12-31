@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest5184, conjecture,
+	(?[S]: 
+		(
+			~ (
+				p__d__instance(S,c__NervousSystem)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest4103, conjecture,
+	(?[FLEET]: 
+		(
+			p__d__instance(FLEET,c__Fleet)
+		)
+	)
+).
+

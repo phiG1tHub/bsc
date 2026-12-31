@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest2423, conjecture,
+	(?[WET]: 
+		(
+			~ (
+				p__d__instance(WET,c__Wetting)
+			)
+		)
+	)
+).
+

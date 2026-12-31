@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest4320, conjecture,
+	(?[C,R]: 
+		(
+			~ (
+				( f__RadiusFn1(C) = R )
+			)
+		)
+	)
+).
+

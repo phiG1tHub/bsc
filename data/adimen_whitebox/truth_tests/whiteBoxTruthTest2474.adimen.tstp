@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest2474, conjecture,
+	(?[AGENT,EXPRESS,STATE]: 
+		(
+			(
+				(
+					p__d__instance(STATE,c__StateOfMind)
+				)
+			 &
+				(
+					p__attribute(AGENT,STATE)
+				)
+			 &
+				(
+					p__represents(EXPRESS,STATE)
+				)
+			)
+		)
+	)
+).
+

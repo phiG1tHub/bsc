@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest6519, conjecture,
+	(?[CONDUCT,MUSIC]: 
+		(
+			(
+				(
+					p__d__instance(MUSIC,c__MusicalPerformance)
+				)
+			 &
+				(
+					p__subProcess(CONDUCT,MUSIC)
+				)
+			)
+		)
+	)
+).
+

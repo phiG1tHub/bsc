@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest6838, conjecture,
+	(?[P]: 
+		(
+			~ (
+				p__hasSkill(c__Carpentry,P)
+			)
+		)
+	)
+).
+

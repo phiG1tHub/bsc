@@ -1,0 +1,17 @@
+{
+  "extends": "symbol_similarity_adimen_1000_queues.json",
+  "runner": {
+    "experiment_label": "adimen-1000-model2vec-symbol-fifo-shortest-guided-1-5-5",
+    "jobs" : 1
+  },
+  "agent": {
+    "options": {
+      "clause_heuristic": "model2vec_symbol",
+      "embedding_model": "sentence-transformers/all-mpnet-base-v2",
+      "embedding_device": "cpu",
+      "embedding_batch_size": 64,
+      "model2vec_pca_dims": 256,
+      "model2vec_symbol_weight": 0.75
+    }
+  }
+}

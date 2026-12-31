@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest2852, conjecture,
+	(?[PHRASE1]: 
+		(
+			~ (
+				p__d__instance(PHRASE1,c__NounPhrase)
+			)
+		)
+	)
+).
+

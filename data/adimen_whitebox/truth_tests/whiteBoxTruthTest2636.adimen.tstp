@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest2636, conjecture,
+	(?[MELT]: 
+		(
+			p__d__instance(MELT,c__Melting)
+		)
+	)
+).
+

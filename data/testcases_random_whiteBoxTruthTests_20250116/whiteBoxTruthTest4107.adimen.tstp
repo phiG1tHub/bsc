@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest4107, conjecture,
+	(?[AGENT,FLEET]: 
+		(
+			p__possesses(AGENT,FLEET)
+		)
+	)
+).
+

@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest1838, conjecture,
+	(?[HOLE,OBJ2]: 
+		(
+			(
+				(
+					~ (
+						p__overlapsSpatially(HOLE,OBJ2)
+					)
+				)
+			 &
+				(
+					~ (
+						p__hole(HOLE,OBJ2)
+					)
+				)
+			)
+		)
+	)
+).
+

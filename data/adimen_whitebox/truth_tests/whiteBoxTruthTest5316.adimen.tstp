@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest5316, conjecture,
+	(?[S]: 
+		(
+			(![V,H]: 
+				(
+					(
+						~ (
+							p__d__instance(V,c__Vertebrate)
+						)
+					 |
+						~ (
+							p__d__instance(H,c__Head)
+						)
+					 |
+						~ (
+							p__part(H,V)
+						)
+					 |
+						~ (
+							p__part(S,H)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

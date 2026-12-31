@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest2393, conjecture,
+	(?[COMBUSTION]: 
+		(
+			~ (
+				p__d__instance(COMBUSTION,c__Combustion)
+			)
+		)
+	)
+).
+

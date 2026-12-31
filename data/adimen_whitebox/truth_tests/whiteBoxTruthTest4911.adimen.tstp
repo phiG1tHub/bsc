@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest4911, conjecture,
+	(?[DISTRICT,CITY]: 
+		(
+			p__geopoliticalSubdivision(DISTRICT,CITY)
+		)
+	)
+).
+

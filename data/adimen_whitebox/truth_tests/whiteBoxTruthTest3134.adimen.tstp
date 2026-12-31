@@ -1,0 +1,36 @@
+fof( whiteBoxTruthTest3134, conjecture,
+	(?[ORG]: 
+		(
+			(![PURP]: 
+				(
+					(
+						~ (
+							p__d__instance(PURP,c__Formula)
+						)
+					 |
+						(?[MEMBER]: 
+							(
+								(
+									(
+										p__d__instance(MEMBER,c__SelfConnectedObject)
+									)
+								 &
+									(
+										p__member(MEMBER,ORG)
+									)
+								 &
+									(
+										~ (
+											p__hasPurpose(MEMBER,PURP)
+										)
+									)
+								)
+							)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest7043, conjecture,
+	(?[N]: 
+		(
+			p__lessThan(N,c__3)
+		)
+	)
+).
+

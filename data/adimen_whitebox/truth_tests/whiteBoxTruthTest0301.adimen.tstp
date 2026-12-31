@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest0301, conjecture,
+	(?[COLL1,MEMBER]: 
+		(
+			(
+				~ (
+					p__d__instance(MEMBER,c__SelfConnectedObject)
+				)
+			 |
+				~ (
+					p__member(MEMBER,COLL1)
+				)
+			)
+		)
+	)
+).
+

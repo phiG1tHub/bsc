@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest6824, conjecture,
+	(?[W,H]: 
+		(
+			~ (
+				p__wife(W,H)
+			)
+		)
+	)
+).
+

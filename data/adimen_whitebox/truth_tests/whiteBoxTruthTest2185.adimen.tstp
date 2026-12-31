@@ -1,0 +1,32 @@
+fof( whiteBoxTruthTest2185, conjecture,
+	(?[T,O,D,P]: 
+		(
+			(
+				(
+					p__d__instance(O,c__Object)
+				)
+			 &
+				(
+					p__d__instance(D,c__Object)
+				)
+			 &
+				(
+					p__d__instance(P,c__Object)
+				)
+			 &
+				(
+					p__path(T,P)
+				)
+			 &
+				(
+					p__origin(T,O)
+				)
+			 &
+				(
+					p__destination(T,D)
+				)
+			)
+		)
+	)
+).
+

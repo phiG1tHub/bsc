@@ -1,0 +1,12 @@
+fof( whiteBoxTruthTest1657, conjecture,
+	(?[OBJ1,OBJ2]: 
+		(
+			(
+				p__meetsSpatially(OBJ1,OBJ2)
+			 |
+				p__overlapsSpatially(OBJ1,OBJ2)
+			)
+		)
+	)
+).
+

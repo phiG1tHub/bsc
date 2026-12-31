@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest5899, conjecture,
+	(?[PAPER,REPORT]: 
+		(
+			(
+				(
+					p__d__instance(REPORT,c__Report)
+				)
+			 &
+				(
+					p__subsumesContentInstance(PAPER,REPORT)
+				)
+			)
+		)
+	)
+).
+

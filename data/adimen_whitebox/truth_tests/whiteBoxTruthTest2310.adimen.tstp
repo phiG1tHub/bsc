@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest2310, conjecture,
+	(?[AGENT,OBJ,KEEP]: 
+		(
+			(
+				(
+					p__d__instance(AGENT,c__Agent)
+				)
+			 &
+				(
+					p__d__instance(KEEP,c__Keeping)
+				)
+			 &
+				(
+					p__agent(KEEP,AGENT)
+				)
+			 &
+				(
+					p__patient(KEEP,OBJ)
+				)
+			)
+		)
+	)
+).
+

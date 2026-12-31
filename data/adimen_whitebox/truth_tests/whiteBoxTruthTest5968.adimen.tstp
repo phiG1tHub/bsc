@@ -1,0 +1,46 @@
+fof( whiteBoxTruthTest5968, conjecture,
+	(?[X]: 
+		(
+			(![ROOM,WALL,DOOR]: 
+				(
+					(
+						~ (
+							p__d__instance(ROOM,c__Object)
+						)
+					 |
+						~ (
+							p__attribute(ROOM,c__AdjoiningRoom)
+						)
+					 |
+						( ROOM = X )
+					 |
+						~ (
+							p__orientation(X,ROOM,c__Adjacent)
+						)
+					 |
+						~ (
+							p__d__instance(WALL,c__Wall)
+						)
+					 |
+						~ (
+							p__part(WALL,ROOM)
+						)
+					 |
+						~ (
+							p__part(WALL,X)
+						)
+					 |
+						~ (
+							p__d__instance(DOOR,c__Door)
+						)
+					 |
+						~ (
+							p__part(DOOR,WALL)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

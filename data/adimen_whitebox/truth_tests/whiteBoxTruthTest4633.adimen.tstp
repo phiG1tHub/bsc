@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest4633, conjecture,
+	(?[ROAD,CITY,COUNTRY,PLACE,AGENT]: 
+		(
+			( f__StreetAddressFn4(PLACE,ROAD,CITY,COUNTRY) = AGENT )
+		)
+	)
+).
+

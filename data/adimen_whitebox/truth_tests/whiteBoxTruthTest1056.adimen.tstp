@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest1056, conjecture,
+	(?[PART]: 
+		(
+			(![GRAPH]: 
+				(
+					(
+						~ (
+							p__d__instance(GRAPH,c__Graph)
+						)
+					 |
+						~ (
+							p__graphPart(PART,GRAPH)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

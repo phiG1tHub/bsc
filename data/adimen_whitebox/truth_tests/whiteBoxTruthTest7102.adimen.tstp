@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest7102, conjecture,
+	(?[X]: 
+		(
+			(![EV]: 
+				(
+					(
+						~ (
+							p__agent(EV,X)
+						)
+					 |
+						~ (
+							p__d__instance(EV,c__PoliticalProcess)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

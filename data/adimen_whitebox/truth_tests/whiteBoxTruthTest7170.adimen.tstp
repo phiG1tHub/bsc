@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest7170, conjecture,
+	(?[AGENT,AGENTEND]: 
+		(
+			( AGENTEND = f__EndFn1(f__WhenFn1(AGENT)) )
+		)
+	)
+).
+

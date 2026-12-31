@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest2186, conjecture,
+	(?[DROP,FINISH,START]: 
+		(
+			(
+				(
+					p__d__instance(START,c__Object)
+				)
+			 &
+				(
+					p__d__instance(FINISH,c__Object)
+				)
+			 &
+				(
+					p__d__instance(DROP,c__Falling)
+				)
+			 &
+				(
+					p__origin(DROP,START)
+				)
+			 &
+				(
+					p__destination(DROP,FINISH)
+				)
+			)
+		)
+	)
+).
+

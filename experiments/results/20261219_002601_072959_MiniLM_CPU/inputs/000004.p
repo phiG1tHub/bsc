@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest0035, conjecture,
+	(?[PRED1,PRED2,NUMBER]: 
+		(
+			(
+				(
+					p__d__instance(PRED2,c__Relation)
+				)
+			 &
+				(
+					p__d__instance(PRED1,c__Relation)
+				)
+			 &
+				(
+					p__d__instance(NUMBER,c__PositiveInteger)
+				)
+			 &
+				(
+					p__subrelation(PRED1,PRED2)
+				)
+			 &
+				(
+					p__valence(PRED1,NUMBER)
+				)
+			)
+		)
+	)
+).
+include('../../symbol_meaning_proof_guidance/similarity_for_conjecture/adimen.sumo.tstp').

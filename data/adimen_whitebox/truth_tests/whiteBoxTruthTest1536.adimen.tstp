@@ -1,0 +1,36 @@
+fof( whiteBoxTruthTest1536, conjecture,
+	(?[POINT1,INTERVAL,POINT2]: 
+		(
+			(
+				(
+					p__d__instance(POINT1,c__TimePoint)
+				)
+			 &
+				(
+					p__d__instance(POINT2,c__TimePoint)
+				)
+			 &
+				(
+					~ (
+						( POINT1 = c__NegativeInfinity )
+					)
+				)
+			 &
+				(
+					~ (
+						( POINT2 = c__PositiveInfinity )
+					)
+				)
+			 &
+				(
+					p__d__instance(INTERVAL,c__TimeInterval)
+				)
+			 &
+				(
+					( f__TimeIntervalFn2(POINT1,POINT2) = INTERVAL )
+				)
+			)
+		)
+	)
+).
+

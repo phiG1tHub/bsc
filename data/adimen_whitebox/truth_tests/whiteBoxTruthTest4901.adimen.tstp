@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest4901, conjecture,
+	(?[AREA,QUANTITY2,QUANTITY1,POPULATION]: 
+		(
+			(
+				(
+					p__d__instance(POPULATION,c__Number)
+				)
+			 &
+				(
+					( POPULATION = f__CardinalityFn1(f__ResidentFn1(AREA)) )
+				)
+			 &
+				(
+					( QUANTITY2 = f__DivisionFn2(QUANTITY1,POPULATION) )
+				)
+			)
+		)
+	)
+).
+

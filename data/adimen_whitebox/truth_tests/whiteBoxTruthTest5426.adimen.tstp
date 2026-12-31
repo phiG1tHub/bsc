@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest5426, conjecture,
+	(?[O]: 
+		(
+			~ (
+				p__d__subclass(O,c__OrganicObject)
+			)
+		)
+	)
+).
+

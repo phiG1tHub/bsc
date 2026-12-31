@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest4238, conjecture,
+	(?[STUFF]: 
+		(
+			~ (
+				p__attribute(STUFF,c__Fluid)
+			)
+		)
+	)
+).
+

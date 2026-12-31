@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest7579, conjecture,
+	(?[ROOM]: 
+		(
+			~ (
+				p__attribute(ROOM,c__CommunalAttribute)
+			)
+		)
+	)
+).
+

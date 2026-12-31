@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest5703, conjecture,
+	(?[ATTR,PROP,AGENT,AGREEMENT]: 
+		(
+			(
+				~ (
+					p__d__instance(AGENT,c__CognitiveAgent)
+				)
+			 |
+				~ (
+					p__d__instance(AGREEMENT,c__Agreement)
+				)
+			 |
+				~ (
+					p__d__instance(ATTR,c__DeonticAttribute)
+				)
+			 |
+				~ (
+					p__d__instance(PROP,c__Proposition)
+				)
+			 |
+				~ (
+					p__agreementClause(PROP,ATTR,AGREEMENT,AGENT)
+				)
+			)
+		)
+	)
+).
+

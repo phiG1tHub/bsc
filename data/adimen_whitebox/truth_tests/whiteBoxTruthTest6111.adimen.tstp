@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest6111, conjecture,
+	(?[SERMON,SERVICE]: 
+		(
+			(
+				(
+					p__d__instance(SERVICE,c__ReligiousService)
+				)
+			 &
+				(
+					p__subProcess(SERMON,SERVICE)
+				)
+			)
+		)
+	)
+).
+

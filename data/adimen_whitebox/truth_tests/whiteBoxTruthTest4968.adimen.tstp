@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest4968, conjecture,
+	(?[MANAGE]: 
+		(
+			~ (
+				p__d__instance(MANAGE,c__Managing)
+			)
+		)
+	)
+).
+

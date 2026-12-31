@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest2441, conjecture,
+	(?[PUB]: 
+		(
+			~ (
+				p__d__instance(PUB,c__Publication)
+			)
+		)
+	)
+).
+

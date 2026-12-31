@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest5829, conjecture,
+	(?[LABEL]: 
+		(
+			~ (
+				p__d__instance(LABEL,c__Label)
+			)
+		)
+	)
+).
+

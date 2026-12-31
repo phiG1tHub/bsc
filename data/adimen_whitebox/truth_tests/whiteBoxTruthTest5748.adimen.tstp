@@ -1,0 +1,38 @@
+fof( whiteBoxTruthTest5748, conjecture,
+	(?[T]: 
+		(
+			(![N1,N2]: 
+				(
+					(
+						~ (
+							p__d__instance(N1,c__CognitiveAgent)
+						)
+					 |
+						~ (
+							p__d__instance(N2,c__CognitiveAgent)
+						)
+					 |
+						~ (
+							p__partyToAgreement(N1,T)
+						)
+					 |
+						~ (
+							p__partyToAgreement(N2,T)
+						)
+					 |
+						~ (
+							p__d__instance(N1,c__Nation)
+						)
+					 |
+						~ (
+							p__d__instance(N2,c__Nation)
+						)
+					 |
+						( N1 = N2 )
+					)
+				)
+			)
+		)
+	)
+).
+

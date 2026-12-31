@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest7791, conjecture,
+	(?[X]: 
+		(
+			(![TEL]: 
+				(
+					(
+						~ (
+							p__d__instance(TEL,c__TelephoneCommunication)
+						)
+					 |
+						~ (
+							p__patient(TEL,X)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

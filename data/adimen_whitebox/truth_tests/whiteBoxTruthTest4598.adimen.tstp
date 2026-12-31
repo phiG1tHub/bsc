@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest4598, conjecture,
+	(?[ANIMAL,KICK]: 
+		(
+			(
+				(
+					p__d__instance(ANIMAL,c__Agent)
+				)
+			 &
+				(
+					p__d__instance(KICK,c__Kicking)
+				)
+			 &
+				(
+					p__agent(KICK,ANIMAL)
+				)
+			)
+		)
+	)
+).
+

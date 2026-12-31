@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest7751, conjecture,
+	(?[X]: 
+		(
+			(![WALL]: 
+				(
+					(
+						~ (
+							p__d__instance(WALL,c__Wall)
+						)
+					 |
+						~ (
+							p__part(WALL,X)
+						)
+					 |
+						~ (
+							p__attribute(WALL,c__Transparent)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

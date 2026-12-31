@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest1367, conjecture,
+	(?[OBJ1,OBJ2,DEPTH,BOTTOM]: 
+		(
+			(
+				(
+					p__d__instance(BOTTOM,c__SelfConnectedObject)
+				)
+			 &
+				(
+					p__bottom(BOTTOM,OBJ1)
+				)
+			 &
+				(
+					p__distance(BOTTOM,OBJ2,DEPTH)
+				)
+			)
+		)
+	)
+).
+

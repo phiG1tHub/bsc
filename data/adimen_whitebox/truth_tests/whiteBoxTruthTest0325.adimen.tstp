@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest0325, conjecture,
+	(?[PROC,LANG]: 
+		(
+			p__instrument(PROC,LANG)
+		)
+	)
+).
+

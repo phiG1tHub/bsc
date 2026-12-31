@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest7845, conjecture,
+	(?[ATOM]: 
+		(
+			~ (
+				p__measure(ATOM,f__MeasureFn2(c__227,c__Amu))
+			)
+		)
+	)
+).
+

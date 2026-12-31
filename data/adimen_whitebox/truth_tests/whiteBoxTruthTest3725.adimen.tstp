@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest3725, conjecture,
+	(?[ATTRIBUTE,DEVICE]: 
+		(
+			(
+				~ (
+					p__d__instance(DEVICE,c__Object)
+				)
+			 |
+				~ (
+					p__attribute(DEVICE,ATTRIBUTE)
+				)
+			 |
+				~ (
+					p__d__instance(ATTRIBUTE,c__DeviceAttribute)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest3242, conjecture,
+	(?[OBJ1,OBJ2]: 
+		(
+			(
+				(
+					p__d__instance(OBJ2,c__Object)
+				)
+			 &
+				(
+					p__d__instance(OBJ1,c__Object)
+				)
+			 &
+				(
+					p__orientation(OBJ1,OBJ2,c__Adjacent)
+				)
+			)
+		)
+	)
+).
+

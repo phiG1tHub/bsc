@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest6127, conjecture,
+	(?[PROC,MEMBER,SUB]: 
+		(
+			(
+				(
+					p__d__instance(SUB,c__DramaticActing)
+				)
+			 &
+				(
+					p__agent(SUB,MEMBER)
+				)
+			 &
+				(
+					p__subProcess(SUB,PROC)
+				)
+			)
+		)
+	)
+).
+

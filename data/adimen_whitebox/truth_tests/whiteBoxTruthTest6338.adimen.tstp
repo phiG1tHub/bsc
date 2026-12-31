@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest6338, conjecture,
+	(?[REGION]: 
+		(
+			~ (
+				p__d__instance(REGION,c__AtmosphericRegion)
+			)
+		)
+	)
+).
+

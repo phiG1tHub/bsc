@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest5066, conjecture,
+	(?[ICE,NUMBER]: 
+		(
+			(
+				(
+					p__d__instance(NUMBER,c__RealNumber)
+				)
+			 &
+				(
+					p__d__instance(ICE,c__Ice)
+				)
+			 &
+				(
+					p__measure(ICE,f__MeasureFn2(NUMBER,c__CelsiusDegree))
+				)
+			)
+		)
+	)
+).
+

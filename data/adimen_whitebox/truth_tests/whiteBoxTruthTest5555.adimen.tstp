@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest5555, conjecture,
+	(?[HG]: 
+		(
+			~ (
+				p__d__instance(HG,c__HandGesture)
+			)
+		)
+	)
+).
+

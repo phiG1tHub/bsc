@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest6465, conjecture,
+	(?[Mineral]: 
+		(
+			p__d__instance(Mineral,c__Mineral)
+		)
+	)
+).
+

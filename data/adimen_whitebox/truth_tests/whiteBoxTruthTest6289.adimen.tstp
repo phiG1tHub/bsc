@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest6289, conjecture,
+	(?[TIME,MONEY,ORG,PERSON]: 
+		(
+			(
+				~ (
+					p__d__instance(MONEY,c__CurrencyMeasure)
+				)
+			 |
+				~ (
+					p__d__instance(TIME,c__TimeDuration)
+				)
+			 |
+				~ (
+					p__d__instance(PERSON,c__Human)
+				)
+			 |
+				~ (
+					p__d__instance(ORG,c__Organization)
+				)
+			 |
+				~ (
+					p__monetaryWage(ORG,PERSON,TIME,MONEY)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest2086, conjecture,
+	(?[EVENT,OBJ]: 
+		(
+			~ (
+				p__changesLocation(EVENT,OBJ)
+			)
+		)
+	)
+).
+

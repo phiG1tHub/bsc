@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest4541, conjecture,
+	(?[H]: 
+		(
+			p__attribute(H,c__Goiter)
+		)
+	)
+).
+

@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest5995, conjecture,
+	(?[F,C]: 
+		(
+			(
+				(
+					p__d__instance(C,c__Chimney)
+				)
+			 &
+				(
+					p__connected(F,C)
+				)
+			)
+		)
+	)
+).
+

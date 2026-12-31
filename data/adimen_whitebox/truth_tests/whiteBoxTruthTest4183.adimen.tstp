@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest4183, conjecture,
+	(?[X]: 
+		(
+			~ (
+				p__d__instance(X,c__FourPosterBed)
+			)
+		)
+	)
+).
+

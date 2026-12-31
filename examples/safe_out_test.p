@@ -1,0 +1,1 @@
+cnf(c_1,plain, (p('a)b')),unknown).

@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest1573, conjecture,
+	(?[YEAR1]: 
+		(
+			p__d__instance(YEAR1,c__Year)
+		)
+	)
+).
+

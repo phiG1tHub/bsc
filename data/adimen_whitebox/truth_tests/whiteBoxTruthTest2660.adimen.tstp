@@ -1,0 +1,36 @@
+fof( whiteBoxTruthTest2660, conjecture,
+	(?[AREA]: 
+		(
+			(![BED,HOLE,WATER]: 
+				(
+					(
+						~ (
+							p__d__instance(HOLE,c__Hole)
+						)
+					 |
+						~ (
+							p__d__instance(BED,c__Object)
+						)
+					 |
+						~ (
+							( f__HoleHostFn1(HOLE) = BED )
+						)
+					 |
+						~ (
+							p__d__instance(WATER,c__Water)
+						)
+					 |
+						~ (
+							p__properlyFills(WATER,HOLE)
+						)
+					 |
+						~ (
+							( f__MereologicalSumFn2(BED,WATER) = AREA )
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

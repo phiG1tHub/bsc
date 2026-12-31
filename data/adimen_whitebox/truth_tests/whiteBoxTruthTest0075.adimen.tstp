@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest0075, conjecture,
+	(?[REL2]: 
+		(
+			~ (
+				p__d__instance(REL2,c__QuintaryRelation)
+			)
+		)
+	)
+).
+

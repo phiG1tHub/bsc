@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest5762, conjecture,
+	(?[SUPPOSE,SENTENCE]: 
+		(
+			(
+				(
+					p__d__instance(SUPPOSE,c__Supposing)
+				)
+			 &
+				(
+					p__result(SUPPOSE,SENTENCE)
+				)
+			 &
+				(
+					p__d__instance(SENTENCE,c__Sentence)
+				)
+			)
+		)
+	)
+).
+

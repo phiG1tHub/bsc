@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest4098, conjecture,
+	(?[AGENT,FLEET,NUM]: 
+		(
+			(
+				(
+					p__d__instance(NUM,c__Integer)
+				)
+			 &
+				(
+					p__d__instance(AGENT,c__Agent)
+				)
+			 &
+				(
+					p__d__instance(FLEET,c__Fleet)
+				)
+			 &
+				(
+					p__fleetSize(AGENT,NUM)
+				)
+			 &
+				(
+					p__possesses(AGENT,FLEET)
+				)
+			)
+		)
+	)
+).
+

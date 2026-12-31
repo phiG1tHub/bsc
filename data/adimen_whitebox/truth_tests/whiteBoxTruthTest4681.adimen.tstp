@@ -1,0 +1,30 @@
+fof( whiteBoxTruthTest4681, conjecture,
+	(?[BUILDING,UNIT1,UNIT2]: 
+		(
+			(
+				(
+					p__d__instance(UNIT1,c__ApartmentUnit)
+				)
+			 &
+				(
+					p__d__instance(UNIT2,c__ApartmentUnit)
+				)
+			 &
+				(
+					p__part(UNIT1,BUILDING)
+				)
+			 &
+				(
+					p__part(UNIT2,BUILDING)
+				)
+			 &
+				(
+					~ (
+						( UNIT1 = UNIT2 )
+					)
+				)
+			)
+		)
+	)
+).
+

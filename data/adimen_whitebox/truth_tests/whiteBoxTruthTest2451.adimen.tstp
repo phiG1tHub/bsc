@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest2451, conjecture,
+	(?[INTERACTION]: 
+		(
+			p__d__instance(INTERACTION,c__SocialInteraction)
+		)
+	)
+).
+

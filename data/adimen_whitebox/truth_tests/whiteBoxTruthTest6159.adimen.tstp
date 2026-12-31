@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest6159, conjecture,
+	(?[P,J]: 
+		(
+			(
+				(
+					p__d__instance(J,c__JudicialProcess)
+				)
+			 &
+				(
+					p__subProcess(P,J)
+				)
+			)
+		)
+	)
+).
+

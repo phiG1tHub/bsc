@@ -1,0 +1,62 @@
+name: CI
+
+on:
+  push:
+    branches: [ "main" ]
+  pull_request:
+    branches: [ "main" ]
+  workflow_dispatch:
+
+jobs:
+  build:
+    if: github.event_name != 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+    - uses: actions/checkout@v4
+    - uses: astral-sh/setup-uv@v6
+    - name: Download iProver and Vampire clausifier
+      run: bash .github/scripts/download-iprover.sh
+    - name: Run baseline smoke test
+      run: |
+        export IPROVEROPT="$RUNNER_TEMP/iprover-build/iproveropt"
+        uv run --no-dev python -m unittest -v tests.integration.test_baseline_smoke
+  image:
+    if: github.event_name != 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    steps:
+    - uses: actions/checkout@v4
+    - name: Build devcontainer image
+      run: docker build . --file .devcontainer/Dockerfile --build-arg UV_BASE=base --tag clause-selection-devcontainer:ci
+    - name: Download iProver and Vampire clausifier
+      run: bash .github/scripts/download-iprover.sh
+    - name: Run baseline smoke test in image
+      run: |
+        docker run --rm \
+          --volume "$GITHUB_WORKSPACE:/workspace" \
+          --volume "$RUNNER_TEMP/iprover-build:/opt/iprover:ro" \
+          --workdir /workspace \
+          clause-selection-devcontainer:ci \
+          bash -euo pipefail -c '
+            export IPROVEROPT=/opt/iprover/iproveropt
+            test -x /opt/iprover/VClausifier/vclausify_rel
+            uv run --no-dev python -m unittest -v tests.integration.test_baseline_smoke
+          '
+  source-image:
+    if: github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    steps:
+    - uses: actions/checkout@v4
+    - name: Build devcontainer image with iProver
+      run: docker build . --file .devcontainer/Dockerfile --tag clause-selection-devcontainer:source
+    - name: Run baseline smoke test in image
+      run: |
+        docker run --rm \
+          --volume "$GITHUB_WORKSPACE:/workspace" \
+          --workdir /workspace \
+          clause-selection-devcontainer:source \
+          bash -euo pipefail -c '
+            test -x "$IPROVEROPT"
+            test -x /opt/iprover/VClausifier/vclausify_rel
+            uv run --no-dev python -m unittest -v tests.integration.test_baseline_smoke
+          '

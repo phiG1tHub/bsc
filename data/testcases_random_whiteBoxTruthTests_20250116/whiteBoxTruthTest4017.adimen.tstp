@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest4017, conjecture,
+	(?[PAINT]: 
+		(
+			p__capability(c__Coloring,c__instrument,PAINT)
+		)
+	)
+).
+

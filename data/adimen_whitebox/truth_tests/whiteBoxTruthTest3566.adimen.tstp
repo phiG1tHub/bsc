@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest3566, conjecture,
+	(?[O,Y]: 
+		(
+			~ (
+				p__yearOfFounding(O,Y)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest1324, conjecture,
+	(?[POINT]: 
+		(
+			~ (
+				p__d__instance(POINT,c__GeometricPoint)
+			)
+		)
+	)
+).
+

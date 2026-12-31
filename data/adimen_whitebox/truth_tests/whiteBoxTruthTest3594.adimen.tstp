@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest3594, conjecture,
+	(?[PROJECTILE]: 
+		(
+			~ (
+				p__capability(c__Shooting,c__patient,PROJECTILE)
+			)
+		)
+	)
+).
+

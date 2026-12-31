@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest3836, conjecture,
+	(?[RE]: 
+		(
+			~ (
+				p__d__instance(RE,c__RadiatingElectromagnetic)
+			)
+		)
+	)
+).
+

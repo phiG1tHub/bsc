@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest4405, conjecture,
+	(?[SS]: 
+		(
+			p__d__instance(SS,c__ShoeSole)
+		)
+	)
+).
+

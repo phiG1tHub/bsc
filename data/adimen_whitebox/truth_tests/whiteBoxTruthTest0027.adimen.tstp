@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest0027, conjecture,
+	(?[X,Z,Y]: 
+		(
+			(
+				(
+					p__d__instance(Y,c__SetOrClass)
+				)
+			 &
+				(
+					p__d__instance(X,c__SetOrClass)
+				)
+			 &
+				(
+					p__subclass(X,Y)
+				)
+			 &
+				(
+					p__instance(Z,X)
+				)
+			)
+		)
+	)
+).
+

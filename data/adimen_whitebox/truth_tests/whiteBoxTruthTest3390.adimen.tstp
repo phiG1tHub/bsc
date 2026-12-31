@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest3390, conjecture,
+	(?[FIGURE1,POINT,FIGURE2]: 
+		(
+			(
+				(
+					p__d__instance(POINT,c__GeometricPoint)
+				)
+			 &
+				(
+					p__d__instance(FIGURE2,c__OneDimensionalFigure)
+				)
+			 &
+				(
+					p__d__instance(FIGURE1,c__OneDimensionalFigure)
+				)
+			 &
+				(
+					p__pointOfIntersection(FIGURE1,FIGURE2,POINT)
+				)
+			)
+		)
+	)
+).
+

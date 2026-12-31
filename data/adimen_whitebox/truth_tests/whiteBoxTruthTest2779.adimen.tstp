@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest2779, conjecture,
+	(?[HORMONE]: 
+		(
+			~ (
+				p__d__instance(HORMONE,c__Hormone)
+			)
+		)
+	)
+).
+

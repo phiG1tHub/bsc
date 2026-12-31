@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest7154, conjecture,
+	(?[ROLE1,ROLE2,ORG]: 
+		(
+			p__subordinatePosition(ORG,ROLE1,ROLE2)
+		)
+	)
+).
+

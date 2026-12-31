@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest5160, conjecture,
+	(?[N]: 
+		(
+			~ (
+				p__d__instance(N,c__CellNucleus)
+			)
+		)
+	)
+).
+

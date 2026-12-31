@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest2994, conjecture,
+	(?[DEVICE]: 
+		(
+			~ (
+				p__capability(c__Transportation,c__instrument,DEVICE)
+			)
+		)
+	)
+).
+

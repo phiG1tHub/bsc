@@ -1,0 +1,40 @@
+fof( whiteBoxTruthTest4178, conjecture,
+	(?[X,MATTRESS,BEDFRAME]: 
+		(
+			(
+				(
+					p__d__instance(X,c__CorpuscularObject)
+				)
+			 &
+				(
+					p__d__instance(BEDFRAME,c__CorpuscularObject)
+				)
+			 &
+				(
+					p__d__instance(MATTRESS,c__CorpuscularObject)
+				)
+			 &
+				(
+					p__d__instance(X,c__Bed)
+				)
+			 &
+				(
+					p__component(BEDFRAME,X)
+				)
+			 &
+				(
+					p__d__instance(BEDFRAME,c__BedFrame)
+				)
+			 &
+				(
+					p__component(MATTRESS,X)
+				)
+			 &
+				(
+					p__d__instance(MATTRESS,c__Mattress)
+				)
+			)
+		)
+	)
+).
+

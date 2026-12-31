@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest6172, conjecture,
+	(?[OPINION]: 
+		(
+			p__d__instance(OPINION,c__LegalOpinion)
+		)
+	)
+).
+

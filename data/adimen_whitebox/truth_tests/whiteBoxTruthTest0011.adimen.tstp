@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest0011, conjecture,
+	(?[CLASS,SUBCLASS]: 
+		(
+			( SUBCLASS = CLASS )
+		)
+	)
+).
+

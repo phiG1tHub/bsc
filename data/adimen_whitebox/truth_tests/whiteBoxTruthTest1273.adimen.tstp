@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest1273, conjecture,
+	(?[NUMBER]: 
+		(
+			( f__MeasureFn2(NUMBER,c__WeekDuration) = f__MeasureFn2(f__MultiplicationFn2(NUMBER,c__7),c__DayDuration) )
+		)
+	)
+).
+

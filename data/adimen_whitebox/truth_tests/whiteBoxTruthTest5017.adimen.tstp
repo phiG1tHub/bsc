@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest5017, conjecture,
+	(?[CHLORINE]: 
+		(
+			p__d__instance(CHLORINE,c__Chlorine)
+		)
+	)
+).
+

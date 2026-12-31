@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest6931, conjecture,
+	(?[BLEED,ANIMAL]: 
+		(
+			(
+				~ (
+					p__d__instance(ANIMAL,c__Agent)
+				)
+			 |
+				~ (
+					p__d__instance(BLEED,c__Bleeding)
+				)
+			 |
+				~ (
+					p__experiencer(BLEED,ANIMAL)
+				)
+			)
+		)
+	)
+).
+

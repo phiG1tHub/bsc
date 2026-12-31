@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest3528, conjecture,
+	(?[REMIND]: 
+		(
+			(![REMEMBER]: 
+				(
+					(
+						~ (
+							p__d__instance(REMEMBER,c__Remembering)
+						)
+					 |
+						~ (
+							p__causes(REMIND,REMEMBER)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

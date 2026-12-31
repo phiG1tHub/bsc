@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest1511, conjecture,
+	(?[INTERVAL2,INTERVAL1]: 
+		(
+			p__during(INTERVAL1,INTERVAL2)
+		)
+	)
+).
+

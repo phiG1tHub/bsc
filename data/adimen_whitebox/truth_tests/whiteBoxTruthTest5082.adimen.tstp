@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest5082, conjecture,
+	(?[G]: 
+		(
+			~ (
+				p__d__instance(G,c__Grass)
+			)
+		)
+	)
+).
+

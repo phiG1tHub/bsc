@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest6987, conjecture,
+	(?[F,P,C]: 
+		(
+			(
+				(
+					p__d__instance(P,c__IntentionalProcess)
+				)
+			 &
+				(
+					p__resource(P,C)
+				)
+			 &
+				(
+					p__d__instance(C,c__CerealGrain)
+				)
+			 &
+				(
+					p__result(P,F)
+				)
+			)
+		)
+	)
+).
+

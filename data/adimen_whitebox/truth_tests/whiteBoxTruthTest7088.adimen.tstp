@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest7088, conjecture,
+	(?[C,VEH]: 
+		(
+			(
+				(
+					p__d__instance(VEH,c__SelfConnectedObject)
+				)
+			 &
+				(
+					p__d__instance(C,c__Convoy)
+				)
+			 &
+				(
+					p__member(VEH,C)
+				)
+			)
+		)
+	)
+).
+

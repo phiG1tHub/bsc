@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest3161, conjecture,
+	(?[CP,C]: 
+		(
+			(
+				(
+					p__d__instance(C,c__ComputerProgram)
+				)
+			 &
+				(
+					p__result(CP,C)
+				)
+			)
+		)
+	)
+).
+

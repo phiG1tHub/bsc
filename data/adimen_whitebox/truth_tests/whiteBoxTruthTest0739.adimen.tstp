@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest0739, conjecture,
+	(?[LANGUAGE,REP,ENTITY]: 
+		(
+			p__representsInLanguage(REP,ENTITY,LANGUAGE)
+		)
+	)
+).
+

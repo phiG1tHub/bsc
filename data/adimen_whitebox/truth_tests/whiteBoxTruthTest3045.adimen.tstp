@@ -1,0 +1,44 @@
+fof( whiteBoxTruthTest3045, conjecture,
+	(?[GROUP,MEMB1,MEMB2,AGE1,AGE2]: 
+		(
+			(
+				~ (
+					p__d__instance(MEMB1,c__SelfConnectedObject)
+				)
+			 |
+				~ (
+					p__d__instance(MEMB2,c__SelfConnectedObject)
+				)
+			 |
+				~ (
+					p__d__instance(AGE1,c__TimeDuration)
+				)
+			 |
+				~ (
+					p__d__instance(AGE2,c__TimeDuration)
+				)
+			 |
+				~ (
+					p__d__instance(GROUP,c__AgeGroup)
+				)
+			 |
+				~ (
+					p__member(MEMB1,GROUP)
+				)
+			 |
+				~ (
+					p__member(MEMB2,GROUP)
+				)
+			 |
+				~ (
+					p__age(MEMB1,AGE1)
+				)
+			 |
+				~ (
+					p__age(MEMB2,AGE2)
+				)
+			)
+		)
+	)
+).
+

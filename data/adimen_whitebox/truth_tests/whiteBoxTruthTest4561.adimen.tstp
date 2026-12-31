@@ -1,0 +1,38 @@
+fof( whiteBoxTruthTest4561, conjecture,
+	(?[CS,C1,C2,P]: 
+		(
+			(
+				(
+					p__d__instance(C1,c__CompoundSubstance)
+				)
+			 &
+				(
+					p__d__instance(C2,c__CompoundSubstance)
+				)
+			 &
+				(
+					~ (
+						( C1 = C2 )
+					)
+				)
+			 &
+				(
+					p__d__instance(P,c__ChemicalSynthesis)
+				)
+			 &
+				(
+					p__resource(P,C1)
+				)
+			 &
+				(
+					p__resource(P,C2)
+				)
+			 &
+				(
+					p__result(P,CS)
+				)
+			)
+		)
+	)
+).
+

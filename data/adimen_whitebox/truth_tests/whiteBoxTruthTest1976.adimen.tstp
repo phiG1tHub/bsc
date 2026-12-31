@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest1976, conjecture,
+	(?[REP]: 
+		(
+			~ (
+				p__d__instance(REP,c__AsexualReproduction)
+			)
+		)
+	)
+).
+

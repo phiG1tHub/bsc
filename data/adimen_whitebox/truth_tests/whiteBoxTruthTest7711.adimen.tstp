@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest7711, conjecture,
+	(?[MIC]: 
+		(
+			~ (
+				p__d__instance(MIC,c__Microphone)
+			)
+		)
+	)
+).
+

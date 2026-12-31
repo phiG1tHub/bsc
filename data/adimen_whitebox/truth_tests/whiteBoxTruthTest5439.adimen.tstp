@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest5439, conjecture,
+	(?[HAND,ARM]: 
+		(
+			(
+				(
+					p__d__instance(ARM,c__Arm)
+				)
+			 &
+				(
+					p__part(HAND,ARM)
+				)
+			)
+		)
+	)
+).
+

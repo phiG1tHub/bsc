@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest2002, conjecture,
+	(?[THING]: 
+		(
+			(
+				(
+					~ (
+						p__d__instance(THING,c__Organism)
+					)
+				)
+			 &
+				(
+					~ (
+						p__d__instance(THING,c__AnatomicalStructure)
+					)
+				)
+			)
+		)
+	)
+).
+

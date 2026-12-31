@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest6684, conjecture,
+	(?[ATTRIBUTE,GOVERNMENT]: 
+		(
+			(
+				(
+					p__d__instance(GOVERNMENT,c__Object)
+				)
+			 &
+				(
+					p__d__instance(ATTRIBUTE,c__PoliticoEconomicAttribute)
+				)
+			 &
+				(
+					p__attribute(GOVERNMENT,ATTRIBUTE)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest3279, conjecture,
+	(?[TIME2,TIME1]: 
+		(
+			( TIME2 = f__AdditionFn2(TIME1,c__6) )
+		)
+	)
+).
+

@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest5615, conjecture,
+	(?[SHOOT]: 
+		(
+			~ (
+				p__d__instance(SHOOT,c__Photographing)
+			)
+		)
+	)
+).
+

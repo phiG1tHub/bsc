@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest7996, conjecture,
+	(?[C,CS]: 
+		(
+			(
+				~ (
+					p__d__instance(CS,c__Proposition)
+				)
+			 |
+				~ (
+					p__d__instance(C,c__Correcting)
+				)
+			)
+		)
+	)
+).
+

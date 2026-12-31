@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest2628, conjecture,
+	(?[TYPE,BOIL,MELT]: 
+		(
+			(
+				(
+					p__d__instance(MELT,c__TemperatureMeasure)
+				)
+			 &
+				(
+					p__d__subclass(TYPE,c__PureSubstance)
+				)
+			 &
+				(
+					p__d__instance(BOIL,c__TemperatureMeasure)
+				)
+			 &
+				(
+					p__meltingPoint(TYPE,MELT)
+				)
+			 &
+				(
+					p__boilingPoint(TYPE,BOIL)
+				)
+			)
+		)
+	)
+).
+

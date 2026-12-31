@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest2298, conjecture,
+	(?[AGENT]: 
+		(
+			~ (
+				p__capability(c__Reasoning,c__agent,AGENT)
+			)
+		)
+	)
+).
+

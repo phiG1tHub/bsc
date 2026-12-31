@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest7255, conjecture,
+	(?[ROLE,EVENT,OBJ]: 
+		(
+			(
+				(
+					p__d__instance(EVENT,c__Process)
+				)
+			 &
+				(
+					p__d__instance(ROLE,c__CaseRole)
+				)
+			 &
+				(
+					p__d__instance(OBJ,c__Object)
+				)
+			 &
+				(
+					p__playsRoleInEvent(OBJ,ROLE,EVENT)
+				)
+			)
+		)
+	)
+).
+

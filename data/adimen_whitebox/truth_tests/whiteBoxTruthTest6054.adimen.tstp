@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest6054, conjecture,
+	(?[W]: 
+		(
+			p__d__instance(W,c__PerformanceStageWing)
+		)
+	)
+).
+

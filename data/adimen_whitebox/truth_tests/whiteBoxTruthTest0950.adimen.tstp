@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest0950, conjecture,
+	(?[SUBSET,SET]: 
+		(
+			p__subset(SUBSET,SET)
+		)
+	)
+).
+

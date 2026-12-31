@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest5396, conjecture,
+	(?[S]: 
+		(
+			~ (
+				p__capability(c__Digesting,c__instrument,S)
+			)
+		)
+	)
+).
+

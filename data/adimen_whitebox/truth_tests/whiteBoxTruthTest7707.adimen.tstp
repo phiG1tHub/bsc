@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest7707, conjecture,
+	(?[X]: 
+		(
+			(![EARPHONE,MIC]: 
+				(
+					(
+						~ (
+							p__d__instance(EARPHONE,c__Earphone)
+						)
+					 |
+						~ (
+							p__d__instance(MIC,c__Microphone)
+						)
+					 |
+						~ (
+							p__part(EARPHONE,X)
+						)
+					 |
+						~ (
+							p__part(MIC,X)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

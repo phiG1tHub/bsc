@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest0659, conjecture,
+	(?[OBJ,PROCESS]: 
+		(
+			p__resource(PROCESS,OBJ)
+		)
+	)
+).
+

@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest6566, conjecture,
+	(?[P,S]: 
+		(
+			~ (
+				p__hasExpertise(P,S)
+			)
+		)
+	)
+).
+

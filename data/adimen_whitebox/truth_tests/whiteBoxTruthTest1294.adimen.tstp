@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest1294, conjecture,
+	(?[NUMBER]: 
+		(
+			(
+				~ (
+					p__greaterThanOrEqualTo(NUMBER,c__0)
+				)
+			 |
+				~ (
+					p__lessThanOrEqualTo(NUMBER,c__360)
+				)
+			)
+		)
+	)
+).
+

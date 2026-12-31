@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest2830, conjecture,
+	(?[WORD]: 
+		(
+			(![PART]: 
+				(
+					(
+						~ (
+							p__d__instance(PART,c__Object)
+						)
+					 |
+						~ (
+							p__part(PART,WORD)
+						)
+					 |
+						~ (
+							p__d__instance(PART,c__Morpheme)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

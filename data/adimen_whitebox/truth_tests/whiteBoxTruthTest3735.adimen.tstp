@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest3735, conjecture,
+	(?[PROP]: 
+		(
+			p__truth(PROP,c__False)
+		)
+	)
+).
+

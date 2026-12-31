@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest5093, conjecture,
+	(?[OBJ,REGION]: 
+		(
+			(
+				~ (
+					p__d__instance(REGION,c__Object)
+				)
+			 |
+				~ (
+					p__d__instance(OBJ,c__Object)
+				)
+			 |
+				~ (
+					p__orientation(OBJ,REGION,c__Outside)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest6014, conjecture,
+	(?[GARAGE]: 
+		(
+			p__d__instance(GARAGE,c__Garage)
+		)
+	)
+).
+

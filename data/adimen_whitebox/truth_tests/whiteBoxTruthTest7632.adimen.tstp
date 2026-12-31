@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest7632, conjecture,
+	(?[Y]: 
+		(
+			p__attribute(Y,c__HotTemperature)
+		)
+	)
+).
+

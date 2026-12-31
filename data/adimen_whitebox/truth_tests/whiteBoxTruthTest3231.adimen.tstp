@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest3231, conjecture,
+	(?[P]: 
+		(
+			p__d__instance(P,c__AntiSymmetricPositionalAttribute)
+		)
+	)
+).
+

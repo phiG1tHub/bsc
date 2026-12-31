@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest2034, conjecture,
+	(?[GRAD,ORG]: 
+		(
+			(
+				(
+					p__d__instance(ORG,c__Agent)
+				)
+			 &
+				(
+					p__d__instance(GRAD,c__Graduation)
+				)
+			 &
+				(
+					p__agent(GRAD,ORG)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest5572, conjecture,
+	(?[WHOLE,HALF]: 
+		(
+			~ (
+				p__half(HALF,WHOLE)
+			)
+		)
+	)
+).
+

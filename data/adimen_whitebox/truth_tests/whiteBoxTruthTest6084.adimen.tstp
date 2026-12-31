@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest6084, conjecture,
+	(?[PERFORMANCE]: 
+		(
+			(![STAGE]: 
+				(
+					(
+						~ (
+							p__d__instance(STAGE,c__PerformanceStage)
+						)
+					 |
+						~ (
+							p__eventLocated(PERFORMANCE,STAGE)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

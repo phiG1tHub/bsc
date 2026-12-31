@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest4134, conjecture,
+	(?[TL]: 
+		(
+			~ (
+				p__d__instance(TL,c__TelephoneLine)
+			)
+		)
+	)
+).
+

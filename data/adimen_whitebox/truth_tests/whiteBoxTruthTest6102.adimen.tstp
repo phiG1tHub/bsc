@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest6102, conjecture,
+	(?[R]: 
+		(
+			(![P,T]: 
+				(
+					(
+						~ (
+							p__d__instance(P,c__Proposition)
+						)
+					 |
+						~ (
+							p__realization(R,P)
+						)
+					 |
+						~ (
+							p__containsInformation(T,P)
+						)
+					 |
+						~ (
+							p__d__instance(T,c__Text)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

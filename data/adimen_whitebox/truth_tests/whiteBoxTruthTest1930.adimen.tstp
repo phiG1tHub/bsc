@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest1930, conjecture,
+	(?[ACT,FOOD]: 
+		(
+			(
+				(
+					p__d__instance(FOOD,c__Object)
+				)
+			 &
+				(
+					p__d__instance(ACT,c__Eating)
+				)
+			 &
+				(
+					p__resource(ACT,FOOD)
+				)
+			)
+		)
+	)
+).
+

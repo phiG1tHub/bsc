@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest5056, conjecture,
+	(?[POWDER]: 
+		(
+			~ (
+				p__capability(c__RadiatingNuclear,c__instrument,POWDER)
+			)
+		)
+	)
+).
+

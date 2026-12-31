@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest3296, conjecture,
+	(?[PERSON,ORG]: 
+		(
+			(
+				(
+					p__d__instance(ORG,c__Organization)
+				)
+			 &
+				(
+					p__employs(ORG,PERSON)
+				)
+			)
+		)
+	)
+).
+

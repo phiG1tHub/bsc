@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest1575, conjecture,
+	(?[YEAR1,YEAR2]: 
+		(
+			( f__SubtractionFn2(YEAR2,YEAR1) = c__1 )
+		)
+	)
+).
+

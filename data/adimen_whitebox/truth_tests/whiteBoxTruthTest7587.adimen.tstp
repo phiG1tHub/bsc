@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest7587, conjecture,
+	(?[M]: 
+		(
+			~ (
+				p__attribute(M,c__DeviceOn)
+			)
+		)
+	)
+).
+

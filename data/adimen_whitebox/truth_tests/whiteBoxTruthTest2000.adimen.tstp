@@ -1,0 +1,30 @@
+fof( whiteBoxTruthTest2000, conjecture,
+	(?[POISON]: 
+		(
+			(![THING]: 
+				(
+					(
+						~ (
+							p__patient(POISON,THING)
+						)
+					 |
+						(
+							(
+								~ (
+									p__d__instance(THING,c__Organism)
+								)
+							)
+						 &
+							(
+								~ (
+									p__d__instance(THING,c__AnatomicalStructure)
+								)
+							)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

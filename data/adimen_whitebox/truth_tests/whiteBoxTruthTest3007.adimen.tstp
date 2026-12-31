@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest3007, conjecture,
+	(?[PROC,RESOURCE,RESULT]: 
+		(
+			(
+				(
+					p__d__instance(RESOURCE,c__Object)
+				)
+			 &
+				(
+					p__resource(PROC,RESOURCE)
+				)
+			 &
+				(
+					p__result(PROC,RESULT)
+				)
+			)
+		)
+	)
+).
+

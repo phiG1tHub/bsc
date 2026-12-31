@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest6366, conjecture,
+	(?[V,T,O]: 
+		(
+			(
+				(
+					p__d__instance(V,c__Vehicle)
+				)
+			 &
+				(
+					p__d__instance(O,c__SelfConnectedObject)
+				)
+			 &
+				(
+					p__onboard(O,V)
+				)
+			 &
+				(
+					p__instrument(T,V)
+				)
+			 &
+				(
+					p__d__instance(T,c__Transportation)
+				)
+			)
+		)
+	)
+).
+

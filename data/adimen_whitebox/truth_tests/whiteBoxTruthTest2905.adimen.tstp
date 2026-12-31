@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest2905, conjecture,
+	(?[TEXT,INT1,EDITION1]: 
+		(
+			( f__EditionFn2(TEXT,INT1) = EDITION1 )
+		)
+	)
+).
+

@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest6090, conjecture,
+	(?[COMMENTING]: 
+		(
+			~ (
+				p__d__instance(COMMENTING,c__Commenting)
+			)
+		)
+	)
+).
+

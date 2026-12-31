@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest2394, conjecture,
+	(?[COMBUSTION]: 
+		(
+			(![HEAT,LIGHT]: 
+				(
+					(
+						~ (
+							p__d__instance(HEAT,c__Heating)
+						)
+					 |
+						~ (
+							p__d__instance(LIGHT,c__RadiatingLight)
+						)
+					 |
+						~ (
+							p__subProcess(HEAT,COMBUSTION)
+						)
+					 |
+						~ (
+							p__subProcess(LIGHT,COMBUSTION)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

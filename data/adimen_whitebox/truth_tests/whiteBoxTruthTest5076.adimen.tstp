@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest5076, conjecture,
+	(?[TREE]: 
+		(
+			~ (
+				p__d__instance(TREE,c__BotanicalTree)
+			)
+		)
+	)
+).
+

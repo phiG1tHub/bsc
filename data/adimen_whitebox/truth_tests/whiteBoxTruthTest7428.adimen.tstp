@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest7428, conjecture,
+	(?[INT,STRING]: 
+		(
+			(
+				~ (
+					p__d__instance(STRING,c__SymbolicString)
+				)
+			 |
+				~ (
+					p__d__instance(INT,c__NonnegativeInteger)
+				)
+			 |
+				~ (
+					p__stringLength(INT,STRING)
+				)
+			)
+		)
+	)
+).
+

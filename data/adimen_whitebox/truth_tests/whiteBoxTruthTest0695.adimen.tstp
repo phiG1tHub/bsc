@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest0695, conjecture,
+	(?[PROCESS,LOC]: 
+		(
+			p__destination(PROCESS,LOC)
+		)
+	)
+).
+

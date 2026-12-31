@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest2262, conjecture,
+	(?[BUSINESS]: 
+		(
+			p__d__instance(BUSINESS,c__CommercialService)
+		)
+	)
+).
+

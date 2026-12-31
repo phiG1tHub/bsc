@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest7776, conjecture,
+	(?[OBJ]: 
+		(
+			(
+				~ (
+					p__d__instance(OBJ,c__Object)
+				)
+			 |
+				~ (
+					p__conforms(OBJ,c__AmericansWithDisabilitiesAct)
+				)
+			)
+		)
+	)
+).
+

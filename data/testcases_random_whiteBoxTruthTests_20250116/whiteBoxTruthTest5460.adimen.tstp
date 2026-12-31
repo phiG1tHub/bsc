@@ -1,0 +1,32 @@
+fof( whiteBoxTruthTest5460, conjecture,
+	(?[P,O]: 
+		(
+			(![PR,F]: 
+				(
+					(
+						~ (
+							p__d__instance(PR,c__Process)
+						)
+					 |
+						~ (
+							p__instrument(PR,F)
+						)
+					 |
+						~ (
+							p__d__instance(F,c__Finger)
+						)
+					 |
+						~ (
+							p__attribute(F,P)
+						)
+					 |
+						~ (
+							p__patient(PR,O)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest1286, conjecture,
+	(?[N,QUANT]: 
+		(
+			(
+				(
+					p__d__instance(N,c__RealNumber)
+				)
+			 &
+				(
+					p__d__instance(QUANT,c__PhysicalQuantity)
+				)
+			 &
+				(
+					( QUANT = f__MeasureFn2(N,c__AngularDegree) )
+				)
+			)
+		)
+	)
+).
+

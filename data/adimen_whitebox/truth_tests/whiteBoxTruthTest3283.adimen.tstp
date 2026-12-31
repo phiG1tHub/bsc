@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest3283, conjecture,
+	(?[TIME2,TIME1]: 
+		(
+			(
+				~ (
+					p__d__instance(TIME1,c__TimePosition)
+				)
+			 |
+				~ (
+					p__d__instance(TIME2,c__TimePosition)
+				)
+			 |
+				~ (
+					( f__RelativeTimeFn2(TIME1,c__EasternTimeZone) = TIME2 )
+				)
+			)
+		)
+	)
+).
+

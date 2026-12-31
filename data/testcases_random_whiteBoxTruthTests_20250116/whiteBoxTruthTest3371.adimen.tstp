@@ -1,0 +1,46 @@
+fof( whiteBoxTruthTest3371, conjecture,
+	(?[OBJ,PART1,PART2,COLOR1,COLOR2]: 
+		(
+			(
+				(
+					p__d__instance(PART1,c__Object)
+				)
+			 &
+				(
+					p__d__instance(PART2,c__Object)
+				)
+			 &
+				(
+					p__superficialPart(PART1,OBJ)
+				)
+			 &
+				(
+					p__superficialPart(PART2,OBJ)
+				)
+			 &
+				(
+					p__attribute(PART1,COLOR1)
+				)
+			 &
+				(
+					p__attribute(PART2,COLOR2)
+				)
+			 &
+				(
+					p__d__instance(COLOR1,c__ColorAttribute)
+				)
+			 &
+				(
+					p__d__instance(COLOR2,c__ColorAttribute)
+				)
+			 &
+				(
+					~ (
+						( COLOR1 = COLOR2 )
+					)
+				)
+			)
+		)
+	)
+).
+

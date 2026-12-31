@@ -1,0 +1,14 @@
+fof( whiteBoxTruthTest1381, conjecture,
+	(?[POINT]: 
+		(
+			(
+				~ (
+					p__d__instance(POINT,c__TimePoint)
+				)
+			 |
+				( POINT = c__PositiveInfinity )
+			)
+		)
+	)
+).
+

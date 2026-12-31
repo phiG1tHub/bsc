@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest4209, conjecture,
+	(?[A,ATTACH,S]: 
+		(
+			(
+				~ (
+					p__d__instance(A,c__Anchor)
+				)
+			 |
+				~ (
+					p__d__instance(ATTACH,c__Attaching)
+				)
+			 |
+				~ (
+					p__instrument(ATTACH,A)
+				)
+			 |
+				~ (
+					p__patient(ATTACH,S)
+				)
+			)
+		)
+	)
+).
+

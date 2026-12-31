@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest0589, conjecture,
+	(?[RELATION,CLASS]: 
+		(
+			(
+				~ (
+					p__d__instance(CLASS,c__SetOrClass)
+				)
+			 |
+				~ (
+					p__d__instance(RELATION,c__BinaryRelation)
+				)
+			 |
+				~ (
+					p__totalOrderingOn(RELATION,CLASS)
+				)
+			)
+		)
+	)
+).
+

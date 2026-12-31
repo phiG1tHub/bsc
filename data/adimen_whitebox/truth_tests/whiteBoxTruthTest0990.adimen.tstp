@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest0990, conjecture,
+	(?[NODE1]: 
+		(
+			~ (
+				p__d__instance(NODE1,c__GraphNode)
+			)
+		)
+	)
+).
+

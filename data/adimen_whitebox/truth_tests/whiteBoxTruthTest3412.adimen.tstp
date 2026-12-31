@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest3412, conjecture,
+	(?[OBJ]: 
+		(
+			~ (
+				p__attribute(OBJ,c__Wet)
+			)
+		)
+	)
+).
+

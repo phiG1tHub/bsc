@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest3361, conjecture,
+	(?[OBJ]: 
+		(
+			p__attribute(OBJ,c__Monochromatic)
+		)
+	)
+).
+

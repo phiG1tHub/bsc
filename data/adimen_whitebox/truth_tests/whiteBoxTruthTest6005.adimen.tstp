@@ -1,0 +1,34 @@
+fof( whiteBoxTruthTest6005, conjecture,
+	(?[BASEMENT]: 
+		(
+			(![LEVEL,BUILDING]: 
+				(
+					(
+						~ (
+							p__d__instance(LEVEL,c__BuildingLevel)
+						)
+					 |
+						~ (
+							p__d__instance(BUILDING,c__Building)
+						)
+					 |
+						~ (
+							p__part(LEVEL,BUILDING)
+						)
+					 |
+						~ (
+							p__part(BASEMENT,BUILDING)
+						)
+					 |
+						( LEVEL = BASEMENT )
+					 |
+						~ (
+							p__orientation(LEVEL,BASEMENT,c__Below)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest5595, conjecture,
+	(?[WHOLE,MOST]: 
+		(
+			p__most(MOST,WHOLE)
+		)
+	)
+).
+

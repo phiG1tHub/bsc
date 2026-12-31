@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest5547, conjecture,
+	(?[LAUGH,SMILE]: 
+		(
+			(
+				(
+					p__d__instance(SMILE,c__Smiling)
+				)
+			 &
+				(
+					p__subProcess(SMILE,LAUGH)
+				)
+			)
+		)
+	)
+).
+

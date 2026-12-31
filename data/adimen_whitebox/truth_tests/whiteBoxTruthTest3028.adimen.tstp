@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest3028, conjecture,
+	(?[CONNECTION,COMP1,COMP2]: 
+		(
+			~ (
+				p__connectsEngineeringComponents(CONNECTION,COMP1,COMP2)
+			)
+		)
+	)
+).
+

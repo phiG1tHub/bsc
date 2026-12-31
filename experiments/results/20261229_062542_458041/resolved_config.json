@@ -1,0 +1,71 @@
+{
+  "runner": {
+    "tptp_root": null,
+    "timeout": 60,
+    "limit": 100,
+    "cores": 1,
+    "jobs": 1,
+    "domain": "",
+    "mode": "single",
+    "out_dir": ".",
+    "problem_list": null,
+    "multi_prover": "../../../iprover/iproveropt-multi-core.sh",
+    "single_prover": "../../../iprover/iproveropt",
+    "interactive": true,
+    "external_ip": "127.0.0.1",
+    "external_port": "12345",
+    "sockets_server": null,
+    "start_sockets_server": false,
+    "prover_flags": [
+      "--schedule",
+      "none",
+      "--preprocessing_flag",
+      "false",
+      "--resolution_flag",
+      "false",
+      "--instantiation_flag",
+      "false",
+      "--superposition_flag",
+      "true",
+      "--sup_iter_deepening",
+      "0",
+      "--comb_sup_deep_mult",
+      "0",
+      "--sup_passive_queue_type",
+      "priority_queues",
+      "--sup_passive_queues",
+      "[[+age];[-num_symb]]",
+      "--sup_passive_queues_freq",
+      "[1;1]"
+    ],
+    "interactive_prover_flags": [
+      "--sup_passive_queue_type",
+      "priority_queues",
+      "--sup_passive_queues",
+      "[[+age];[-num_symb];[+external_score]]",
+      "--sup_passive_queues_freq",
+      "[1;5;5]"
+    ],
+    "experiment_label": "adimen-100-minilm-cpu-batch-64-wait-5ms",
+    "agent_heuristic": "",
+    "agent_command": "",
+    "problem_root": "../../../data/testcases_random_whiteBoxTruthTests_20250116",
+    "problem_glob": "*.tstp",
+    "knowledge_base": "../../../data/adimen.sumo.tstp",
+    "timeout_grace": 5.0
+  },
+  "agent": {
+    "script": null,
+    "startup_timeout": 300.0,
+    "options": {
+      "clause_heuristic": "semantic",
+      "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+      "embedding_device": "cpu",
+      "embedding_batch_size": 64,
+      "semantic_submit_batch_size": 64,
+      "semantic_picks": 5,
+      "age_picks": 1,
+      "semantic_batch_wait_seconds": 0.005
+    }
+  }
+}

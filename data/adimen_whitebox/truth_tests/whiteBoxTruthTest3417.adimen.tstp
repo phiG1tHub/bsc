@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest3417, conjecture,
+	(?[ORG]: 
+		(
+			p__d__instance(ORG,c__OrganicObject)
+		)
+	)
+).
+

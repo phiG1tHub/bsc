@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest2118, conjecture,
+	(?[AGENT]: 
+		(
+			(![AREA]: 
+				(
+					(
+						~ (
+							p__d__instance(AREA,c__WaterArea)
+						)
+					 |
+						~ (
+							p__located(AGENT,AREA)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

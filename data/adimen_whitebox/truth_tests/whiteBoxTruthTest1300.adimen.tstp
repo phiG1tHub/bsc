@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest1300, conjecture,
+	(?[NUMBER]: 
+		(
+			~ (
+				( f__MeasureFn2(NUMBER,c__Byte) = f__MeasureFn2(f__MultiplicationFn2(NUMBER,c__8),c__Bit) )
+			)
+		)
+	)
+).
+

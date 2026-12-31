@@ -1,0 +1,32 @@
+fof( whiteBoxTruthTest6230, conjecture,
+	(?[STUDENT,ENTER]: 
+		(
+			(![GRAD,SCHOOL]: 
+				(
+					(
+						~ (
+							p__d__instance(GRAD,c__Graduation)
+						)
+					 |
+						~ (
+							p__agent(GRAD,SCHOOL)
+						)
+					 |
+						~ (
+							p__patient(GRAD,STUDENT)
+						)
+					 |
+						~ (
+							p__d__instance(SCHOOL,c__HighSchool)
+						)
+					 |
+						~ (
+							p__earlier(f__WhenFn1(GRAD),f__WhenFn1(ENTER))
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

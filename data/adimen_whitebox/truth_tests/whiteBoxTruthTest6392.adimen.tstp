@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest6392, conjecture,
+	(?[WAVE]: 
+		(
+			p__d__instance(WAVE,c__WaterWave)
+		)
+	)
+).
+

@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest6119, conjecture,
+	(?[CAST]: 
+		(
+			~ (
+				p__d__instance(CAST,c__DramaticCast)
+			)
+		)
+	)
+).
+

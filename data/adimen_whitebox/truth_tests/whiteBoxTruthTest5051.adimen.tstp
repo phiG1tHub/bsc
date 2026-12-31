@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest5051, conjecture,
+	(?[ZINC]: 
+		(
+			p__d__instance(ZINC,c__Zinc)
+		)
+	)
+).
+

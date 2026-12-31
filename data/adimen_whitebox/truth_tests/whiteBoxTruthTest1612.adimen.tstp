@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest1612, conjecture,
+	(?[INTERVAL,INTERVALTYPE,CLASS]: 
+		(
+			~ (
+				( f__TemporalCompositionFn2(INTERVAL,INTERVALTYPE) = CLASS )
+			)
+		)
+	)
+).
+

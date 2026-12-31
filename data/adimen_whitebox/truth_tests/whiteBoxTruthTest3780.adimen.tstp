@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest3780, conjecture,
+	(?[PROC]: 
+		(
+			(![FECES]: 
+				(
+					(
+						~ (
+							p__d__instance(FECES,c__Feces)
+						)
+					 |
+						~ (
+							p__patient(PROC,FECES)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

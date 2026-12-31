@@ -1,0 +1,14 @@
+fof( whiteBoxTruthTest0959, conjecture,
+	(?[SET]: 
+		(
+			(![INST]: 
+				(
+					~ (
+						p__instance(INST,SET)
+					)
+				)
+			)
+		)
+	)
+).
+

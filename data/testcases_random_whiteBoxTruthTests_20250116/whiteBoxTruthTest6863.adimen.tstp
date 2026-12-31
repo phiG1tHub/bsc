@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest6863, conjecture,
+	(?[H,P,O]: 
+		(
+			(
+				~ (
+					p__d__instance(O,c__Organization)
+				)
+			 |
+				~ (
+					p__d__instance(H,c__Human)
+				)
+			 |
+				~ (
+					p__occupiesPosition(H,P,O)
+				)
+			 |
+				~ (
+					p__d__instance(P,c__ReligiousPosition)
+				)
+			)
+		)
+	)
+).
+

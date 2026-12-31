@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest7544, conjecture,
+	(?[EX,WHOLE]: 
+		(
+			p__telecomExtension(EX,WHOLE)
+		)
+	)
+).
+

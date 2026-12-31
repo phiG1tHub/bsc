@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest5314, conjecture,
+	(?[S]: 
+		(
+			p__d__instance(S,c__Skull)
+		)
+	)
+).
+

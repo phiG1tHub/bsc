@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest5742, conjecture,
+	(?[SP,SERVICE]: 
+		(
+			~ (
+				p__serviceProvider(SP,SERVICE)
+			)
+		)
+	)
+).
+

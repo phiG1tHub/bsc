@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest4857, conjecture,
+	(?[COMPANY]: 
+		(
+			~ (
+				p__d__instance(COMPANY,c__Tavern)
+			)
+		)
+	)
+).
+

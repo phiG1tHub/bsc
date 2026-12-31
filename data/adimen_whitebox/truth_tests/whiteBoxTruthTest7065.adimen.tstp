@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest7065, conjecture,
+	(?[MA]: 
+		(
+			p__d__instance(MA,c__Mortar)
+		)
+	)
+).
+

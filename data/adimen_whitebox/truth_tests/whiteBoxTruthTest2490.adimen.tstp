@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest2490, conjecture,
+	(?[ORDER,FORMULA]: 
+		(
+			(
+				~ (
+					p__d__instance(FORMULA,c__Formula)
+				)
+			 |
+				~ (
+					p__d__instance(ORDER,c__Ordering)
+				)
+			 |
+				~ (
+					p__patient(ORDER,FORMULA)
+				)
+			)
+		)
+	)
+).
+

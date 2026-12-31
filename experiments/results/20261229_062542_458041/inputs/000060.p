@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest0420, conjecture,
+	(?[REL]: 
+		(
+			~ (
+				p__d__instance(REL,c__SymmetricRelation)
+			)
+		)
+	)
+).
+include('../../../../data/adimen.sumo.tstp').

@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest2749, conjecture,
+	(?[MIX,PART]: 
+		(
+			(
+				(
+					p__d__instance(PART,c__Object)
+				)
+			 &
+				(
+					p__part(PART,MIX)
+				)
+			 &
+				(
+					p__attribute(PART,c__Gas)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,26 @@
+fof( whiteBoxTruthTest3933, conjecture,
+	(?[TEL,AGENT,SPEAK]: 
+		(
+			(
+				(
+					p__d__instance(SPEAK,c__Speaking)
+				)
+			 &
+				(
+					p__subProcess(SPEAK,TEL)
+				)
+			 &
+				(
+					(
+						~ (
+							p__agent(TEL,AGENT)
+						)
+					 |
+						p__agent(SPEAK,AGENT)
+					)
+				)
+			)
+		)
+	)
+).
+

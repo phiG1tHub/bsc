@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest6223, conjecture,
+	(?[SP,P]: 
+		(
+			(
+				~ (
+					p__d__instance(P,c__Process)
+				)
+			 |
+				~ (
+					p__d__instance(SP,c__SportsPlay)
+				)
+			 |
+				~ (
+					p__realization(P,SP)
+				)
+			)
+		)
+	)
+).
+

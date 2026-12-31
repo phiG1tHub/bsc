@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest0942, conjecture,
+	(?[LIST,LISTITEM]: 
+		(
+			p__inList(LISTITEM,LIST)
+		)
+	)
+).
+

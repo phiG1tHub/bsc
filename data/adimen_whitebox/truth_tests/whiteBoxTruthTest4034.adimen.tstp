@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest4034, conjecture,
+	(?[PD]: 
+		(
+			(![PAINT]: 
+				(
+					(
+						~ (
+							p__d__subclass(PAINT,c__Painting)
+						)
+					 |
+						~ (
+							p__capability(PAINT,c__instrument,PD)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

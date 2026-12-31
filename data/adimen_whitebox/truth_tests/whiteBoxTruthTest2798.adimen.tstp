@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest2798, conjecture,
+	(?[STRUCTURE,PLANT]: 
+		(
+			(
+				(
+					p__d__instance(PLANT,c__Object)
+				)
+			 &
+				(
+					p__d__instance(STRUCTURE,c__PlantAnatomicalStructure)
+				)
+			 &
+				(
+					p__properPart(STRUCTURE,PLANT)
+				)
+			)
+		)
+	)
+).
+

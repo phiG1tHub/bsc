@@ -1,0 +1,44 @@
+fof( whiteBoxTruthTest6539, conjecture,
+	(?[A,RECIPIENT,GIVER,PROCESS,AWARD]: 
+		(
+			(
+				(
+					p__d__instance(RECIPIENT,c__Agent)
+				)
+			 &
+				(
+					p__d__instance(GIVER,c__Agent)
+				)
+			 &
+				(
+					p__d__instance(PROCESS,c__Process)
+				)
+			 &
+				(
+					p__d__instance(AWARD,c__Object)
+				)
+			 &
+				(
+					p__agent(PROCESS,RECIPIENT)
+				)
+			 &
+				(
+					p__agent(A,GIVER)
+				)
+			 &
+				(
+					p__patient(A,AWARD)
+				)
+			 &
+				(
+					p__destination(A,RECIPIENT)
+				)
+			 &
+				(
+					p__causes(PROCESS,A)
+				)
+			)
+		)
+	)
+).
+

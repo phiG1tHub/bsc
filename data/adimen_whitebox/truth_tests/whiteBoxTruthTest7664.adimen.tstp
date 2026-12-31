@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest7664, conjecture,
+	(?[X,BLDG]: 
+		(
+			(
+				(
+					p__d__instance(BLDG,c__Building)
+				)
+			 &
+				(
+					p__orientation(X,BLDG,c__Surrounded)
+				)
+			)
+		)
+	)
+).
+

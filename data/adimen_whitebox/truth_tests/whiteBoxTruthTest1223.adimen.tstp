@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest1223, conjecture,
+	(?[TERAUNIT,UNIT]: 
+		(
+			(
+				~ (
+					p__d__instance(TERAUNIT,c__UnitOfMeasure)
+				)
+			 |
+				~ (
+					p__d__instance(UNIT,c__UnitOfMeasure)
+				)
+			 |
+				~ (
+					( TERAUNIT = f__TeraFn1(UNIT) )
+				)
+			)
+		)
+	)
+).
+

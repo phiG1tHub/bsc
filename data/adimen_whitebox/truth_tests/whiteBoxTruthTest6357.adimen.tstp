@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest6357, conjecture,
+	(?[I]: 
+		(
+			p__d__instance(I,c__Immigrating)
+		)
+	)
+).
+

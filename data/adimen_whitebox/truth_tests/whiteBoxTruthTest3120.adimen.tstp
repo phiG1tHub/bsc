@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest3120, conjecture,
+	(?[AGENT1,AGENT2]: 
+		(
+			(![DECLARE,OBLIGATION]: 
+				(
+					(
+						~ (
+							p__d__instance(OBLIGATION,c__Formula)
+						)
+					 |
+						~ (
+							p__d__instance(DECLARE,c__Declaring)
+						)
+					 |
+						~ (
+							p__confersObligation(OBLIGATION,DECLARE,AGENT1)
+						)
+					 |
+						~ (
+							p__confersObligation(OBLIGATION,DECLARE,AGENT2)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

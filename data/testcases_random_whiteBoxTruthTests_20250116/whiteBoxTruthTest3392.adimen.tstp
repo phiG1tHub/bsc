@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest3392, conjecture,
+	(?[FIGURE1,POINT,FIGURE2]: 
+		(
+			(
+				~ (
+					p__pointOfFigure(POINT,FIGURE1)
+				)
+			 |
+				~ (
+					p__pointOfFigure(POINT,FIGURE2)
+				)
+			)
+		)
+	)
+).
+

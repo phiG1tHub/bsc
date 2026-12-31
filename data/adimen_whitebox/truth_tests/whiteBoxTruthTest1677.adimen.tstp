@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest1677, conjecture,
+	(?[OBJ2,OBJ1,OBJ3]: 
+		(
+			(
+				~ (
+					p__d__instance(OBJ3,c__SelfConnectedObject)
+				)
+			 |
+				~ (
+					p__d__instance(OBJ1,c__SelfConnectedObject)
+				)
+			 |
+				~ (
+					p__d__instance(OBJ2,c__SelfConnectedObject)
+				)
+			 |
+				~ (
+					p__between(OBJ2,OBJ1,OBJ3)
+				)
+			)
+		)
+	)
+).
+

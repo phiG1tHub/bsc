@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest7555, conjecture,
+	(?[NUMBER,AGENT]: 
+		(
+			~ (
+				p__telephoneNumber(NUMBER,AGENT)
+			)
+		)
+	)
+).
+

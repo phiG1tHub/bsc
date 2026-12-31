@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest5407, conjecture,
+	(?[EYE]: 
+		(
+			p__capability(c__Seeing,c__instrument,EYE)
+		)
+	)
+).
+

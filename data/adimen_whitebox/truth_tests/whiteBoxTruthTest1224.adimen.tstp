@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest1224, conjecture,
+	(?[TERAUNIT,UNIT]: 
+		(
+			~ (
+				( f__MeasureFn2(c__1,TERAUNIT) = f__MeasureFn2(c__1000000000000,UNIT) )
+			)
+		)
+	)
+).
+

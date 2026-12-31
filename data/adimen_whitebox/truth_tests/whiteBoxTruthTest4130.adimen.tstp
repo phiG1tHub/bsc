@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest4130, conjecture,
+	(?[TL]: 
+		(
+			(
+				(
+					p__d__instance(TL,c__SelfConnectedObject)
+				)
+			 &
+				(
+					p__d__instance(TL,c__TelephoneLine)
+				)
+			)
+		)
+	)
+).
+

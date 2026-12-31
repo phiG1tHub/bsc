@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest4335, conjecture,
+	(?[B]: 
+		(
+			p__attribute(B,c__RoundShape)
+		)
+	)
+).
+

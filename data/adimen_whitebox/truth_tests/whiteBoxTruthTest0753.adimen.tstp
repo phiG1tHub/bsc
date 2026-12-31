@@ -1,0 +1,36 @@
+fof( whiteBoxTruthTest0753, conjecture,
+	(?[CLASS2,CLASS1,OBJ2,INFO]: 
+		(
+			(
+				~ (
+					p__d__subclass(CLASS2,c__ContentBearingPhysical)
+				)
+			 |
+				~ (
+					p__d__subclass(CLASS1,c__ContentBearingPhysical)
+				)
+			 |
+				~ (
+					p__d__instance(OBJ2,c__ContentBearingPhysical)
+				)
+			 |
+				~ (
+					p__d__instance(INFO,c__Proposition)
+				)
+			 |
+				~ (
+					p__subsumesContentClass(CLASS1,CLASS2)
+				)
+			 |
+				~ (
+					p__d__instance(OBJ2,CLASS2)
+				)
+			 |
+				~ (
+					p__containsInformation(OBJ2,INFO)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest7068, conjecture,
+	(?[X]: 
+		(
+			(![ST]: 
+				(
+					(
+						~ (
+							p__d__instance(ST,c__Rock)
+						)
+					 |
+						~ (
+							p__instrument(X,ST)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

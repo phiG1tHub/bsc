@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest4241, conjecture,
+	(?[TANK]: 
+		(
+			p__d__instance(TANK,c__FluidContainer)
+		)
+	)
+).
+

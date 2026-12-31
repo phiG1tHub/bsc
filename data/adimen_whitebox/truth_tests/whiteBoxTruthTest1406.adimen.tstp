@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest1406, conjecture,
+	(?[INTERVAL]: 
+		(
+			(![POINT]: 
+				(
+					(
+						~ (
+							p__d__instance(POINT,c__TimePoint)
+						)
+					 |
+						~ (
+							p__temporalPart(POINT,INTERVAL)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

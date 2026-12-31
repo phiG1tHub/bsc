@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest4551, conjecture,
+	(?[PERSON]: 
+		(
+			(
+				~ (
+					p__d__instance(PERSON,c__Object)
+				)
+			 |
+				~ (
+					p__attribute(PERSON,c__Cancer)
+				)
+			)
+		)
+	)
+).
+

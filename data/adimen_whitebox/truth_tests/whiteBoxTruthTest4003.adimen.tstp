@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest4003, conjecture,
+	(?[F]: 
+		(
+			p__d__instance(F,c__Face)
+		)
+	)
+).
+

@@ -1,0 +1,36 @@
+fof( whiteBoxTruthTest1667, conjecture,
+	(?[OBJ]: 
+		(
+			(
+				~ (
+					p__d__instance(OBJ,c__Object)
+				)
+			 |
+				(?[PART1,PART2]: 
+					(
+						(
+							(
+								p__d__instance(PART2,c__Object)
+							)
+						 &
+							(
+								p__d__instance(PART1,c__Object)
+							)
+						 &
+							(
+								( OBJ = f__MereologicalSumFn2(PART1,PART2) )
+							)
+						 &
+							(
+								~ (
+									p__connected(PART1,PART2)
+								)
+							)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

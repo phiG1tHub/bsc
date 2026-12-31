@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest0749, conjecture,
+	(?[CLASS1,CLASS2]: 
+		(
+			(
+				~ (
+					p__d__subclass(CLASS2,c__ContentBearingPhysical)
+				)
+			 |
+				~ (
+					p__d__subclass(CLASS1,c__ContentBearingPhysical)
+				)
+			 |
+				~ (
+					p__equivalentContentClass(CLASS1,CLASS2)
+				)
+			)
+		)
+	)
+).
+

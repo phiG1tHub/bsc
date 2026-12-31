@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest3989, conjecture,
+	(?[W,WP,P]: 
+		(
+			(
+				(
+					p__d__instance(WP,c__WatercolorPaint)
+				)
+			 &
+				(
+					p__d__instance(P,c__Painting)
+				)
+			 &
+				(
+					p__resource(P,WP)
+				)
+			 &
+				(
+					p__result(P,W)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest2590, conjecture,
+	(?[HEAR,OBJ]: 
+		(
+			(
+				(
+					p__d__instance(OBJ,c__Object)
+				)
+			 &
+				(
+					p__d__instance(HEAR,c__Hearing)
+				)
+			 &
+				(
+					p__patient(HEAR,OBJ)
+				)
+			)
+		)
+	)
+).
+

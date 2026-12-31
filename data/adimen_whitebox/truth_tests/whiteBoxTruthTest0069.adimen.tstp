@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest0069, conjecture,
+	(?[REL1,INST1,INST2,INST3,INST4]: 
+		(
+			p__d__holds5(REL1,INST1,INST2,INST3,INST4)
+		)
+	)
+).
+

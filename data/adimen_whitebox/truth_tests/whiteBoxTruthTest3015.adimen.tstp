@@ -1,0 +1,30 @@
+fof( whiteBoxTruthTest3015, conjecture,
+	(?[MACHINE,COMP1,COMP2]: 
+		(
+			(
+				(
+					p__d__instance(COMP1,c__EngineeringComponent)
+				)
+			 &
+				(
+					p__d__instance(COMP2,c__EngineeringComponent)
+				)
+			 &
+				(
+					~ (
+						( COMP1 = COMP2 )
+					)
+				)
+			 &
+				(
+					p__part(COMP1,MACHINE)
+				)
+			 &
+				(
+					p__part(COMP2,MACHINE)
+				)
+			)
+		)
+	)
+).
+

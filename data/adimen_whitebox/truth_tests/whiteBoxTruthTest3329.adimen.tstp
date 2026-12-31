@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest3329, conjecture,
+	(?[FORMULA,AGENT2]: 
+		(
+			p__holdsRight(FORMULA,AGENT2)
+		)
+	)
+).
+

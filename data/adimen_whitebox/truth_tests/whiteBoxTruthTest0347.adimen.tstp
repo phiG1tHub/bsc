@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest0347, conjecture,
+	(?[AGENT,PROC]: 
+		(
+			(
+				(
+					p__d__instance(PROC,c__Process)
+				)
+			 &
+				(
+					p__agent(PROC,AGENT)
+				)
+			)
+		)
+	)
+).
+

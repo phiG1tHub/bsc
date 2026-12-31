@@ -1,0 +1,40 @@
+fof( whiteBoxTruthTest2760, conjecture,
+	(?[CLOUD,PART]: 
+		(
+			(![WATER,MEASURE1,MEASURE2]: 
+				(
+					(
+						~ (
+							p__d__instance(MEASURE1,c__PhysicalQuantity)
+						)
+					 |
+						~ (
+							p__d__instance(MEASURE2,c__PhysicalQuantity)
+						)
+					 |
+						~ (
+							p__d__instance(WATER,c__Water)
+						)
+					 |
+						~ (
+							p__part(WATER,CLOUD)
+						)
+					 |
+						~ (
+							p__measure(WATER,MEASURE1)
+						)
+					 |
+						~ (
+							p__measure(PART,MEASURE2)
+						)
+					 |
+						~ (
+							p__greaterThan(MEASURE1,MEASURE2)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

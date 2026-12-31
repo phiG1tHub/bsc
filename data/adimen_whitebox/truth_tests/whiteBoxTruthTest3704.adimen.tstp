@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest3704, conjecture,
+	(?[O,G]: 
+		(
+			(
+				(
+					p__d__instance(O,c__Artifact)
+				)
+			 &
+				(
+					p__d__instance(G,c__Device)
+				)
+			 &
+				(
+					p__powerPlant(G,O)
+				)
+			)
+		)
+	)
+).
+

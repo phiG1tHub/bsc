@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest1942, conjecture,
+	(?[ORGANISM,DIGEST]: 
+		(
+			(
+				(
+					p__d__instance(ORGANISM,c__Agent)
+				)
+			 &
+				(
+					p__d__instance(DIGEST,c__Digesting)
+				)
+			 &
+				(
+					p__agent(DIGEST,ORGANISM)
+				)
+			)
+		)
+	)
+).
+

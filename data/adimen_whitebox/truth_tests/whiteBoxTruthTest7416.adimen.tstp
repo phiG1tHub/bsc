@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest7416, conjecture,
+	(?[CHAR,STRING]: 
+		(
+			(
+				~ (
+					p__d__instance(STRING,c__SymbolicString)
+				)
+			 |
+				~ (
+					p__part(CHAR,STRING)
+				)
+			 |
+				~ (
+					p__d__instance(CHAR,c__Character)
+				)
+			)
+		)
+	)
+).
+

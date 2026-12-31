@@ -1,0 +1,48 @@
+fof( whiteBoxTruthTest2528, conjecture,
+	(?[CONTEST]: 
+		(
+			(![AGENT1,AGENT2,PURP1,PURP2]: 
+				(
+					(
+						~ (
+							p__d__instance(AGENT1,c__CognitiveAgent)
+						)
+					 |
+						~ (
+							p__d__instance(AGENT2,c__CognitiveAgent)
+						)
+					 |
+						~ (
+							p__d__instance(PURP1,c__Formula)
+						)
+					 |
+						~ (
+							p__d__instance(PURP2,c__Formula)
+						)
+					 |
+						~ (
+							p__agent(CONTEST,AGENT1)
+						)
+					 |
+						~ (
+							p__agent(CONTEST,AGENT2)
+						)
+					 |
+						~ (
+							p__hasPurposeForAgent(CONTEST,PURP1,AGENT1)
+						)
+					 |
+						~ (
+							p__hasPurposeForAgent(CONTEST,PURP2,AGENT2)
+						)
+					 |
+						( AGENT1 = AGENT2 )
+					 |
+						( PURP1 = PURP2 )
+					)
+				)
+			)
+		)
+	)
+).
+

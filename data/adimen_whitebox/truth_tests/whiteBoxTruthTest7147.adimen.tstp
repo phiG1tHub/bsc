@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest7147, conjecture,
+	(?[PERSON2,ORG,PERSON1]: 
+		(
+			~ (
+				p__subordinateInOrganization(ORG,PERSON1,PERSON2)
+			)
+		)
+	)
+).
+

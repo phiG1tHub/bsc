@@ -1,0 +1,22 @@
+fof( whiteBoxTruthTest6710, conjecture,
+	(?[WAR,NATION,AGENT]: 
+		(
+			(
+				(
+					p__d__instance(AGENT,c__GeopoliticalArea)
+				)
+			 &
+				(
+					p__contestParticipant(WAR,AGENT)
+				)
+			 &
+				(
+					~ (
+						p__geopoliticalSubdivision(AGENT,NATION)
+					)
+				)
+			)
+		)
+	)
+).
+

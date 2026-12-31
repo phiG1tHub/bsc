@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest0217, conjecture,
+	(?[SUBSTANCE1,SUBSTANCE2,CLASS]: 
+		(
+			(
+				(
+					p__d__instance(SUBSTANCE2,c__Substance)
+				)
+			 &
+				(
+					p__d__instance(SUBSTANCE1,c__Substance)
+				)
+			 &
+				(
+					p__piece(SUBSTANCE1,SUBSTANCE2)
+				)
+			 &
+				(
+					p__d__instance(SUBSTANCE1,CLASS)
+				)
+			)
+		)
+	)
+).
+include('../../../../data/adimen.sumo.tstp').

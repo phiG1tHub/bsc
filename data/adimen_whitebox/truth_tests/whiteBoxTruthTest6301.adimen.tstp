@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest6301, conjecture,
+	(?[SHOT,PIECE]: 
+		(
+			(
+				(
+					p__d__instance(PIECE,c__GamePiece)
+				)
+			 &
+				(
+					p__patient(SHOT,PIECE)
+				)
+			)
+		)
+	)
+).
+

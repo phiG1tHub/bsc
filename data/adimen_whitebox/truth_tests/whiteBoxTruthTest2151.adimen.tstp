@@ -1,0 +1,40 @@
+fof( whiteBoxTruthTest2151, conjecture,
+	(?[O1,D2,P,T1,T2,T]: 
+		(
+			(
+				(
+					p__d__instance(T,c__Translocation)
+				)
+			 &
+				(
+					p__origin(T,O1)
+				)
+			 &
+				(
+					p__destination(T,D2)
+				)
+			 &
+				(
+					p__subProcess(T1,T)
+				)
+			 &
+				(
+					p__subProcess(T2,T)
+				)
+			 &
+				(
+					p__experiencer(T,P)
+				)
+			 &
+				(
+					p__starts(f__WhenFn1(T1),f__WhenFn1(T))
+				)
+			 &
+				(
+					p__finishes(f__WhenFn1(T2),f__WhenFn1(T))
+				)
+			)
+		)
+	)
+).
+

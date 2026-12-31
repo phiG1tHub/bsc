@@ -1,0 +1,32 @@
+fof( whiteBoxTruthTest2460, conjecture,
+	(?[COMMUNICATE,PHYS,ENTITY,AGENT1,AGENT2]: 
+		(
+			(
+				(
+					p__refers(PHYS,ENTITY)
+				)
+			 &
+				(
+					p__patient(COMMUNICATE,PHYS)
+				)
+			 &
+				(
+					p__d__instance(AGENT1,c__CognitiveAgent)
+				)
+			 &
+				(
+					p__agent(COMMUNICATE,AGENT1)
+				)
+			 &
+				(
+					p__d__instance(AGENT2,c__CognitiveAgent)
+				)
+			 &
+				(
+					p__destination(COMMUNICATE,AGENT2)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest2248, conjecture,
+	(?[TRANS]: 
+		(
+			p__d__instance(TRANS,c__FinancialTransaction)
+		)
+	)
+).
+

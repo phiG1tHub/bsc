@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest7328, conjecture,
+	(?[TRANSPORT,DRIVER]: 
+		(
+			p__transported(TRANSPORT,DRIVER)
+		)
+	)
+).
+

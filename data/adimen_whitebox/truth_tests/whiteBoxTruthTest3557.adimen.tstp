@@ -1,0 +1,36 @@
+fof( whiteBoxTruthTest3557, conjecture,
+	(?[CLUB,MEM1,MEM2]: 
+		(
+			(
+				~ (
+					p__d__instance(MEM1,c__SelfConnectedObject)
+				)
+			 |
+				~ (
+					p__d__instance(MEM1,c__CognitiveAgent)
+				)
+			 |
+				~ (
+					p__d__instance(MEM2,c__SelfConnectedObject)
+				)
+			 |
+				~ (
+					p__d__instance(MEM2,c__CognitiveAgent)
+				)
+			 |
+				~ (
+					p__d__instance(CLUB,c__Club)
+				)
+			 |
+				~ (
+					p__member(MEM1,CLUB)
+				)
+			 |
+				~ (
+					p__member(MEM2,CLUB)
+				)
+			)
+		)
+	)
+).
+

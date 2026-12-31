@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest0777, conjecture,
+	(?[PROCESS,PROP]: 
+		(
+			p__realization(PROCESS,PROP)
+		)
+	)
+).
+

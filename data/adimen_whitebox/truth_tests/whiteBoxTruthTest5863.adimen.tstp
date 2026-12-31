@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest5863, conjecture,
+	(?[PROGRAM]: 
+		(
+			p__d__subclass(PROGRAM,c__NewsProgram)
+		)
+	)
+).
+

@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest7315, conjecture,
+	(?[TRANSPORT,VEHICLE]: 
+		(
+			~ (
+				p__conveyance(TRANSPORT,VEHICLE)
+			)
+		)
+	)
+).
+

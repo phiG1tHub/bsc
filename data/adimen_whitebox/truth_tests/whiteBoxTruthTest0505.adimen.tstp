@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest0505, conjecture,
+	(?[REL]: 
+		(
+			p__d__instance(REL,c__ObjectAttitude)
+		)
+	)
+).
+

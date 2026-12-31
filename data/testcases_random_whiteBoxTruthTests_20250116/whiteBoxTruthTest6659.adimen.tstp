@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest6659, conjecture,
+	(?[E]: 
+		(
+			p__attribute(E,c__Headache)
+		)
+	)
+).
+

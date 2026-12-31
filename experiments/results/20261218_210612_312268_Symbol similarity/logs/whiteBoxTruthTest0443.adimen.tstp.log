@@ -1,0 +1,253 @@
+
+%---------------- iProver v3.9.4 (pre CASC 2026/SMT-COMP 2026) ----------------%
+
+------  iProver source info
+
+git: date: 2026-07-15 21:01:46 +0100
+git: sha1: e055a71c9287ac001d47ecb15303e0d983f23848
+git: non_committed_changes: true
+
+------ Parsing...
+------ Clausification by vclausify_rel  & Parsing by iProver...
+
+Time_out_real
+Time Out Real
+
+------                               Statistics
+
+------ Problem properties
+
+clauses:                                0
+conjectures:                            0
+epr:                                    0
+horn:                                   0
+ground:                                 0
+unary:                                  0
+binary:                                 0
+lits:                                   0
+lits_eq:                                0
+fd_pure:                                0
+fd_pseudo:                              0
+fd_cond:                                0
+fd_pseudo_cond:                         0
+ac_symbols:                             undef
+
+------ General
+
+abstr_ref_over_cycles:                  0
+abstr_ref_under_cycles:                 0
+gc_basic_clause_elim:                   0
+num_of_symbols:                         97
+num_of_terms:                           171
+
+parsing_time:                           60.001
+unif_index_cands_time:                  0.
+unif_index_add_time:                    0.
+orderings_time:                         0.
+out_proof_time:                         0.
+total_time:                             60.013
+
+------ Preprocessing
+
+num_of_splits:                          0
+num_of_fresh_symb:                      10
+num_of_reused_defs:                     0
+num_eq_ax_congr_red:                    0
+num_of_sem_filtered_clauses:            0
+num_of_subtypes:                        0
+monotx_restored_types:                  0
+sat_num_of_epr_types:                   0
+sat_num_of_non_cyclic_types:            0
+sat_guarded_non_collapsed_types:        0
+num_pure_diseq_elim:                    0
+simp_replaced_by:                       0
+res_preprocessed:                       0
+sup_preprocessed:                       0
+prep_upred:                             0
+prep_unflattend:                        0
+prep_well_definedness:                  0
+smt_new_axioms:                         0
+pred_elim_cands:                        0
+pred_elim:                              0
+pred_elim_cl:                           0
+pred_elim_cycles:                       0
+merged_defs:                            0
+merged_defs_ncl:                        0
+bin_hyper_res:                          0
+prep_cycles:                            0
+
+splitting_time:                         0.
+sem_filter_time:                        0.
+monotx_time:                            0.
+subtype_inf_time:                       0.
+res_prep_time:                          0.
+sup_prep_time:                          0.
+pred_elim_time:                         0.
+bin_hyper_res_time:                     0.
+prep_time_total:                        0.
+
+------ Propositional Solver
+
+prop_solver_calls:                      0
+prop_fast_solver_calls:                 0
+smt_solver_calls:                       0
+smt_fast_solver_calls:                  0
+prop_num_of_clauses:                    0
+prop_preprocess_simplified:             0
+prop_fo_subsumed:                       0
+
+prop_solver_time:                       0.
+prop_fast_solver_time:                  0.
+prop_unsat_core_time:                   0.
+smt_solver_time:                        0.
+smt_fast_solver_time:                   0.
+
+------ QBF
+
+qbf_q_res:                              0
+qbf_num_tautologies:                    0
+qbf_prep_cycles:                        0
+
+------ BMC1
+
+bmc1_current_bound:                     -1
+bmc1_last_solved_bound:                 -1
+bmc1_unsat_core_size:                   -1
+bmc1_unsat_core_parents_size:           -1
+bmc1_merge_next_fun:                    0
+
+bmc1_unsat_core_clauses_time:           0.
+
+------ Instantiation
+
+inst_num_of_clauses:                    undef
+inst_num_in_passive:                    undef
+inst_num_in_active:                     0
+inst_num_of_loops:                      0
+inst_num_in_unprocessed:                0
+inst_num_of_learning_restarts:          0
+inst_num_moves_active_passive:          0
+inst_lit_activity:                      0
+inst_lit_activity_moves:                0
+inst_num_tautologies:                   0
+inst_num_prop_implied:                  0
+inst_num_existing_simplified:           0
+inst_num_eq_res_simplified:             0
+inst_num_child_elim:                    0
+inst_num_of_dismatching_blockings:      0
+inst_num_of_non_proper_insts:           0
+inst_num_of_duplicates:                 0
+inst_inst_num_from_inst_to_res:         0
+
+inst_time_sim_new:                      0.
+inst_time_sim_given:                    0.
+inst_time_dismatching_checking:         0.
+inst_time_total:                        0.
+
+------ Resolution
+
+res_num_of_clauses:                     undef
+res_num_in_passive:                     undef
+res_num_in_active:                      0
+res_num_of_loops:                       0
+res_forward_subset_subsumed:            0
+res_backward_subset_subsumed:           0
+res_forward_subsumed:                   0
+res_backward_subsumed:                  0
+res_forward_subsumption_resolution:     0
+res_backward_subsumption_resolution:    0
+res_clause_to_clause_subsumption:       0
+res_subs_bck_cnt:                       0
+res_orphan_elimination:                 0
+res_tautology_del:                      0
+res_num_eq_res_simplified:              0
+res_num_sel_changes:                    0
+res_moves_from_active_to_pass:          0
+
+res_time_sim_new:                       0.
+res_time_sim_fw_given:                  0.
+res_time_sim_bw_given:                  0.
+res_time_total:                         0.
+
+------ Superposition
+
+sup_num_of_clauses:                     undef
+sup_num_in_active:                      undef
+sup_num_in_passive:                     undef
+sup_num_of_loops:                       0
+sup_fw_superposition:                   0
+sup_bw_superposition:                   0
+sup_eq_factoring:                       0
+sup_eq_resolution:                      0
+sup_immediate_simplified:               0
+sup_given_eliminated:                   0
+comparisons_done:                       0
+comparisons_avoided:                    0
+comparisons_inc_criteria:               0
+sup_deep_cl_discarded:                  0
+sup_num_of_deepenings:                  0
+sup_num_of_restarts:                    0
+
+sup_time_generating:                    0.
+sup_time_sim_fw_full:                   0.
+sup_time_sim_bw_full:                   0.
+sup_time_sim_fw_immed:                  0.
+sup_time_sim_bw_immed:                  0.
+sup_time_prep_sim_fw_input:             0.
+sup_time_prep_sim_bw_input:             0.
+sup_time_total:                         0.
+
+------ Simplifications
+
+sim_repeated:                           0
+sim_fw_subset_subsumed:                 0
+sim_bw_subset_subsumed:                 0
+sim_fw_subsumed:                        0
+sim_bw_subsumed:                        0
+sim_fw_subsumption_res:                 0
+sim_bw_subsumption_res:                 0
+sim_fw_unit_subs:                       0
+sim_bw_unit_subs:                       0
+sim_tautology_del:                      0
+sim_eq_tautology_del:                   0
+sim_eq_res_simp:                        0
+sim_fw_demodulated:                     0
+sim_bw_demodulated:                     0
+sim_encompassment_demod:                0
+sim_demod_cache_hit_pos:                0
+sim_demod_cache_hit_neg:                0
+sim_demod_cache_miss:                   0
+sim_light_normalised:                   0
+sim_ac_normalised:                      0
+sim_joinable_taut:                      0
+sim_joinable_simp:                      0
+sim_fw_ac_demod:                        0
+sim_bw_ac_demod:                        0
+sim_smt_subsumption:                    0
+sim_smt_simplified:                     0
+sim_ground_joinable:                    0
+sim_bw_ground_joinable:                 0
+sim_connectedness:                      0
+
+sim_time_fw_subset_subs:                0.
+sim_time_bw_subset_subs:                0.
+sim_time_fw_subs:                       0.
+sim_time_bw_subs:                       0.
+sim_time_fw_subs_res:                   0.
+sim_time_bw_subs_res:                   0.
+sim_time_fw_unit_subs:                  0.
+sim_time_bw_unit_subs:                  0.
+sim_time_tautology_del:                 0.
+sim_time_eq_tautology_del:              0.
+sim_time_eq_res_simp:                   0.
+sim_time_fw_demod:                      0.
+sim_time_bw_demod:                      0.
+sim_time_light_norm:                    0.
+sim_time_joinable:                      0.
+sim_time_ac_norm:                       0.
+sim_time_fw_ac_demod:                   0.
+sim_time_bw_ac_demod:                   0.
+sim_time_smt_subs:                      0.
+sim_time_fw_gjoin:                      0.
+sim_time_fw_connected:                  0.
+

@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest5390, conjecture,
+	(?[O]: 
+		(
+			(![S]: 
+				(
+					(
+						~ (
+							p__d__instance(S,c__Skin)
+						)
+					 |
+						~ (
+							p__part(O,S)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

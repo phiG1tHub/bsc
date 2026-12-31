@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest4195, conjecture,
+	(?[X,MATTRESS,WATER]: 
+		(
+			(
+				(
+					p__d__instance(MATTRESS,c__CorpuscularObject)
+				)
+			 &
+				(
+					p__component(MATTRESS,X)
+				)
+			 &
+				(
+					p__contains(MATTRESS,WATER)
+				)
+			 &
+				(
+					p__d__instance(WATER,c__Water)
+				)
+			)
+		)
+	)
+).
+

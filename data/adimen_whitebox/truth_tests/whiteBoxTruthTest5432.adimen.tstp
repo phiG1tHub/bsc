@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest5432, conjecture,
+	(?[HORMONE]: 
+		(
+			(![PROC,GLAND]: 
+				(
+					(
+						~ (
+							p__d__instance(PROC,c__Process)
+						)
+					 |
+						~ (
+							p__d__instance(GLAND,c__ThyroidGland)
+						)
+					 |
+						~ (
+							p__instrument(PROC,GLAND)
+						)
+					 |
+						~ (
+							p__result(PROC,HORMONE)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest2612, conjecture,
+	(?[EMIT,SOUND]: 
+		(
+			(
+				(
+					p__d__instance(SOUND,c__Agent)
+				)
+			 &
+				(
+					p__d__instance(EMIT,c__RadiatingSound)
+				)
+			 &
+				(
+					p__agent(EMIT,SOUND)
+				)
+			)
+		)
+	)
+).
+

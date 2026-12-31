@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest5099, conjecture,
+	(?[OBJ,REGION]: 
+		(
+			p__orientation(OBJ,REGION,c__Inside)
+		)
+	)
+).
+

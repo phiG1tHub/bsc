@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest5597, conjecture,
+	(?[CHART]: 
+		(
+			~ (
+				p__d__instance(CHART,c__Chart)
+			)
+		)
+	)
+).
+

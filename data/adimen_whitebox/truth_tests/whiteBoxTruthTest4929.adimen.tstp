@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest4929, conjecture,
+	(?[A,C]: 
+		(
+			(
+				(
+					p__d__instance(C,c__Agriculture)
+				)
+			 &
+				(
+					p__eventLocated(C,A)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest2391, conjecture,
+	(?[SUBSTANCE1,SUBSTANCE2,PROC]: 
+		(
+			(
+				~ (
+					p__d__instance(PROC,c__Process)
+				)
+			 |
+				~ (
+					p__resource(PROC,SUBSTANCE1)
+				)
+			 |
+				~ (
+					p__result(PROC,SUBSTANCE2)
+				)
+			 |
+				~ (
+					p__d__instance(SUBSTANCE1,c__CompoundSubstance)
+				)
+			 |
+				~ (
+					p__d__instance(SUBSTANCE2,c__ElementalSubstance)
+				)
+			)
+		)
+	)
+).
+

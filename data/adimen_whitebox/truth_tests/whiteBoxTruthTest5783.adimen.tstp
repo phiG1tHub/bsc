@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest5783, conjecture,
+	(?[RECORD,INFO,SOUND]: 
+		(
+			(
+				(
+					p__d__instance(INFO,c__Proposition)
+				)
+			 &
+				(
+					p__containsInformation(RECORD,INFO)
+				)
+			 &
+				(
+					p__realization(SOUND,INFO)
+				)
+			 &
+				(
+					p__d__instance(SOUND,c__RadiatingSound)
+				)
+			)
+		)
+	)
+).
+

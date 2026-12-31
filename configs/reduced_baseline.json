@@ -1,0 +1,20 @@
+{
+  "extends": "baseline.json",
+  "runner": {
+    "experiment_label": "reduced-baseline-fifo-shortest",
+    "interactive": false,
+    "prover_flags": [
+      "--schedule", "none",
+      "--preprocessing_flag", "false",
+      "--resolution_flag", "false",
+      "--instantiation_flag", "false",
+      "--superposition_flag", "true",
+      "--sup_iter_deepening", "0",
+      "--comb_sup_deep_mult", "0",
+      "--sup_passive_queue_type", "priority_queues",
+      "--sup_passive_queues", "[[+age];[-num_symb]]",
+      "--sup_passive_queues_freq", "[1;1]"
+    ]
+  },
+  "agent": null
+}

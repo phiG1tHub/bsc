@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest5709, conjecture,
+	(?[ATTR,PROP,AGENT,AGREEMENT]: 
+		(
+			p__agreementClause(PROP,ATTR,AGREEMENT,AGENT)
+		)
+	)
+).
+

@@ -1,0 +1,32 @@
+fof( whiteBoxTruthTest4623, conjecture,
+	(?[ROAD,CITY,COUNTRY,PLACE,AGENT]: 
+		(
+			(
+				~ (
+					p__d__instance(COUNTRY,c__Nation)
+				)
+			 |
+				~ (
+					p__d__instance(CITY,c__City)
+				)
+			 |
+				~ (
+					p__d__instance(ROAD,c__Roadway)
+				)
+			 |
+				~ (
+					p__d__instance(PLACE,c__PostalPlace)
+				)
+			 |
+				~ (
+					p__d__instance(AGENT,c__Agent)
+				)
+			 |
+				~ (
+					( f__StreetAddressFn4(PLACE,ROAD,CITY,COUNTRY) = AGENT )
+				)
+			)
+		)
+	)
+).
+

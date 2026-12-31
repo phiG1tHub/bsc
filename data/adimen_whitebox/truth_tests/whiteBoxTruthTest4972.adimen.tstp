@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest4972, conjecture,
+	(?[COMPOUND]: 
+		(
+			(![CARBON]: 
+				(
+					(
+						~ (
+							p__d__instance(CARBON,c__Carbon)
+						)
+					 |
+						~ (
+							p__part(CARBON,COMPOUND)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

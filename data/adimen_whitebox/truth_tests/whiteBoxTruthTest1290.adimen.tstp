@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest1290, conjecture,
+	(?[NUMBER]: 
+		(
+			~ (
+				( f__MeasureFn2(NUMBER,c__AngularDegree) = f__MeasureFn2(f__MultiplicationFn2(NUMBER,f__DivisionFn2(c__Pi,c__180)),c__Radian) )
+			)
+		)
+	)
+).
+

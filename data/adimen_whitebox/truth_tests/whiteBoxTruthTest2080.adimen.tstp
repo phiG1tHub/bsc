@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest2080, conjecture,
+	(?[EVENT,OBJ]: 
+		(
+			(
+				(
+					p__d__instance(OBJ,c__Agent)
+				)
+			 &
+				(
+					p__d__instance(EVENT,c__Translocation)
+				)
+			 &
+				(
+					p__changesLocation(EVENT,OBJ)
+				)
+			)
+		)
+	)
+).
+

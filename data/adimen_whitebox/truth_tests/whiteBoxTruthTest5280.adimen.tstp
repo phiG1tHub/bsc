@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest5280, conjecture,
+	(?[ANIMAL]: 
+		(
+			~ (
+				p__capability(c__Breathing,c__experiencer,ANIMAL)
+			)
+		)
+	)
+).
+

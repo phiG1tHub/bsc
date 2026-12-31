@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest6692, conjecture,
+	(?[D]: 
+		(
+			p__d__instance(D,c__Diluting)
+		)
+	)
+).
+

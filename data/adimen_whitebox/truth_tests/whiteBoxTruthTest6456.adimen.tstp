@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest6456, conjecture,
+	(?[INSTALL,DEVICE]: 
+		(
+			(
+				(
+					p__d__instance(INSTALL,c__Installing)
+				)
+			 &
+				(
+					p__patient(INSTALL,DEVICE)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,26 @@
+fof( whiteBoxTruthTest5458, conjecture,
+	(?[P,O]: 
+		(
+			(
+				(
+					p__d__instance(O,c__Object)
+				)
+			 &
+				(
+					p__attribute(O,P)
+				)
+			 &
+				(
+					p__d__instance(P,c__Fingerprint)
+				)
+			 &
+				(
+					~ (
+						p__d__instance(O,c__Finger)
+					)
+				)
+			)
+		)
+	)
+).
+

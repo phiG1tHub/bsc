@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest5801, conjecture,
+	(?[DSTORE]: 
+		(
+			(
+				~ (
+					p__d__instance(DSTORE,c__DataStorageDevice)
+				)
+			 |
+				~ (
+					p__attribute(DSTORE,c__Blank)
+				)
+			)
+		)
+	)
+).
+

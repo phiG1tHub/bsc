@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest5543, conjecture,
+	(?[EXPRESS]: 
+		(
+			p__d__instance(EXPRESS,c__FacialExpression)
+		)
+	)
+).
+

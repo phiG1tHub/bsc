@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest6477, conjecture,
+	(?[B,C,S]: 
+		(
+			(
+				(
+					p__d__instance(C,c__Covering)
+				)
+			 &
+				(
+					p__instrument(C,S)
+				)
+			 &
+				(
+					p__d__instance(S,c__Soil)
+				)
+			 &
+				(
+					p__subProcess(C,B)
+				)
+			)
+		)
+	)
+).
+

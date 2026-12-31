@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest3069, conjecture,
+	(?[P,FAMILY]: 
+		(
+			( f__ImmediateFamilyFn1(P) = FAMILY )
+		)
+	)
+).
+

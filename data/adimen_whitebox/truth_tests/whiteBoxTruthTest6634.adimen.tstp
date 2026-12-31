@@ -1,0 +1,44 @@
+fof( whiteBoxTruthTest6634, conjecture,
+	(?[OBJ1,OBJ2]: 
+		(
+			(![LEVEL1,LEVEL2,BUILDING]: 
+				(
+					(
+						~ (
+							p__d__instance(LEVEL1,c__BuildingLevel)
+						)
+					 |
+						~ (
+							p__d__instance(LEVEL2,c__BuildingLevel)
+						)
+					 |
+						~ (
+							p__d__instance(BUILDING,c__Building)
+						)
+					 |
+						~ (
+							p__part(LEVEL1,BUILDING)
+						)
+					 |
+						~ (
+							p__part(LEVEL2,BUILDING)
+						)
+					 |
+						~ (
+							p__located(OBJ1,LEVEL1)
+						)
+					 |
+						~ (
+							p__located(OBJ2,LEVEL2)
+						)
+					 |
+						~ (
+							p__orientation(LEVEL1,LEVEL2,c__Below)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

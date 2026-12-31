@@ -1,0 +1,18 @@
+{
+  "extends": "reduced_baseline_adimen_1000.json",
+  "runner": {
+    "experiment_label": "adimen-1000-fifo-prover",
+    "timeout": 15,
+    "jobs": 16,
+    "prover_flags": [
+      "--schedule", "none",
+      "--preprocessing_flag", "false",
+      "--resolution_flag", "false",
+      "--instantiation_flag", "false",
+      "--superposition_flag", "true",
+      "--sup_iter_deepening", "0",
+      "--comb_sup_deep_mult", "0",
+      "--sup_passive_queue_type", "queue"
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest3756, conjecture,
+	(?[X]: 
+		(
+			(![PROC,ORG]: 
+				(
+					(
+						~ (
+							p__d__instance(ORG,c__Organism)
+						)
+					 |
+						~ (
+							p__d__instance(PROC,c__PhysiologicProcess)
+						)
+					 |
+						~ (
+							p__result(PROC,X)
+						)
+					 |
+						~ (
+							p__agent(PROC,ORG)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

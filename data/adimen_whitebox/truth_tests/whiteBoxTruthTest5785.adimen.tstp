@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest5785, conjecture,
+	(?[REC,PHYS]: 
+		(
+			(
+				~ (
+					p__d__instance(PHYS,c__ContentBearingPhysical)
+				)
+			 |
+				~ (
+					p__d__instance(REC,c__ContentBearingObject)
+				)
+			 |
+				~ (
+					p__record(REC,PHYS)
+				)
+			)
+		)
+	)
+).
+

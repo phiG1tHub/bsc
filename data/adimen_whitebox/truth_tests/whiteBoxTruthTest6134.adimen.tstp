@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest6134, conjecture,
+	(?[F]: 
+		(
+			(![D]: 
+				(
+					(
+						~ (
+							p__d__instance(D,c__Death)
+						)
+					 |
+						~ (
+							p__refers(F,D)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

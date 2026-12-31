@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest1476, conjecture,
+	(?[POINT1,POINT2,POINT3]: 
+		(
+			(
+				(
+					p__d__instance(POINT3,c__TimePoint)
+				)
+			 &
+				(
+					p__d__instance(POINT2,c__TimePoint)
+				)
+			 &
+				(
+					p__d__instance(POINT1,c__TimePoint)
+				)
+			 &
+				(
+					p__temporallyBetweenOrEqual(POINT1,POINT2,POINT3)
+				)
+			)
+		)
+	)
+).
+

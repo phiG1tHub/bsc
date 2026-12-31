@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest2439, conjecture,
+	(?[PUB,TEXT]: 
+		(
+			(
+				(
+					p__d__instance(PUB,c__Publication)
+				)
+			 &
+				(
+					p__patient(PUB,TEXT)
+				)
+			)
+		)
+	)
+).
+

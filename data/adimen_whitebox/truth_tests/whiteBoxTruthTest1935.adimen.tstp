@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest1935, conjecture,
+	(?[ACT]: 
+		(
+			p__d__instance(ACT,c__Eating)
+		)
+	)
+).
+

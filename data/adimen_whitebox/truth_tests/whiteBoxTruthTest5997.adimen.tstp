@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest5997, conjecture,
+	(?[C]: 
+		(
+			p__d__instance(C,c__Chimney)
+		)
+	)
+).
+

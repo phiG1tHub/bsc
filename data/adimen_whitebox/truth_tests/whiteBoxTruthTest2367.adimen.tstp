@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest2367, conjecture,
+	(?[DETACH]: 
+		(
+			~ (
+				p__d__instance(DETACH,c__Detaching)
+			)
+		)
+	)
+).
+

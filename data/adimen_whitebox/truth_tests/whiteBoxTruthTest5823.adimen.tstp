@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest5823, conjecture,
+	(?[X]: 
+		(
+			~ (
+				p__d__instance(X,c__VideoRecording)
+			)
+		)
+	)
+).
+

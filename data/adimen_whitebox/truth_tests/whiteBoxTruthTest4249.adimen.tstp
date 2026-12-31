@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest4249, conjecture,
+	(?[CUP,STUFF]: 
+		(
+			(
+				~ (
+					p__d__instance(CUP,c__SelfConnectedObject)
+				)
+			 |
+				~ (
+					p__d__instance(STUFF,c__Object)
+				)
+			 |
+				~ (
+					p__d__instance(CUP,c__DrinkingCup)
+				)
+			 |
+				~ (
+					p__contains(CUP,STUFF)
+				)
+			)
+		)
+	)
+).
+

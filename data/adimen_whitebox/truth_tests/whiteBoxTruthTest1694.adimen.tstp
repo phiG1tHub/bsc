@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest1694, conjecture,
+	(?[PROCESS,OBJ,TIME]: 
+		(
+			~ (
+				p__overlapsSpatially(f__WhereFn2(PROCESS,TIME),OBJ)
+			)
+		)
+	)
+).
+

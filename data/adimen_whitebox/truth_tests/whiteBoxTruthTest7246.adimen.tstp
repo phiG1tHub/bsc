@@ -1,0 +1,36 @@
+fof( whiteBoxTruthTest7246, conjecture,
+	(?[P,F]: 
+		(
+			(
+				~ (
+					p__d__instance(P,c__Human)
+				)
+			 |
+				~ (
+					p__d__instance(F,c__Man)
+				)
+			 |
+				(![M]: 
+					(
+						(
+							~ (
+								p__d__instance(M,c__Human)
+							)
+						 |
+							~ (
+								p__mother(P,M)
+							)
+						 |
+							~ (
+								p__spouse(F,M)
+							)
+						 |
+							p__father(P,F)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

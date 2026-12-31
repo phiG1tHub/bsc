@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest0661, conjecture,
+	(?[THING,PURPOSE]: 
+		(
+			(
+				~ (
+					p__d__instance(PURPOSE,c__Formula)
+				)
+			 |
+				~ (
+					p__d__instance(THING,c__Physical)
+				)
+			 |
+				~ (
+					p__hasPurpose(THING,PURPOSE)
+				)
+			)
+		)
+	)
+).
+

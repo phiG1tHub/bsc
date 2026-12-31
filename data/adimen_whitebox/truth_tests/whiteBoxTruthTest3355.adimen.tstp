@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest3355, conjecture,
+	(?[OBJ,PROP]: 
+		(
+			(
+				(
+					p__d__instance(PROP,c__PerceptualAttribute)
+				)
+			 &
+				(
+					p__attribute(OBJ,PROP)
+				)
+			)
+		)
+	)
+).
+

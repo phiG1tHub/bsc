@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest6946, conjecture,
+	(?[X]: 
+		(
+			p__d__instance(X,c__SolidFood)
+		)
+	)
+).
+

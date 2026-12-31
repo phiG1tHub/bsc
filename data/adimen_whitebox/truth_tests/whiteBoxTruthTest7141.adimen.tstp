@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest7141, conjecture,
+	(?[C,O,I]: 
+		(
+			(
+				(
+					p__d__instance(C,c__Collection)
+				)
+			 &
+				(
+					p__d__instance(O,c__ContentBearingObject)
+				)
+			 &
+				(
+					p__d__instance(I,c__SelfConnectedObject)
+				)
+			 &
+				(
+					p__inventory(O,C)
+				)
+			 &
+				(
+					p__member(I,C)
+				)
+			)
+		)
+	)
+).
+

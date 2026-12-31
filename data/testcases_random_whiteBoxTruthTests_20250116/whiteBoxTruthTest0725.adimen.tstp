@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest0725, conjecture,
+	(?[PROC2,PROC1]: 
+		(
+			p__precondition(PROC1,PROC2)
+		)
+	)
+).
+

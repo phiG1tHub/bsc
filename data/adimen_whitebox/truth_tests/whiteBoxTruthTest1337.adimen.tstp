@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest1337, conjecture,
+	(?[CIRCLE,LENGTH,HALF]: 
+		(
+			(
+				(
+					p__d__instance(HALF,c__LengthMeasure)
+				)
+			 &
+				(
+					p__radius(CIRCLE,HALF)
+				)
+			 &
+				(
+					( f__MultiplicationFn2(HALF,c__2) = LENGTH )
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest5944, conjecture,
+	(?[LEVEL1]: 
+		(
+			~ (
+				p__d__instance(LEVEL1,c__BuildingLevel)
+			)
+		)
+	)
+).
+

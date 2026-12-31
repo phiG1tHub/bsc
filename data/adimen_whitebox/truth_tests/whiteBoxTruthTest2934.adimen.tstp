@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest2934, conjecture,
+	(?[ARTIFACT1,ARTIFACT2]: 
+		(
+			(
+				(
+					p__d__subclass(ARTIFACT2,c__Artifact)
+				)
+			 &
+				(
+					p__d__subclass(ARTIFACT1,c__Artifact)
+				)
+			 &
+				(
+					p__version(ARTIFACT1,ARTIFACT2)
+				)
+			)
+		)
+	)
+).
+

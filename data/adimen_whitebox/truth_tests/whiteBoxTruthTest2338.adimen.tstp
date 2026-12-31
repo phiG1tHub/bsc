@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest2338, conjecture,
+	(?[ACT]: 
+		(
+			~ (
+				p__d__instance(ACT,c__Surgery)
+			)
+		)
+	)
+).
+

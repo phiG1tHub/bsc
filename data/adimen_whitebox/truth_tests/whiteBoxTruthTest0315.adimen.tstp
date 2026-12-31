@@ -1,0 +1,18 @@
+fof( whiteBoxTruthTest0315, conjecture,
+	(?[AGENT]: 
+		(
+			(
+				(
+					p__d__instance(AGENT,c__Animal)
+				)
+			 &
+				(
+					~ (
+						p__d__instance(AGENT,c__Human)
+					)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest3077, conjecture,
+	(?[ORGANISM1,ORGANISM2]: 
+		(
+			(
+				~ (
+					p__d__instance(ORGANISM2,c__Organism)
+				)
+			 |
+				~ (
+					p__d__instance(ORGANISM1,c__Organism)
+				)
+			 |
+				~ (
+					p__familyRelation(ORGANISM1,ORGANISM2)
+				)
+			)
+		)
+	)
+).
+

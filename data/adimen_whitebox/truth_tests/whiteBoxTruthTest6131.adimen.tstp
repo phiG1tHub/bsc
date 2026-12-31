@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest6131, conjecture,
+	(?[MEETING,PLANNING]: 
+		(
+			(
+				(
+					p__d__instance(PLANNING,c__Planning)
+				)
+			 &
+				(
+					p__result(PLANNING,MEETING)
+				)
+			 &
+				(
+					p__earlier(f__WhenFn1(PLANNING),f__WhenFn1(MEETING))
+				)
+			)
+		)
+	)
+).
+

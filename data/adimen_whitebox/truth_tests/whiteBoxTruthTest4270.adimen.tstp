@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest4270, conjecture,
+	(?[CIRCLE]: 
+		(
+			~ (
+				p__d__instance(CIRCLE,c__TwoDimensionalFigure)
+			)
+		)
+	)
+).
+

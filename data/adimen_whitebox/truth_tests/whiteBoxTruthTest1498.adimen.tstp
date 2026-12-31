@@ -1,0 +1,36 @@
+fof( whiteBoxTruthTest1498, conjecture,
+	(?[INTERVAL1,INTERVAL2]: 
+		(
+			(
+				(
+					p__d__instance(INTERVAL1,c__TimeInterval)
+				)
+			 &
+				(
+					p__d__instance(INTERVAL2,c__TimeInterval)
+				)
+			 &
+				(
+					(?[INTERVAL3]: 
+						(
+							(
+								(
+									p__d__instance(INTERVAL3,c__TimeInterval)
+								)
+							 &
+								(
+									p__temporalPart(INTERVAL3,INTERVAL1)
+								)
+							 &
+								(
+									p__temporalPart(INTERVAL3,INTERVAL2)
+								)
+							)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

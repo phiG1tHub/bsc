@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest4104, conjecture,
+	(?[AGENT,NUM]: 
+		(
+			~ (
+				p__fleetSize(AGENT,NUM)
+			)
+		)
+	)
+).
+

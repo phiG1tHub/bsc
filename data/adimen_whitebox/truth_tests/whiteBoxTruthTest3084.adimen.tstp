@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest3084, conjecture,
+	(?[PARENT,CHILD]: 
+		(
+			~ (
+				p__before(f__BeginFn1(f__WhenFn1(PARENT)),f__BeginFn1(f__WhenFn1(CHILD)))
+			)
+		)
+	)
+).
+

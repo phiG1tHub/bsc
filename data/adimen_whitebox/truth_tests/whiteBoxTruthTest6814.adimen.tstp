@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest6814, conjecture,
+	(?[VACATION]: 
+		(
+			~ (
+				p__d__instance(VACATION,c__Vacationing)
+			)
+		)
+	)
+).
+

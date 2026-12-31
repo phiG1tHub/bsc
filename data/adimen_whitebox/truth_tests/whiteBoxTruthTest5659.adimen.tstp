@@ -1,0 +1,38 @@
+fof( whiteBoxTruthTest5659, conjecture,
+	(?[ACTION,LAW,CONTENT,CRIME]: 
+		(
+			(
+				(
+					p__d__instance(LAW,c__Formula)
+				)
+			 &
+				(
+					p__d__instance(CONTENT,c__Proposition)
+				)
+			 &
+				(
+					p__d__instance(CRIME,c__Proposition)
+				)
+			 &
+				(
+					p__modalAttribute(LAW,c__Law)
+				)
+			 &
+				(
+					p__containsInformation(LAW,CONTENT)
+				)
+			 &
+				(
+					p__realization(ACTION,CRIME)
+				)
+			 &
+				(
+					~ (
+						p__consistent(CONTENT,CRIME)
+					)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest5091, conjecture,
+	(?[FRONT,AIR1,AIR2]: 
+		(
+			(
+				(
+					p__d__instance(AIR1,c__Air)
+				)
+			 &
+				(
+					p__d__instance(AIR2,c__Air)
+				)
+			 &
+				(
+					p__between(AIR1,FRONT,AIR2)
+				)
+			)
+		)
+	)
+).
+

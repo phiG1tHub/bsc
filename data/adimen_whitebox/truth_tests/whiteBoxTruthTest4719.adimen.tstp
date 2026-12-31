@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest4719, conjecture,
+	(?[C,P]: 
+		(
+			(
+				(
+					p__d__instance(P,c__CommercialService)
+				)
+			 &
+				(
+					p__agent(P,C)
+				)
+			 &
+				(
+					p__d__instance(P,c__Performance)
+				)
+			)
+		)
+	)
+).
+

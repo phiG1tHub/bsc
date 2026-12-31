@@ -1,0 +1,30 @@
+fof( whiteBoxTruthTest2464, conjecture,
+	(?[DISSEMINATE,AGENT1,AGENT2]: 
+		(
+			(
+				(
+					p__destination(DISSEMINATE,AGENT1)
+				)
+			 &
+				(
+					p__d__instance(AGENT1,c__CognitiveAgent)
+				)
+			 &
+				(
+					p__destination(DISSEMINATE,AGENT2)
+				)
+			 &
+				(
+					p__d__instance(AGENT2,c__CognitiveAgent)
+				)
+			 &
+				(
+					~ (
+						( AGENT1 = AGENT2 )
+					)
+				)
+			)
+		)
+	)
+).
+

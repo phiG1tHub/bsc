@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest4994, conjecture,
+	(?[S]: 
+		(
+			p__d__instance(S,c__Cholesterol)
+		)
+	)
+).
+

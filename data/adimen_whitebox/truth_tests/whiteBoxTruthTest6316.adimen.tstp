@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest6316, conjecture,
+	(?[PITCH,BALL]: 
+		(
+			(
+				(
+					p__d__instance(PITCH,c__Pitching)
+				)
+			 &
+				(
+					p__patient(PITCH,BALL)
+				)
+			)
+		)
+	)
+).
+

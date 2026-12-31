@@ -1,0 +1,34 @@
+fof( whiteBoxTruthTest4488, conjecture,
+	(?[S,OBJ1,OBJ2]: 
+		(
+			(
+				(
+					p__d__instance(OBJ1,c__SelfConnectedObject)
+				)
+			 &
+				(
+					p__d__instance(OBJ2,c__SelfConnectedObject)
+				)
+			 &
+				(
+					p__d__instance(S,c__Soldering)
+				)
+			 &
+				(
+					p__patient(S,OBJ1)
+				)
+			 &
+				(
+					p__patient(S,OBJ2)
+				)
+			 &
+				(
+					~ (
+						( OBJ1 = OBJ2 )
+					)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest0187, conjecture,
+	(?[PHYS,LOC]: 
+		(
+			~ (
+				p__located(PHYS,LOC)
+			)
+		)
+	)
+).
+

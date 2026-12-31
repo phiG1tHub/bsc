@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest4522, conjecture,
+	(?[I,A]: 
+		(
+			(
+				(
+					p__d__instance(A,c__Agent)
+				)
+			 &
+				(
+					p__d__instance(I,c__InfectiousDisease)
+				)
+			 &
+				(
+					p__attribute(A,I)
+				)
+			)
+		)
+	)
+).
+

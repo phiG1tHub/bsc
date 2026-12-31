@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest5380, conjecture,
+	(?[THROAT]: 
+		(
+			(![MOUTH]: 
+				(
+					(
+						~ (
+							p__d__instance(MOUTH,c__Mouth)
+						)
+					 |
+						~ (
+							p__connected(THROAT,MOUTH)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

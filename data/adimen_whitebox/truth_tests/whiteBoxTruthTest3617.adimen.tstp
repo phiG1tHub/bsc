@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest3617, conjecture,
+	(?[CASE]: 
+		(
+			p__d__instance(CASE,c__CartridgeCase)
+		)
+	)
+).
+

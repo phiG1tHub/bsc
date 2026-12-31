@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest2384, conjecture,
+	(?[SUBSTANCE1]: 
+		(
+			~ (
+				p__d__instance(SUBSTANCE1,c__ElementalSubstance)
+			)
+		)
+	)
+).
+

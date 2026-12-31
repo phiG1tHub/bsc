@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest5014, conjecture,
+	(?[SODIUM]: 
+		(
+			~ (
+				p__d__instance(SODIUM,c__Sodium)
+			)
+		)
+	)
+).
+

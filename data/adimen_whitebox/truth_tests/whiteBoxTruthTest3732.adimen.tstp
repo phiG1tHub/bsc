@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest3732, conjecture,
+	(?[DEVICE,PROP]: 
+		(
+			(
+				(
+					p__d__instance(DEVICE,c__Object)
+				)
+			 &
+				(
+					p__d__instance(PROP,c__Formula)
+				)
+			 &
+				(
+					p__attribute(DEVICE,c__Malfunctioning)
+				)
+			 &
+				(
+					p__hasPurpose(DEVICE,PROP)
+				)
+			)
+		)
+	)
+).
+

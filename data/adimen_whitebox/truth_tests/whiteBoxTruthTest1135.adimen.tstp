@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest1135, conjecture,
+	(?[M,G]: 
+		(
+			p__graphMeasure(G,M)
+		)
+	)
+).
+

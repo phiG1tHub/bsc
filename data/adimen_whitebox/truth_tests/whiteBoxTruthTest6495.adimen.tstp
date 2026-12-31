@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest6495, conjecture,
+	(?[E,T]: 
+		(
+			(
+				~ (
+					p__d__instance(E,c__Entombing)
+				)
+			 |
+				~ (
+					p__destination(E,T)
+				)
+			)
+		)
+	)
+).
+

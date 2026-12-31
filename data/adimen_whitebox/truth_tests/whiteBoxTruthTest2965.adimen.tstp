@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest2965, conjecture,
+	(?[RESIDENCE,PERSON]: 
+		(
+			(
+				(
+					p__d__instance(PERSON,c__Human)
+				)
+			 &
+				(
+					p__home(PERSON,RESIDENCE)
+				)
+			)
+		)
+	)
+).
+

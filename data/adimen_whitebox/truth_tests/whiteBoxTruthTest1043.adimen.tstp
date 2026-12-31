@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest1043, conjecture,
+	(?[GRAPH,NODE]: 
+		(
+			(
+				(
+					p__d__instance(NODE,c__GraphNode)
+				)
+			 &
+				(
+					( f__BeginNodeFn1(GRAPH) = NODE )
+				)
+			 &
+				(
+					( f__EndNodeFn1(GRAPH) = NODE )
+				)
+			)
+		)
+	)
+).
+

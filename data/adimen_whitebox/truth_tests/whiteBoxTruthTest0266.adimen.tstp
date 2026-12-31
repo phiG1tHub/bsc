@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest0266, conjecture,
+	(?[NEUTRON]: 
+		(
+			p__d__instance(NEUTRON,c__Neutron)
+		)
+	)
+).
+

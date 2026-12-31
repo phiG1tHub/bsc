@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest5040, conjecture,
+	(?[STEEL]: 
+		(
+			(![IRON]: 
+				(
+					(
+						~ (
+							p__d__instance(IRON,c__Iron)
+						)
+					 |
+						~ (
+							p__part(IRON,STEEL)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

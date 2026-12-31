@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest7469, conjecture,
+	(?[PLACE]: 
+		(
+			p__d__instance(PLACE,c__Neighborhood)
+		)
+	)
+).
+

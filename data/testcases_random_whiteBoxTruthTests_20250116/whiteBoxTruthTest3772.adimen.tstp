@@ -1,0 +1,36 @@
+fof( whiteBoxTruthTest3772, conjecture,
+	(?[PROC]: 
+		(
+			(![ORG,WASTE,PART]: 
+				(
+					(
+						~ (
+							p__d__instance(ORG,c__Organism)
+						)
+					 |
+						~ (
+							p__agent(PROC,ORG)
+						)
+					 |
+						~ (
+							p__patient(PROC,WASTE)
+						)
+					 |
+						~ (
+							p__d__instance(WASTE,c__Excrement)
+						)
+					 |
+						~ (
+							p__d__instance(PART,c__BodyPart)
+						)
+					 |
+						~ (
+							p__instrument(PROC,PART)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

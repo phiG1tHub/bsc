@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest2136, conjecture,
+	(?[MOTION]: 
+		(
+			(![WATER]: 
+				(
+					(
+						~ (
+							p__patient(MOTION,WATER)
+						)
+					 |
+						~ (
+							p__d__instance(WATER,c__Water)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

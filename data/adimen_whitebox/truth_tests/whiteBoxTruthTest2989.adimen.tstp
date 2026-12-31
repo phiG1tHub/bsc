@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest2989, conjecture,
+	(?[DEVICE,PROC]: 
+		(
+			(
+				(
+					p__d__subclass(PROC,c__Process)
+				)
+			 &
+				(
+					p__capability(PROC,c__instrument,DEVICE)
+				)
+			)
+		)
+	)
+).
+

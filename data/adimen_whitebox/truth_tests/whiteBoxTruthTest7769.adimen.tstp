@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest7769, conjecture,
+	(?[HEATER]: 
+		(
+			~ (
+				p__d__instance(HEATER,c__WaterHeater)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest6952, conjecture,
+	(?[DRINK,BEV]: 
+		(
+			(
+				(
+					p__d__instance(DRINK,c__Drinking)
+				)
+			 &
+				(
+					p__patient(DRINK,BEV)
+				)
+			)
+		)
+	)
+).
+

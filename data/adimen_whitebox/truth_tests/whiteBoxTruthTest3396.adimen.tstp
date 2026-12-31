@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest3396, conjecture,
+	(?[FIGURE1,POINT,FIGURE2]: 
+		(
+			~ (
+				p__pointOfIntersection(FIGURE1,FIGURE2,POINT)
+			)
+		)
+	)
+).
+

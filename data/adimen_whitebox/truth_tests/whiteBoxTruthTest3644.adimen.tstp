@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest3644, conjecture,
+	(?[L,W]: 
+		(
+			(
+				(
+					p__d__instance(L,c__LoadingWeapon)
+				)
+			 &
+				(
+					p__destination(L,W)
+				)
+			)
+		)
+	)
+).
+

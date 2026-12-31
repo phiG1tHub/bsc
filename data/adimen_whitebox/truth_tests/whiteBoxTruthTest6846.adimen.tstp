@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest6846, conjecture,
+	(?[AGRO]: 
+		(
+			(![GROWTH]: 
+				(
+					(
+						~ (
+							p__d__instance(GROWTH,c__Growth)
+						)
+					 |
+						~ (
+							p__subProcess(GROWTH,AGRO)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

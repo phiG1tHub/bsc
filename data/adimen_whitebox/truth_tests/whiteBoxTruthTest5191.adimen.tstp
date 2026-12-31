@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest5191, conjecture,
+	(?[T,P,E]: 
+		(
+			(
+				(
+					p__d__instance(P,c__Process)
+				)
+			 &
+				(
+					p__d__instance(E,c__Eye)
+				)
+			 &
+				(
+					p__instrument(P,E)
+				)
+			 &
+				(
+					p__result(P,T)
+				)
+			)
+		)
+	)
+).
+

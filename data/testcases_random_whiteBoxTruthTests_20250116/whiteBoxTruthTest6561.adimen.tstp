@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest6561, conjecture,
+	(?[P,S]: 
+		(
+			(
+				(
+					p__d__instance(S,c__Science)
+				)
+			 &
+				(
+					p__hasExpertise(P,S)
+				)
+			)
+		)
+	)
+).
+

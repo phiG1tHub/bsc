@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest6978, conjecture,
+	(?[D]: 
+		(
+			(![F,W]: 
+				(
+					(
+						~ (
+							p__d__instance(F,c__Flour)
+						)
+					 |
+						~ (
+							p__d__instance(W,c__Water)
+						)
+					 |
+						~ (
+							p__part(F,D)
+						)
+					 |
+						~ (
+							p__part(W,D)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest6281, conjecture,
+	(?[STRIKE,ORG,PERSON]: 
+		(
+			(
+				~ (
+					p__d__instance(STRIKE,c__LaborStriking)
+				)
+			 |
+				~ (
+					p__agent(STRIKE,PERSON)
+				)
+			 |
+				~ (
+					p__d__instance(PERSON,c__Human)
+				)
+			 |
+				~ (
+					p__patient(STRIKE,ORG)
+				)
+			 |
+				~ (
+					p__d__instance(ORG,c__Organization)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest7550, conjecture,
+	(?[CC,C2,WHOLE]: 
+		(
+			(
+				~ (
+					p__d__instance(WHOLE,c__TelecomNumber)
+				)
+			 |
+				~ (
+					p__d__instance(C2,c__SymbolicString)
+				)
+			 |
+				~ (
+					p__d__instance(CC,c__SymbolicString)
+				)
+			 |
+				~ (
+					p__telecomCode2(C2,WHOLE)
+				)
+			 |
+				~ (
+					p__telecomCountryCode(CC,WHOLE)
+				)
+			)
+		)
+	)
+).
+

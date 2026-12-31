@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest6718, conjecture,
+	(?[CONTEST]: 
+		(
+			~ (
+				p__d__instance(CONTEST,c__BusinessCompetition)
+			)
+		)
+	)
+).
+

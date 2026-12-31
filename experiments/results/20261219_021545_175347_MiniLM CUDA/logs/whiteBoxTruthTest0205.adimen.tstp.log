@@ -1,0 +1,1334 @@
+
+%---------------- iProver v3.9.4 (pre CASC 2026/SMT-COMP 2026) ----------------%
+
+------  iProver source info
+
+git: date: 2026-07-15 21:01:46 +0100
+git: sha1: e055a71c9287ac001d47ecb15303e0d983f23848
+git: non_committed_changes: true
+
+------ Parsing...
+------ Clausification by vclausify_rel  & Parsing by iProver...
+
+
+------ Proving...
+------ Problem Properties 
+
+
+clauses                                 10790
+conjectures                             1
+EPR                                     7714
+Horn                                    10496
+unary                                   4642
+binary                                  3042
+lits                                    24133
+lits eq                                 330
+fd_pure                                 0
+fd_pseudo                               0
+fd_cond                                 6
+fd_pseudo_cond                          64
+AC symbols                              0
+
+External: resetting score cache
+ 
+------ Input Options Time Limit: Unbounded
+
+
+------ 
+Current options:
+------ 
+
+------ Input Options
+
+--out_options                           all
+--tptp_safe_out                         true
+--problem_path                          ""
+--include_path                          data/TPTP-v9.2.1
+--clausifier                            ""
+--clausifier_options                    ""
+--stdin                                 false
+--proof_out                             true
+--proof_dot_file                        ""
+--proof_reduce_dot                      []
+--suppress_sat_res                      false
+--suppress_unsat_res                    false
+--stats_out                             all
+--stats_mem                             false
+--theory_stats_out                      false
+
+------ General Options
+
+--fof                                   false
+--time_out_real                         60.
+--time_out_virtual                      -1.
+--rnd_seed                              13
+--symbol_type_check                     false
+--clausify_out                          false
+--sig_cnt_out                           false
+--trig_cnt_out                          false
+--trig_cnt_out_tolerance                1.
+--trig_cnt_out_sk_spl                   false
+--abstr_cl_out                          false
+
+------ Interactive Mode
+
+--interactive_mode                      true
+--external_ip_address                   127.0.0.1
+--external_port                         12345
+
+------ Global Options
+
+--schedule                              none
+--add_important_lit                     false
+--prop_solver_per_cl                    500
+--subs_bck_mult                         8
+--min_unsat_core                        false
+--soft_assumptions                      false
+--soft_lemma_size                       3
+--prop_impl_unit_size                   0
+--prop_impl_unit                        []
+--share_sel_clauses                     true
+--reset_solvers                         false
+--bc_imp_inh                            [conj_cone]
+--conj_cone_tolerance                   3.
+--extra_neg_conj                        none
+--large_theory_mode                     true
+--prolific_symb_bound                   200
+--lt_threshold                          2000
+--clause_weak_htbl                      true
+--gc_record_bc_elim                     false
+
+------ Preprocessing Options
+
+--preprocessing_flag                    false
+--time_out_prep_mult                    0.1
+--splitting_mode                        input
+--splitting_grd                         true
+--splitting_cvd                         false
+--splitting_cvd_svl                     false
+--splitting_nvd                         32
+--sub_typing                            false
+--prep_eq_flat_conj                     false
+--prep_eq_flat_all_gr                   false
+--prep_gs_sim                           true
+--prep_unflatten                        true
+--prep_res_sim                          true
+--prep_sup_sim_all                      true
+--prep_sup_sim_sup                      false
+--prep_upred                            true
+--prep_well_definedness                 true
+--prep_sem_filter                       exhaustive
+--prep_sem_filter_out                   false
+--pred_elim                             true
+--res_sim_input                         true
+--eq_ax_congr_red                       true
+--pure_diseq_elim                       true
+--brand_transform                       false
+--non_eq_to_eq                          false
+--prep_def_merge                        true
+--prep_def_merge_prop_impl              false
+--prep_def_merge_mbd                    true
+--prep_def_merge_tr_red                 false
+--prep_def_merge_tr_cl                  false
+--smt_preprocessing                     false
+--smt_ac_axioms                         fast
+--preprocessed_out                      false
+--preprocessed_stats                    false
+
+------ Abstraction refinement Options
+
+--abstr_ref                             []
+--abstr_ref_prep                        false
+--abstr_ref_until_sat                   false
+--abstr_ref_sig_restrict                funpre
+--abstr_ref_af_restrict_to_split_sk     false
+--abstr_ref_under                       []
+
+------ SAT Options
+
+--sat_mode                              false
+--sat_fm_restart_options                ""
+--sat_gr_def                            false
+--sat_epr_types                         true
+--sat_non_cyclic_types                  false
+--sat_finite_models                     false
+--sat_fm_lemmas                         false
+--sat_fm_prep                           false
+--sat_fm_uc_incr                        true
+--sat_out_model                         small
+--sat_out_clauses                       false
+
+------ QBF Options
+
+--qbf_mode                              false
+--qbf_elim_univ                         false
+--qbf_dom_inst                          none
+--qbf_dom_pre_inst                      false
+--qbf_sk_in                             false
+--qbf_pred_elim                         true
+--qbf_split                             512
+
+------ BMC1 Options
+
+--bmc1_incremental                      false
+--bmc1_axioms                           reachable_all
+--bmc1_min_bound                        0
+--bmc1_max_bound                        -1
+--bmc1_max_bound_default                -1
+--bmc1_symbol_reachability              true
+--bmc1_property_lemmas                  false
+--bmc1_k_induction                      false
+--bmc1_non_equiv_states                 false
+--bmc1_deadlock                         false
+--bmc1_ucm                              false
+--bmc1_add_unsat_core                   none
+--bmc1_unsat_core_children              false
+--bmc1_unsat_core_extrapolate_axioms    false
+--bmc1_out_stat                         full
+--bmc1_ground_init                      false
+--bmc1_pre_inst_next_state              false
+--bmc1_pre_inst_state                   false
+--bmc1_pre_inst_reach_state             false
+--bmc1_out_unsat_core                   false
+--bmc1_aig_witness_out                  false
+--bmc1_verbose                          false
+--bmc1_dump_clauses_tptp                false
+--bmc1_dump_unsat_core_tptp             false
+--bmc1_dump_file                        -
+--bmc1_ucm_expand_uc_limit              128
+--bmc1_ucm_n_expand_iterations          6
+--bmc1_ucm_extend_mode                  1
+--bmc1_ucm_init_mode                    2
+--bmc1_ucm_cone_mode                    none
+--bmc1_ucm_reduced_relation_type        0
+--bmc1_ucm_relax_model                  4
+--bmc1_ucm_full_tr_after_sat            true
+--bmc1_ucm_expand_neg_assumptions       false
+--bmc1_ucm_layered_model                none
+--bmc1_ucm_max_lemma_size               10
+
+------ AIG Options
+
+--aig_mode                              false
+
+------ Instantiation Options
+
+--instantiation_flag                    false
+--inst_sos_flag                         false
+--inst_sos_phase                        true
+--inst_sos_sth_lit_sel                  [+prop;+non_prol_conj_symb;-eq;+ground;-num_var;-num_symb]
+--inst_lit_sel                          [+prop;+sign;+ground;-num_var;-num_symb]
+--inst_lit_sel_side                     num_symb
+--inst_solver_per_active                1400
+--inst_solver_calls_frac                1.
+--inst_to_smt_solver                    true
+--inst_passive_queue_type               priority_queues
+--inst_passive_queues                   [[-conj_dist;+conj_symb;-num_var];[+age;-num_symb]]
+--inst_passive_queues_freq              [25;2]
+--inst_dismatching                      true
+--inst_eager_unprocessed_to_passive     true
+--inst_unprocessed_bound                1000
+--inst_prop_sim_given                   true
+--inst_prop_sim_new                     false
+--inst_subs_new                         false
+--inst_eq_res_simp                      false
+--inst_subs_given                       false
+--inst_orphan_elimination               true
+--inst_learning_loop_flag               true
+--inst_learning_start                   3000
+--inst_learning_factor                  2
+--inst_start_prop_sim_after_learn       3
+--inst_sel_renew                        solver
+--inst_lit_activity_flag                true
+--inst_restr_to_given                   false
+--inst_activity_threshold               500
+
+------ Resolution Options
+
+--resolution_flag                       false
+--res_lit_sel                           adaptive
+--res_lit_sel_side                      none
+--res_ordering                          kbo
+--res_to_prop_solver                    active
+--res_prop_simpl_new                    false
+--res_prop_simpl_given                  true
+--res_to_smt_solver                     true
+--res_passive_queue_type                priority_queues
+--res_passive_queues                    [[-conj_dist;+conj_symb;-num_symb];[+age;-num_symb]]
+--res_passive_queues_freq               [15;5]
+--res_forward_subs                      full
+--res_backward_subs                     full
+--res_forward_subs_resolution           true
+--res_backward_subs_resolution          true
+--res_orphan_elimination                true
+--res_time_limit                        300.
+
+------ Superposition Options
+
+--superposition_flag                    true
+--sup_passive_queue_type                priority_queues
+--sup_passive_queues                    [[+age];[-num_symb];[+external_score]]
+--sup_passive_queues_freq               [1;5;5]
+--demod_completeness_check              fast
+--demod_use_ground                      true
+--sup_unprocessed_bound                 0
+--sup_to_prop_solver                    passive
+--sup_prop_simpl_new                    true
+--sup_prop_simpl_given                  true
+--sup_fun_splitting                     false
+--sup_iter_deepening                    0
+--sup_restarts_mult                     12
+--sup_score                             sim_d_gen
+--sup_share_score_frac                  0.2
+--sup_share_max_num_cl                  500
+--sup_ordering                          kbo
+--sup_symb_ordering                     invfreq
+--sup_term_weight                       default
+
+------ Superposition Simplification Setup
+
+--sup_indices_passive                   [LightNormIndex;FwDemodIndex]
+--sup_full_triv                         [SMTSimplify;PropSubs]
+--sup_full_fw                           [ACNormalisation;FwLightNorm;FwDemod;FwUnitSubsAndRes;FwSubsumption;FwSubsumptionRes;FwGroundJoinability]
+--sup_full_bw                           [BwDemod;BwUnitSubsAndRes;BwSubsumption;BwSubsumptionRes]
+--sup_immed_triv                        []
+--sup_immed_fw_main                     [ACNormalisation;FwLightNorm;FwUnitSubsAndRes]
+--sup_immed_fw_immed                    [ACNormalisation;FwUnitSubsAndRes]
+--sup_immed_bw_main                     [BwUnitSubsAndRes;BwDemod]
+--sup_immed_bw_immed                    [BwUnitSubsAndRes;BwSubsumption;BwSubsumptionRes]
+--sup_input_triv                        [Unflattening;SMTSimplify]
+--sup_input_fw                          [FwACDemod;ACNormalisation;FwLightNorm;FwDemod;FwUnitSubsAndRes;FwSubsumption;FwSubsumptionRes;FwGroundJoinability]
+--sup_input_bw                          [BwACDemod;BwDemod;BwUnitSubsAndRes;BwSubsumption;BwSubsumptionRes]
+--sup_full_fixpoint                     true
+--sup_main_fixpoint                     true
+--sup_immed_fixpoint                    false
+--sup_input_fixpoint                    true
+--sup_cache_sim                         none
+--sup_smt_interval                      500
+--sup_bw_gjoin_interval                 0
+
+------ Combination Options
+
+--comb_mode                             clause_based
+--comb_inst_mult                        5
+--comb_res_mult                         1
+--comb_sup_mult                         8
+--comb_sup_deep_mult                    0
+
+------ Debug Options
+
+--dbg_backtrace                         false
+--dbg_dump_prop_clauses                 false
+--dbg_dump_prop_clauses_file            -
+--dbg_out_stat                          false
+--dbg_just_parse                        false
+
+
+
+
+------ Proving...
+
+
+% SZS status Theorem for 000030.p
+
+% SZS output start CNFRefutation for 000030.p
+
+fof(f1,conjecture,(
+  ? [X0,X1,X2] : (~p__overlapsSpatially(X2,X1) & p__overlapsSpatially(X2,X0) & p__d__instance(X2,c__Object))),
+  file('experiments/results/20261219_021545_175347/inputs/000030.p',whiteBoxTruthTest0205)).
+
+fof(f2,negated_conjecture,(
+  ~? [X0,X1,X2] : (~p__overlapsSpatially(X2,X1) & p__overlapsSpatially(X2,X0) & p__d__instance(X2,c__Object))),
+inference(negated_conjecture,[status(cth)],[f1])).
+
+fof(f4,axiom,(
+  ! [X3,X4,X5] : ((p__d__subclass(X4,X5) & p__d__subclass(X3,X4)) => p__d__subclass(X3,X5))),
+  file('experiments/results/20261219_021545_175347/inputs/000030.p',predefinitionsA8)).
+
+fof(f6,axiom,(
+  ! [X3,X4,X5] : ((p__d__subclass(X4,X5) & p__d__instance(X3,X4)) => p__d__instance(X3,X5))),
+  file('experiments/results/20261219_021545_175347/inputs/000030.p',predefinitionsA12)).
+
+fof(f7,axiom,(
+  ! [X6,X7] : (p__d__disjoint(X6,X7) <=> ! [X8] : (~p__d__instance(X8,X7) | ~p__d__instance(X8,X6)))),
+  file('experiments/results/20261219_021545_175347/inputs/000030.p',predefinitionsA15)).
+
+fof(f112,axiom,(
+  ! [X9] : (p__d__subclass(X9,c__Entity) => ? [X37] : p__d__instance(X37,X9))),
+  file('experiments/results/20261219_021545_175347/inputs/000030.p',mergeA176)).
+
+fof(f114,axiom,(
+  p__d__subclass(c__Physical,c__Entity)),
+  file('experiments/results/20261219_021545_175347/inputs/000030.p',mergeA178)).
+
+fof(f117,axiom,(
+  p__d__subclass(c__Object,c__Physical)),
+  file('experiments/results/20261219_021545_175347/inputs/000030.p',mergeA181)).
+
+fof(f134,axiom,(
+  ! [X0,X1] : ((p__d__instance(X0,c__Object) & p__d__instance(X1,c__Object)) => (p__part(X0,X1) <=> ! [X2] : ((p__overlapsSpatially(X2,X0) & p__d__instance(X2,c__Object)) => p__overlapsSpatially(X2,X1))))),
+  file('experiments/results/20261219_021545_175347/inputs/000030.p',mergeA204)).
+
+fof(f478,axiom,(
+  p__d__subclass(c__ReflexiveRelation,c__BinaryRelation)),
+  file('experiments/results/20261219_021545_175347/inputs/000030.p',mergeA591)).
+
+fof(f479,axiom,(
+  ! [X71] : (p__d__instance(X71,c__BinaryRelation) => (p__d__instance(X71,c__ReflexiveRelation) <=> ! [X8] : p__d__holds3(X71,X8,X8)))),
+  file('experiments/results/20261219_021545_175347/inputs/000030.p',mergeA592)).
+
+fof(f482,axiom,(
+  p__d__subclass(c__SymmetricRelation,c__BinaryRelation)),
+  file('experiments/results/20261219_021545_175347/inputs/000030.p',mergeA595)).
+
+fof(f483,axiom,(
+  ! [X71] : (p__d__instance(X71,c__BinaryRelation) => (p__d__instance(X71,c__SymmetricRelation) <=> ! [X20,X21] : (p__d__holds3(X71,X20,X21) => p__d__holds3(X71,X21,X20))))),
+  file('experiments/results/20261219_021545_175347/inputs/000030.p',mergeA596)).
+
+fof(f722,axiom,(
+  ! [X0,X1] : ((p__partlyLocated(X0,X1) & p__d__instance(X0,c__Object) & p__d__instance(X1,c__Object)) => ? [X100] : (p__located(X100,X1) & p__part(X100,X0) & p__d__instance(X100,c__Object)))),
+  file('experiments/results/20261219_021545_175347/inputs/000030.p',mergeA992)).
+
+fof(f1475,axiom,(
+  p__d__instance(c__overlapsSpatially,c__ReflexiveRelation)),
+  file('experiments/results/20261219_021545_175347/inputs/000030.p',mergeA2166)).
+
+fof(f1476,axiom,(
+  p__d__instance(c__overlapsSpatially,c__SymmetricRelation)),
+  file('experiments/results/20261219_021545_175347/inputs/000030.p',mergeA2167)).
+
+fof(f1529,axiom,(
+  ! [X1,X0,X2] : ((p__d__instance(X2,c__Object) & f__MereologicalComplementFn1(X0) = X1 & p__d__instance(X1,c__Object) & p__d__instance(X0,c__Object)) => ((p__part(X2,X1) <=> ~p__overlapsSpatially(X2,X0)) & (p__part(X2,X0) <=> ~p__overlapsSpatially(X2,X1))))),
+  file('experiments/results/20261219_021545_175347/inputs/000030.p',mergeA2239)).
+
+fof(f3796,axiom,(
+  ! [X29,X57] : ((p__d__instance(X29,c__Object) & p__d__instance(X57,c__Object)) => (p__orientation(X29,X57,c__Outside) <=> ~p__partlyLocated(X29,X57)))),
+  file('experiments/results/20261219_021545_175347/inputs/000030.p',miloA1417)).
+
+fof(f3797,axiom,(
+  ! [X29,X57] : ((p__part(X29,X57) & p__d__instance(X29,c__Object) & p__d__instance(X57,c__Object)) => ~p__orientation(X29,X57,c__Outside))),
+  file('experiments/results/20261219_021545_175347/inputs/000030.p',miloA1418)).
+
+fof(f6309,axiom,(
+  ! [X1032,X1033] : ((p__d__instance(X1032,c__Object) & p__d__instance(X1033,c__Object)) => (p__d__holds3(c__overlapsSpatially,X1032,X1033) <=> p__overlapsSpatially(X1032,X1033)))),
+  file('experiments/results/20261219_021545_175347/inputs/000030.p',schemaBinaryRelationA29)).
+
+fof(f6860,axiom,(
+  ! [X1037,X1038] : (p__part(X1037,X1038) => (p__d__instance(X1037,c__Object) & p__d__instance(X1038,c__Object)))),
+  file('experiments/results/20261219_021545_175347/inputs/000030.p',typeA5)).
+
+fof(f6883,axiom,(
+  ! [X1037,X1038] : (p__overlapsSpatially(X1037,X1038) => (p__d__instance(X1037,c__Object) & p__d__instance(X1038,c__Object)))),
+  file('experiments/results/20261219_021545_175347/inputs/000030.p',typeA28)).
+
+fof(f7161,axiom,(
+  ! [X1037,X1038] : (p__partlyLocated(X1037,X1038) => (p__d__instance(X1037,c__Physical) & p__d__instance(X1038,c__Object)))),
+  file('experiments/results/20261219_021545_175347/inputs/000030.p',typeA306)).
+
+fof(f7436,plain,(
+  ! [X0,X1,X2] : ((p__d__subclass(X1,X2) & p__d__subclass(X0,X1)) => p__d__subclass(X0,X2))),
+  inference(rectify,[],[f4])).
+
+fof(f7438,plain,(
+  ! [X0,X1,X2] : ((p__d__subclass(X1,X2) & p__d__instance(X0,X1)) => p__d__instance(X0,X2))),
+  inference(rectify,[],[f6])).
+
+fof(f7439,plain,(
+  ! [X0,X1] : (p__d__disjoint(X0,X1) <=> ! [X2] : (~p__d__instance(X2,X1) | ~p__d__instance(X2,X0)))),
+  inference(rectify,[],[f7])).
+
+fof(f7468,plain,(
+  ! [X0] : (p__d__subclass(X0,c__Entity) => ? [X1] : p__d__instance(X1,X0))),
+  inference(rectify,[],[f112])).
+
+fof(f7505,plain,(
+  ! [X0] : (p__d__instance(X0,c__BinaryRelation) => (p__d__instance(X0,c__ReflexiveRelation) <=> ! [X1] : p__d__holds3(X0,X1,X1)))),
+  inference(rectify,[],[f479])).
+
+fof(f7507,plain,(
+  ! [X0] : (p__d__instance(X0,c__BinaryRelation) => (p__d__instance(X0,c__SymmetricRelation) <=> ! [X1,X2] : (p__d__holds3(X0,X1,X2) => p__d__holds3(X0,X2,X1))))),
+  inference(rectify,[],[f483])).
+
+fof(f7554,plain,(
+  ! [X0,X1] : ((p__partlyLocated(X0,X1) & p__d__instance(X0,c__Object) & p__d__instance(X1,c__Object)) => ? [X2] : (p__located(X2,X1) & p__part(X2,X0) & p__d__instance(X2,c__Object)))),
+  inference(rectify,[],[f722])).
+
+fof(f7757,plain,(
+  ! [X0,X1,X2] : ((p__d__instance(X2,c__Object) & f__MereologicalComplementFn1(X1) = X0 & p__d__instance(X0,c__Object) & p__d__instance(X1,c__Object)) => ((p__part(X2,X0) <=> ~p__overlapsSpatially(X2,X1)) & (p__part(X2,X1) <=> ~p__overlapsSpatially(X2,X0))))),
+  inference(rectify,[],[f1529])).
+
+fof(f8398,plain,(
+  ! [X0,X1] : ((p__d__instance(X0,c__Object) & p__d__instance(X1,c__Object)) => (p__orientation(X0,X1,c__Outside) <=> ~p__partlyLocated(X0,X1)))),
+  inference(rectify,[],[f3796])).
+
+fof(f8399,plain,(
+  ! [X0,X1] : ((p__part(X0,X1) & p__d__instance(X0,c__Object) & p__d__instance(X1,c__Object)) => ~p__orientation(X0,X1,c__Outside))),
+  inference(rectify,[],[f3797])).
+
+fof(f9085,plain,(
+  ! [X0,X1] : ((p__d__instance(X0,c__Object) & p__d__instance(X1,c__Object)) => (p__d__holds3(c__overlapsSpatially,X0,X1) <=> p__overlapsSpatially(X0,X1)))),
+  inference(rectify,[],[f6309])).
+
+fof(f9636,plain,(
+  ! [X0,X1] : (p__part(X0,X1) => (p__d__instance(X0,c__Object) & p__d__instance(X1,c__Object)))),
+  inference(rectify,[],[f6860])).
+
+fof(f9659,plain,(
+  ! [X0,X1] : (p__overlapsSpatially(X0,X1) => (p__d__instance(X0,c__Object) & p__d__instance(X1,c__Object)))),
+  inference(rectify,[],[f6883])).
+
+fof(f9937,plain,(
+  ! [X0,X1] : (p__partlyLocated(X0,X1) => (p__d__instance(X0,c__Physical) & p__d__instance(X1,c__Object)))),
+  inference(rectify,[],[f7161])).
+
+fof(f10220,plain,(
+  ! [X0,X1,X2] : (p__overlapsSpatially(X2,X1) | ~p__overlapsSpatially(X2,X0) | ~p__d__instance(X2,c__Object))),
+  inference(ennf_transformation,[],[f2])).
+
+fof(f10221,plain,(
+  ! [X0,X1,X2] : (p__d__subclass(X0,X2) | (~p__d__subclass(X1,X2) | ~p__d__subclass(X0,X1)))),
+  inference(ennf_transformation,[],[f7436])).
+
+fof(f10222,plain,(
+  ! [X0,X1,X2] : (p__d__subclass(X0,X2) | ~p__d__subclass(X1,X2) | ~p__d__subclass(X0,X1))),
+  inference(flattening,[],[f10221])).
+
+fof(f10225,plain,(
+  ! [X0,X1,X2] : (p__d__instance(X0,X2) | (~p__d__subclass(X1,X2) | ~p__d__instance(X0,X1)))),
+  inference(ennf_transformation,[],[f7438])).
+
+fof(f10226,plain,(
+  ! [X0,X1,X2] : (p__d__instance(X0,X2) | ~p__d__subclass(X1,X2) | ~p__d__instance(X0,X1))),
+  inference(flattening,[],[f10225])).
+
+fof(f10275,plain,(
+  ! [X0] : (? [X1] : p__d__instance(X1,X0) | ~p__d__subclass(X0,c__Entity))),
+  inference(ennf_transformation,[],[f7468])).
+
+fof(f10279,plain,(
+  ! [X0,X1] : ((p__part(X0,X1) <=> ! [X2] : (p__overlapsSpatially(X2,X1) | (~p__overlapsSpatially(X2,X0) | ~p__d__instance(X2,c__Object)))) | (~p__d__instance(X0,c__Object) | ~p__d__instance(X1,c__Object)))),
+  inference(ennf_transformation,[],[f134])).
+
+fof(f10280,plain,(
+  ! [X0,X1] : ((p__part(X0,X1) <=> ! [X2] : (p__overlapsSpatially(X2,X1) | ~p__overlapsSpatially(X2,X0) | ~p__d__instance(X2,c__Object))) | ~p__d__instance(X0,c__Object) | ~p__d__instance(X1,c__Object))),
+  inference(flattening,[],[f10279])).
+
+fof(f10325,plain,(
+  ! [X0] : ((p__d__instance(X0,c__ReflexiveRelation) <=> ! [X1] : p__d__holds3(X0,X1,X1)) | ~p__d__instance(X0,c__BinaryRelation))),
+  inference(ennf_transformation,[],[f7505])).
+
+fof(f10327,plain,(
+  ! [X0] : ((p__d__instance(X0,c__SymmetricRelation) <=> ! [X1,X2] : (p__d__holds3(X0,X2,X1) | ~p__d__holds3(X0,X1,X2))) | ~p__d__instance(X0,c__BinaryRelation))),
+  inference(ennf_transformation,[],[f7507])).
+
+fof(f10404,plain,(
+  ! [X0,X1] : (? [X2] : (p__located(X2,X1) & p__part(X2,X0) & p__d__instance(X2,c__Object)) | (~p__partlyLocated(X0,X1) | ~p__d__instance(X0,c__Object) | ~p__d__instance(X1,c__Object)))),
+  inference(ennf_transformation,[],[f7554])).
+
+fof(f10405,plain,(
+  ! [X0,X1] : (? [X2] : (p__located(X2,X1) & p__part(X2,X0) & p__d__instance(X2,c__Object)) | ~p__partlyLocated(X0,X1) | ~p__d__instance(X0,c__Object) | ~p__d__instance(X1,c__Object))),
+  inference(flattening,[],[f10404])).
+
+fof(f10783,plain,(
+  ! [X0,X1,X2] : (((p__part(X2,X0) <=> ~p__overlapsSpatially(X2,X1)) & (p__part(X2,X1) <=> ~p__overlapsSpatially(X2,X0))) | (~p__d__instance(X2,c__Object) | f__MereologicalComplementFn1(X1) != X0 | ~p__d__instance(X0,c__Object) | ~p__d__instance(X1,c__Object)))),
+  inference(ennf_transformation,[],[f7757])).
+
+fof(f10784,plain,(
+  ! [X0,X1,X2] : (((p__part(X2,X0) <=> ~p__overlapsSpatially(X2,X1)) & (p__part(X2,X1) <=> ~p__overlapsSpatially(X2,X0))) | ~p__d__instance(X2,c__Object) | f__MereologicalComplementFn1(X1) != X0 | ~p__d__instance(X0,c__Object) | ~p__d__instance(X1,c__Object))),
+  inference(flattening,[],[f10783])).
+
+fof(f11770,plain,(
+  ! [X0,X1] : ((p__orientation(X0,X1,c__Outside) <=> ~p__partlyLocated(X0,X1)) | (~p__d__instance(X0,c__Object) | ~p__d__instance(X1,c__Object)))),
+  inference(ennf_transformation,[],[f8398])).
+
+fof(f11771,plain,(
+  ! [X0,X1] : ((p__orientation(X0,X1,c__Outside) <=> ~p__partlyLocated(X0,X1)) | ~p__d__instance(X0,c__Object) | ~p__d__instance(X1,c__Object))),
+  inference(flattening,[],[f11770])).
+
+fof(f11772,plain,(
+  ! [X0,X1] : (~p__orientation(X0,X1,c__Outside) | (~p__part(X0,X1) | ~p__d__instance(X0,c__Object) | ~p__d__instance(X1,c__Object)))),
+  inference(ennf_transformation,[],[f8399])).
+
+fof(f11773,plain,(
+  ! [X0,X1] : (~p__orientation(X0,X1,c__Outside) | ~p__part(X0,X1) | ~p__d__instance(X0,c__Object) | ~p__d__instance(X1,c__Object))),
+  inference(flattening,[],[f11772])).
+
+fof(f12806,plain,(
+  ! [X0,X1] : ((p__d__holds3(c__overlapsSpatially,X0,X1) <=> p__overlapsSpatially(X0,X1)) | (~p__d__instance(X0,c__Object) | ~p__d__instance(X1,c__Object)))),
+  inference(ennf_transformation,[],[f9085])).
+
+fof(f12807,plain,(
+  ! [X0,X1] : ((p__d__holds3(c__overlapsSpatially,X0,X1) <=> p__overlapsSpatially(X0,X1)) | ~p__d__instance(X0,c__Object) | ~p__d__instance(X1,c__Object))),
+  inference(flattening,[],[f12806])).
+
+fof(f13802,plain,(
+  ! [X0,X1] : ((p__d__instance(X0,c__Object) & p__d__instance(X1,c__Object)) | ~p__part(X0,X1))),
+  inference(ennf_transformation,[],[f9636])).
+
+fof(f13825,plain,(
+  ! [X0,X1] : ((p__d__instance(X0,c__Object) & p__d__instance(X1,c__Object)) | ~p__overlapsSpatially(X0,X1))),
+  inference(ennf_transformation,[],[f9659])).
+
+fof(f14103,plain,(
+  ! [X0,X1] : ((p__d__instance(X0,c__Physical) & p__d__instance(X1,c__Object)) | ~p__partlyLocated(X0,X1))),
+  inference(ennf_transformation,[],[f9937])).
+
+fof(f14428,plain,(
+  ! [X0,X1] : ((p__d__disjoint(X0,X1) | ? [X2] : (p__d__instance(X2,X1) & p__d__instance(X2,X0))) & (! [X2] : (~p__d__instance(X2,X1) | ~p__d__instance(X2,X0)) | ~p__d__disjoint(X0,X1)))),
+  inference(nnf_transformation,[],[f7439])).
+
+fof(f14429,plain,(
+  ! [X0,X1] : ((p__d__disjoint(X0,X1) | ? [X2] : (p__d__instance(X2,X1) & p__d__instance(X2,X0))) & (! [X3] : (~p__d__instance(X3,X1) | ~p__d__instance(X3,X0)) | ~p__d__disjoint(X0,X1)))),
+  inference(rectify,[],[f14428])).
+
+fof(f14430,plain,(
+  ! [X0,X1] : (? [X2] : (p__d__instance(X2,X1) & p__d__instance(X2,X0)) => (p__d__instance(sK36(X0,X1),X1) & p__d__instance(sK36(X0,X1),X0)))),
+  introduced(choice_axiom,[])).
+
+fof(f14431,plain,(
+  ! [X0,X1] : ((p__d__disjoint(X0,X1) | (p__d__instance(sK36(X0,X1),X1) & p__d__instance(sK36(X0,X1),X0))) & (! [X3] : (~p__d__instance(X3,X1) | ~p__d__instance(X3,X0)) | ~p__d__disjoint(X0,X1)))),
+  inference(skolemisation,[status(esa),new_symbols(skolem,[sK36])],[f14429,f14430])).
+
+fof(f14516,plain,(
+  ! [X0] : (? [X1] : p__d__instance(X1,X0) => p__d__instance(sK60(X0),X0))),
+  introduced(choice_axiom,[])).
+
+fof(f14517,plain,(
+  ! [X0] : (p__d__instance(sK60(X0),X0) | ~p__d__subclass(X0,c__Entity))),
+  inference(skolemisation,[status(esa),new_symbols(skolem,[sK60])],[f10275,f14516])).
+
+fof(f14521,plain,(
+  ! [X0,X1] : (((p__part(X0,X1) | ? [X2] : (~p__overlapsSpatially(X2,X1) & p__overlapsSpatially(X2,X0) & p__d__instance(X2,c__Object))) & (! [X2] : (p__overlapsSpatially(X2,X1) | ~p__overlapsSpatially(X2,X0) | ~p__d__instance(X2,c__Object)) | ~p__part(X0,X1))) | ~p__d__instance(X0,c__Object) | ~p__d__instance(X1,c__Object))),
+  inference(nnf_transformation,[],[f10280])).
+
+fof(f14522,plain,(
+  ! [X0,X1] : (((p__part(X0,X1) | ? [X2] : (~p__overlapsSpatially(X2,X1) & p__overlapsSpatially(X2,X0) & p__d__instance(X2,c__Object))) & (! [X3] : (p__overlapsSpatially(X3,X1) | ~p__overlapsSpatially(X3,X0) | ~p__d__instance(X3,c__Object)) | ~p__part(X0,X1))) | ~p__d__instance(X0,c__Object) | ~p__d__instance(X1,c__Object))),
+  inference(rectify,[],[f14521])).
+
+fof(f14523,plain,(
+  ! [X0,X1] : (? [X2] : (~p__overlapsSpatially(X2,X1) & p__overlapsSpatially(X2,X0) & p__d__instance(X2,c__Object)) => (~p__overlapsSpatially(sK63(X0,X1),X1) & p__overlapsSpatially(sK63(X0,X1),X0) & p__d__instance(sK63(X0,X1),c__Object)))),
+  introduced(choice_axiom,[])).
+
+fof(f14524,plain,(
+  ! [X0,X1] : (((p__part(X0,X1) | (~p__overlapsSpatially(sK63(X0,X1),X1) & p__overlapsSpatially(sK63(X0,X1),X0) & p__d__instance(sK63(X0,X1),c__Object))) & (! [X3] : (p__overlapsSpatially(X3,X1) | ~p__overlapsSpatially(X3,X0) | ~p__d__instance(X3,c__Object)) | ~p__part(X0,X1))) | ~p__d__instance(X0,c__Object) | ~p__d__instance(X1,c__Object))),
+  inference(skolemisation,[status(esa),new_symbols(skolem,[sK63])],[f14522,f14523])).
+
+fof(f14575,plain,(
+  ! [X0] : (((p__d__instance(X0,c__ReflexiveRelation) | ? [X1] : ~p__d__holds3(X0,X1,X1)) & (! [X1] : p__d__holds3(X0,X1,X1) | ~p__d__instance(X0,c__ReflexiveRelation))) | ~p__d__instance(X0,c__BinaryRelation))),
+  inference(nnf_transformation,[],[f10325])).
+
+fof(f14576,plain,(
+  ! [X0] : (((p__d__instance(X0,c__ReflexiveRelation) | ? [X1] : ~p__d__holds3(X0,X1,X1)) & (! [X2] : p__d__holds3(X0,X2,X2) | ~p__d__instance(X0,c__ReflexiveRelation))) | ~p__d__instance(X0,c__BinaryRelation))),
+  inference(rectify,[],[f14575])).
+
+fof(f14577,plain,(
+  ! [X0] : (? [X1] : ~p__d__holds3(X0,X1,X1) => ~p__d__holds3(X0,sK85(X0),sK85(X0)))),
+  introduced(choice_axiom,[])).
+
+fof(f14578,plain,(
+  ! [X0] : (((p__d__instance(X0,c__ReflexiveRelation) | ~p__d__holds3(X0,sK85(X0),sK85(X0))) & (! [X2] : p__d__holds3(X0,X2,X2) | ~p__d__instance(X0,c__ReflexiveRelation))) | ~p__d__instance(X0,c__BinaryRelation))),
+  inference(skolemisation,[status(esa),new_symbols(skolem,[sK85])],[f14576,f14577])).
+
+fof(f14583,plain,(
+  ! [X0] : (((p__d__instance(X0,c__SymmetricRelation) | ? [X1,X2] : (~p__d__holds3(X0,X2,X1) & p__d__holds3(X0,X1,X2))) & (! [X1,X2] : (p__d__holds3(X0,X2,X1) | ~p__d__holds3(X0,X1,X2)) | ~p__d__instance(X0,c__SymmetricRelation))) | ~p__d__instance(X0,c__BinaryRelation))),
+  inference(nnf_transformation,[],[f10327])).
+
+fof(f14584,plain,(
+  ! [X0] : (((p__d__instance(X0,c__SymmetricRelation) | ? [X1,X2] : (~p__d__holds3(X0,X2,X1) & p__d__holds3(X0,X1,X2))) & (! [X3,X4] : (p__d__holds3(X0,X4,X3) | ~p__d__holds3(X0,X3,X4)) | ~p__d__instance(X0,c__SymmetricRelation))) | ~p__d__instance(X0,c__BinaryRelation))),
+  inference(rectify,[],[f14583])).
+
+fof(f14585,plain,(
+  ! [X0] : (? [X1,X2] : (~p__d__holds3(X0,X2,X1) & p__d__holds3(X0,X1,X2)) => (~p__d__holds3(X0,sK88(X0),sK87(X0)) & p__d__holds3(X0,sK87(X0),sK88(X0))))),
+  introduced(choice_axiom,[])).
+
+fof(f14586,plain,(
+  ! [X0] : (((p__d__instance(X0,c__SymmetricRelation) | (~p__d__holds3(X0,sK88(X0),sK87(X0)) & p__d__holds3(X0,sK87(X0),sK88(X0)))) & (! [X3,X4] : (p__d__holds3(X0,X4,X3) | ~p__d__holds3(X0,X3,X4)) | ~p__d__instance(X0,c__SymmetricRelation))) | ~p__d__instance(X0,c__BinaryRelation))),
+  inference(skolemisation,[status(esa),new_symbols(skolem,[sK87,sK88])],[f14584,f14585])).
+
+fof(f14625,plain,(
+  ! [X0,X1] : (? [X2] : (p__located(X2,X1) & p__part(X2,X0) & p__d__instance(X2,c__Object)) => (p__located(sK107(X0,X1),X1) & p__part(sK107(X0,X1),X0) & p__d__instance(sK107(X0,X1),c__Object)))),
+  introduced(choice_axiom,[])).
+
+fof(f14626,plain,(
+  ! [X0,X1] : ((p__located(sK107(X0,X1),X1) & p__part(sK107(X0,X1),X0) & p__d__instance(sK107(X0,X1),c__Object)) | ~p__partlyLocated(X0,X1) | ~p__d__instance(X0,c__Object) | ~p__d__instance(X1,c__Object))),
+  inference(skolemisation,[status(esa),new_symbols(skolem,[sK107])],[f10405,f14625])).
+
+fof(f14789,plain,(
+  ! [X0,X1,X2] : ((((p__part(X2,X0) | p__overlapsSpatially(X2,X1)) & (~p__overlapsSpatially(X2,X1) | ~p__part(X2,X0))) & ((p__part(X2,X1) | p__overlapsSpatially(X2,X0)) & (~p__overlapsSpatially(X2,X0) | ~p__part(X2,X1)))) | ~p__d__instance(X2,c__Object) | f__MereologicalComplementFn1(X1) != X0 | ~p__d__instance(X0,c__Object) | ~p__d__instance(X1,c__Object))),
+  inference(nnf_transformation,[],[f10784])).
+
+fof(f14790,plain,(
+  ! [X0,X1,X2] : (((p__part(X2,X0) | p__overlapsSpatially(X2,X1)) & (~p__overlapsSpatially(X2,X1) | ~p__part(X2,X0)) & (p__part(X2,X1) | p__overlapsSpatially(X2,X0)) & (~p__overlapsSpatially(X2,X0) | ~p__part(X2,X1))) | ~p__d__instance(X2,c__Object) | f__MereologicalComplementFn1(X1) != X0 | ~p__d__instance(X0,c__Object) | ~p__d__instance(X1,c__Object))),
+  inference(flattening,[],[f14789])).
+
+fof(f15647,plain,(
+  ! [X0,X1] : (((p__orientation(X0,X1,c__Outside) | p__partlyLocated(X0,X1)) & (~p__partlyLocated(X0,X1) | ~p__orientation(X0,X1,c__Outside))) | ~p__d__instance(X0,c__Object) | ~p__d__instance(X1,c__Object))),
+  inference(nnf_transformation,[],[f11771])).
+
+fof(f16535,plain,(
+  ! [X0,X1] : (((p__d__holds3(c__overlapsSpatially,X0,X1) | ~p__overlapsSpatially(X0,X1)) & (p__overlapsSpatially(X0,X1) | ~p__d__holds3(c__overlapsSpatially,X0,X1))) | ~p__d__instance(X0,c__Object) | ~p__d__instance(X1,c__Object))),
+  inference(nnf_transformation,[],[f12807])).
+
+fof(f17079,plain,(
+  ( ! [X2,X0,X1] : (p__overlapsSpatially(X2,X1) | ~p__overlapsSpatially(X2,X0) | ~p__d__instance(X2,c__Object)) )),
+  inference(cnf_transformation,[],[f10220])).
+
+fof(f17081,plain,(
+  ( ! [X2,X0,X1] : (p__d__subclass(X0,X2) | ~p__d__subclass(X1,X2) | ~p__d__subclass(X0,X1)) )),
+  inference(cnf_transformation,[],[f10222])).
+
+fof(f17083,plain,(
+  ( ! [X2,X0,X1] : (p__d__instance(X0,X2) | ~p__d__subclass(X1,X2) | ~p__d__instance(X0,X1)) )),
+  inference(cnf_transformation,[],[f10226])).
+
+fof(f17084,plain,(
+  ( ! [X3,X0,X1] : (~p__d__instance(X3,X1) | ~p__d__instance(X3,X0) | ~p__d__disjoint(X0,X1)) )),
+  inference(cnf_transformation,[],[f14431])).
+
+fof(f17086,plain,(
+  ( ! [X0,X1] : (p__d__disjoint(X0,X1) | p__d__instance(sK36(X0,X1),X1)) )),
+  inference(cnf_transformation,[],[f14431])).
+
+fof(f17361,plain,(
+  ( ! [X0] : (p__d__instance(sK60(X0),X0) | ~p__d__subclass(X0,c__Entity)) )),
+  inference(cnf_transformation,[],[f14517])).
+
+fof(f17364,plain,(
+  p__d__subclass(c__Physical,c__Entity)),
+  inference(cnf_transformation,[],[f114])).
+
+fof(f17370,plain,(
+  p__d__subclass(c__Object,c__Physical)),
+  inference(cnf_transformation,[],[f117])).
+
+fof(f17389,plain,(
+  ( ! [X0,X1] : (p__part(X0,X1) | p__overlapsSpatially(sK63(X0,X1),X0) | ~p__d__instance(X0,c__Object) | ~p__d__instance(X1,c__Object)) )),
+  inference(cnf_transformation,[],[f14524])).
+
+fof(f17390,plain,(
+  ( ! [X0,X1] : (p__part(X0,X1) | ~p__overlapsSpatially(sK63(X0,X1),X1) | ~p__d__instance(X0,c__Object) | ~p__d__instance(X1,c__Object)) )),
+  inference(cnf_transformation,[],[f14524])).
+
+fof(f17779,plain,(
+  p__d__subclass(c__ReflexiveRelation,c__BinaryRelation)),
+  inference(cnf_transformation,[],[f478])).
+
+fof(f17780,plain,(
+  ( ! [X2,X0] : (p__d__holds3(X0,X2,X2) | ~p__d__instance(X0,c__ReflexiveRelation) | ~p__d__instance(X0,c__BinaryRelation)) )),
+  inference(cnf_transformation,[],[f14578])).
+
+fof(f17785,plain,(
+  p__d__subclass(c__SymmetricRelation,c__BinaryRelation)),
+  inference(cnf_transformation,[],[f482])).
+
+fof(f17786,plain,(
+  ( ! [X3,X0,X4] : (p__d__holds3(X0,X4,X3) | ~p__d__holds3(X0,X3,X4) | ~p__d__instance(X0,c__SymmetricRelation) | ~p__d__instance(X0,c__BinaryRelation)) )),
+  inference(cnf_transformation,[],[f14586])).
+
+fof(f18059,plain,(
+  ( ! [X0,X1] : (p__d__instance(sK107(X0,X1),c__Object) | ~p__partlyLocated(X0,X1) | ~p__d__instance(X0,c__Object) | ~p__d__instance(X1,c__Object)) )),
+  inference(cnf_transformation,[],[f14626])).
+
+fof(f18979,plain,(
+  p__d__instance(c__overlapsSpatially,c__ReflexiveRelation)),
+  inference(cnf_transformation,[],[f1475])).
+
+fof(f18980,plain,(
+  p__d__instance(c__overlapsSpatially,c__SymmetricRelation)),
+  inference(cnf_transformation,[],[f1476])).
+
+fof(f19057,plain,(
+  ( ! [X2,X0,X1] : (~p__overlapsSpatially(X2,X0) | ~p__part(X2,X1) | ~p__d__instance(X2,c__Object) | f__MereologicalComplementFn1(X1) != X0 | ~p__d__instance(X0,c__Object) | ~p__d__instance(X1,c__Object)) )),
+  inference(cnf_transformation,[],[f14790])).
+
+fof(f22219,plain,(
+  ( ! [X0,X1] : (p__orientation(X0,X1,c__Outside) | p__partlyLocated(X0,X1) | ~p__d__instance(X0,c__Object) | ~p__d__instance(X1,c__Object)) )),
+  inference(cnf_transformation,[],[f15647])).
+
+fof(f22220,plain,(
+  ( ! [X0,X1] : (~p__orientation(X0,X1,c__Outside) | ~p__part(X0,X1) | ~p__d__instance(X0,c__Object) | ~p__d__instance(X1,c__Object)) )),
+  inference(cnf_transformation,[],[f11773])).
+
+fof(f25702,plain,(
+  ( ! [X0,X1] : (p__overlapsSpatially(X0,X1) | ~p__d__holds3(c__overlapsSpatially,X0,X1) | ~p__d__instance(X0,c__Object) | ~p__d__instance(X1,c__Object)) )),
+  inference(cnf_transformation,[],[f16535])).
+
+fof(f25703,plain,(
+  ( ! [X0,X1] : (p__d__holds3(c__overlapsSpatially,X0,X1) | ~p__overlapsSpatially(X0,X1) | ~p__d__instance(X0,c__Object) | ~p__d__instance(X1,c__Object)) )),
+  inference(cnf_transformation,[],[f16535])).
+
+fof(f26799,plain,(
+  ( ! [X0,X1] : (p__d__instance(X1,c__Object) | ~p__part(X0,X1)) )),
+  inference(cnf_transformation,[],[f13802])).
+
+fof(f26800,plain,(
+  ( ! [X0,X1] : (p__d__instance(X0,c__Object) | ~p__part(X0,X1)) )),
+  inference(cnf_transformation,[],[f13802])).
+
+fof(f26845,plain,(
+  ( ! [X0,X1] : (p__d__instance(X1,c__Object) | ~p__overlapsSpatially(X0,X1)) )),
+  inference(cnf_transformation,[],[f13825])).
+
+fof(f26846,plain,(
+  ( ! [X0,X1] : (p__d__instance(X0,c__Object) | ~p__overlapsSpatially(X0,X1)) )),
+  inference(cnf_transformation,[],[f13825])).
+
+fof(f27315,plain,(
+  ( ! [X0,X1] : (p__d__instance(X1,c__Object) | ~p__partlyLocated(X0,X1)) )),
+  inference(cnf_transformation,[],[f14103])).
+
+fof(f28003,plain,(
+  ( ! [X2,X1] : (~p__overlapsSpatially(X2,f__MereologicalComplementFn1(X1)) | ~p__part(X2,X1) | ~p__d__instance(X2,c__Object) | ~p__d__instance(f__MereologicalComplementFn1(X1),c__Object) | ~p__d__instance(X1,c__Object)) )),
+  inference(equality_resolution,[],[f19057])).
+
+tcf(c_49,negated_conjecture,![X0:$i,X1:$i,X2:$i]:  
+    (~p__overlapsSpatially(X0,X1)|~p__d__instance(X0,c__Object)|p__overlapsSpatially(X0,X2)),
+    inference(cnf_transformation,[],[f17079])).
+
+tcf(c_51,plain,![X0:$i,X1:$i,X2:$i]:  
+    (~p__d__subclass(X0,X1)|~p__d__subclass(X2,X0)|p__d__subclass(X2,X1)),
+    inference(cnf_transformation,[],[f17081])).
+
+tcf(c_53,plain,![X0:$i,X1:$i,X2:$i]:  
+    (~p__d__instance(X0,X1)|~p__d__subclass(X1,X2)|p__d__instance(X0,X2)),
+    inference(cnf_transformation,[],[f17083])).
+
+tcf(c_54,plain,![X0:$i,X1:$i]:  
+    (p__d__instance(sK36(X0,X1),X1)|p__d__disjoint(X0,X1)),
+    inference(cnf_transformation,[],[f17086])).
+
+tcf(c_56,plain,![X0:$i,X1:$i,X2:$i]:  
+    (~p__d__instance(X0,X1)|~p__d__instance(X0,X2)|~p__d__disjoint(X2,X1)),
+    inference(cnf_transformation,[],[f17084])).
+
+tcf(c_331,plain,![X0:$i]:  
+    (~p__d__subclass(X0,c__Entity)|p__d__instance(sK60(X0),X0)),
+    inference(cnf_transformation,[],[f17361])).
+
+tcf(c_334,plain, 
+    (p__d__subclass(c__Physical,c__Entity)),
+    inference(cnf_transformation,[],[f17364])).
+
+tcf(c_340,plain, 
+    (p__d__subclass(c__Object,c__Physical)),
+    inference(cnf_transformation,[],[f17370])).
+
+tcf(c_357,plain,![X0:$i,X1:$i]:  
+    (~p__overlapsSpatially(sK63(X0,X1),X1)|~p__d__instance(X0,c__Object)|
+    ~p__d__instance(X1,c__Object)|p__part(X0,X1)),
+    inference(cnf_transformation,[],[f17390])).
+
+tcf(c_358,plain,![X0:$i,X1:$i]:  
+    (~p__d__instance(X0,c__Object)|~p__d__instance(X1,c__Object)|p__overlapsSpatially(sK63(X1,X0),X1)|
+    p__part(X1,X0)),
+    inference(cnf_transformation,[],[f17389])).
+
+tcf(c_749,plain, 
+    (p__d__subclass(c__ReflexiveRelation,c__BinaryRelation)),
+    inference(cnf_transformation,[],[f17779])).
+
+tcf(c_751,plain,![X0:$i,X1:$i]:  
+    (~p__d__instance(X0,c__BinaryRelation)|~p__d__instance(X0,c__ReflexiveRelation)|
+    p__d__holds3(X0,X1,X1)),
+    inference(cnf_transformation,[],[f17780])).
+
+tcf(c_755,plain, 
+    (p__d__subclass(c__SymmetricRelation,c__BinaryRelation)),
+    inference(cnf_transformation,[],[f17785])).
+
+tcf(c_758,plain,![X0:$i,X1:$i,X2:$i]:  
+    (~p__d__holds3(X0,X1,X2)|~p__d__instance(X0,c__SymmetricRelation)|
+    ~p__d__instance(X0,c__BinaryRelation)|p__d__holds3(X0,X2,X1)),
+    inference(cnf_transformation,[],[f17786])).
+
+tcf(c_1031,plain,![X0:$i,X1:$i]:  
+    (~p__partlyLocated(X0,X1)|~p__d__instance(X0,c__Object)|~p__d__instance(X1,c__Object)|
+    p__d__instance(sK107(X0,X1),c__Object)),
+    inference(cnf_transformation,[],[f18059])).
+
+tcf(c_1948,plain, 
+    (p__d__instance(c__overlapsSpatially,c__ReflexiveRelation)),
+    inference(cnf_transformation,[],[f18979])).
+
+tcf(c_1949,plain, 
+    (p__d__instance(c__overlapsSpatially,c__SymmetricRelation)),
+    inference(cnf_transformation,[],[f18980])).
+
+tcf(c_2029,plain,![X0:$i,X1:$i]:  
+    (~p__overlapsSpatially(X0,f__MereologicalComplementFn1(X1))|~p__d__instance(f__MereologicalComplementFn1(X1),c__Object)|
+    ~p__part(X0,X1)|~p__d__instance(X0,c__Object)|~p__d__instance(X1,c__Object)),
+    inference(cnf_transformation,[],[f28003])).
+
+tcf(c_5185,plain,![X0:$i,X1:$i]:  
+    (~p__d__instance(X0,c__Object)|~p__d__instance(X1,c__Object)|p__orientation(X1,X0,c__Outside)|
+    p__partlyLocated(X1,X0)),
+    inference(cnf_transformation,[],[f22219])).
+
+tcf(c_5187,plain,![X0:$i,X1:$i]:  
+    (~p__orientation(X0,X1,c__Outside)|~p__part(X0,X1)|~p__d__instance(X0,c__Object)|
+    ~p__d__instance(X1,c__Object)),
+    inference(cnf_transformation,[],[f22220])).
+
+tcf(c_8655,plain,![X0:$i,X1:$i]:  
+    (~p__overlapsSpatially(X0,X1)|~p__d__instance(X0,c__Object)|~p__d__instance(X1,c__Object)|
+    p__d__holds3(c__overlapsSpatially,X0,X1)),
+    inference(cnf_transformation,[],[f25703])).
+
+tcf(c_8656,plain,![X0:$i,X1:$i]:  
+    (~p__d__holds3(c__overlapsSpatially,X0,X1)|~p__d__instance(X0,c__Object)|
+    ~p__d__instance(X1,c__Object)|p__overlapsSpatially(X0,X1)),
+    inference(cnf_transformation,[],[f25702])).
+
+tcf(c_9752,plain,![X0:$i,X1:$i]:  
+    (~p__part(X0,X1)|p__d__instance(X0,c__Object)),
+    inference(cnf_transformation,[],[f26800])).
+
+tcf(c_9753,plain,![X0:$i,X1:$i]:  
+    (~p__part(X0,X1)|p__d__instance(X1,c__Object)),
+    inference(cnf_transformation,[],[f26799])).
+
+tcf(c_9798,plain,![X0:$i,X1:$i]:  
+    (~p__overlapsSpatially(X0,X1)|p__d__instance(X0,c__Object)),
+    inference(cnf_transformation,[],[f26846])).
+
+tcf(c_9799,plain,![X0:$i,X1:$i]:  
+    (~p__overlapsSpatially(X0,X1)|p__d__instance(X1,c__Object)),
+    inference(cnf_transformation,[],[f26845])).
+
+tcf(c_10269,plain,![X0:$i,X1:$i]:  
+    (~p__partlyLocated(X0,X1)|p__d__instance(X1,c__Object)),
+    inference(cnf_transformation,[],[f27315])).
+
+tcf(c_13582,plain, 
+    (~p__d__subclass(c__Object,c__Entity)|p__d__instance(sK60(c__Object),c__Object)),
+    inference(instantiation,[status(thm)],[c_331])).
+
+tcf(c_14589,plain, 
+    (~p__d__instance(c__Object,c__Object)|p__orientation(c__Object,c__Object,c__Outside)|
+    p__partlyLocated(c__Object,c__Object)),
+    inference(instantiation,[status(thm)],[c_5185])).
+
+tcf(c_15609,plain, 
+    (~p__d__instance(c__Object,c__Object)|p__overlapsSpatially(sK63(c__Object,c__Object),c__Object)|
+    p__part(c__Object,c__Object)),
+    inference(instantiation,[status(thm)],[c_358])).
+
+tcf(c_15743,plain, 
+    (~p__orientation(c__Object,c__Object,c__Outside)|~p__d__instance(c__Object,c__Object)|
+    ~p__part(c__Object,c__Object)),
+    inference(instantiation,[status(thm)],[c_5187])).
+
+tcf(c_15924,plain, 
+    (~p__overlapsSpatially(sK63(c__Object,c__Object),c__Object)|~p__d__instance(c__Object,c__Object)|
+    p__part(c__Object,c__Object)),
+    inference(instantiation,[status(thm)],[c_357])).
+
+tcf(c_16839,negated_conjecture,![X0:$i,X1:$i,X2:$i]:  
+    (~p__overlapsSpatially(X0,X1)|p__overlapsSpatially(X0,X2)),
+    inference(global_subsumption_just,[status(thm)],[c_49,c_9798,c_49])).
+
+tcf(c_16851,plain,![X0:$i,X1:$i]:  
+    (~p__overlapsSpatially(X0,X1)|p__d__holds3(c__overlapsSpatially,X0,X1)),
+    inference(global_subsumption_just,
+              [status(thm)],
+              [c_8655,c_9799,c_9798,c_8655])).
+
+tcf(c_17000,plain,![X0:$i,X1:$i,X2:$i]:  
+    (~p__d__instance(X0,c__Object)|~p__d__instance(X1,c__Object)|p__overlapsSpatially(sK63(X1,X0),X2)|
+    p__part(X1,X0)),
+    inference(superposition,[status(thm)],[c_358,c_16839])).
+
+tcf(c_17037,plain,![X0:$i,X1:$i]:  
+    (~p__d__instance(X0,c__Object)|~p__d__instance(X1,c__Object)|p__part(X0,X1)),
+    inference(forward_subsumption_resolution,[status(thm)],[c_357,c_17000])).
+
+tcf(c_17581,plain,![X0:$i,X1:$i]:  
+    (~p__overlapsSpatially(X0,f__MereologicalComplementFn1(X1))|~p__d__instance(f__MereologicalComplementFn1(X1),c__Object)|
+    ~p__part(X0,X1)),
+    inference(global_subsumption_just,
+              [status(thm)],
+              [c_2029,c_9753,c_9752,c_2029])).
+
+tcf(c_17587,plain,![X0:$i,X1:$i]:  
+    (~p__overlapsSpatially(X0,f__MereologicalComplementFn1(X1))|~p__part(X0,X1)),
+    inference(forward_subsumption_resolution,[status(thm)],[c_17581,c_9799])).
+
+tcf(c_18006,plain,![X0:$i]:  
+    (~p__d__subclass(X0,c__Physical)|p__d__subclass(X0,c__Entity)),
+    inference(superposition,[status(thm)],[c_334,c_51])).
+
+tcf(c_18012,plain, 
+    (~p__d__subclass(c__Object,c__Physical)|p__d__subclass(c__Object,c__Entity)),
+    inference(instantiation,[status(thm)],[c_18006])).
+
+tcf(c_25769,plain,![X0:$i]:  
+    (~p__d__instance(X0,c__ReflexiveRelation)|p__d__instance(X0,c__BinaryRelation)),
+    inference(superposition,[status(thm)],[c_749,c_53])).
+
+tcf(c_25791,plain,![X0:$i]:  
+    (~p__d__instance(X0,c__SymmetricRelation)|p__d__instance(X0,c__BinaryRelation)),
+    inference(superposition,[status(thm)],[c_755,c_53])).
+
+tcf(c_78194,plain,![X0:$i,X1:$i]:  
+    (~p__d__instance(sK60(X0),X1)|~p__d__disjoint(X1,X0)|~p__d__subclass(X0,c__Entity)),
+    inference(superposition,[status(thm)],[c_331,c_56])).
+
+tcf(c_78812,plain, 
+    (~p__d__instance(sK60(c__Object),c__Object)|~p__d__subclass(c__Object,c__Entity)|
+    ~p__d__disjoint(c__Object,c__Object)),
+    inference(instantiation,[status(thm)],[c_78194])).
+
+tcf(c_117767,plain,![X0:$i,X1:$i]:  
+    (~p__d__instance(X0,c__ReflexiveRelation)|p__d__holds3(X0,X1,X1)),
+    inference(global_subsumption_just,[status(thm)],[c_751,c_751,c_25769])).
+
+tcf(c_117785,plain,![X0:$i]:  
+    (~p__d__instance(X0,c__Object)|~p__d__instance(c__overlapsSpatially,c__ReflexiveRelation)|
+    p__overlapsSpatially(X0,X0)),
+    inference(superposition,[status(thm)],[c_117767,c_8656])).
+
+tcf(c_117840,plain,![X0:$i]:  
+    (~p__d__instance(X0,c__Object)|p__overlapsSpatially(X0,X0)),
+    inference(forward_subsumption_resolution,[status(thm)],[c_117785,c_1948])).
+
+tcf(c_117976,plain,![X0:$i]:  
+    (p__overlapsSpatially(sK36(X0,c__Object),sK36(X0,c__Object))|p__d__disjoint(X0,c__Object)),
+    inference(superposition,[status(thm)],[c_54,c_117840])).
+
+tcf(c_121055,plain,![X0:$i,X1:$i,X2:$i]:  
+    (~p__d__instance(X0,c__SymmetricRelation)|~p__d__holds3(X0,X1,X2)|
+    p__d__holds3(X0,X2,X1)),
+    inference(global_subsumption_just,[status(thm)],[c_758,c_758,c_25791])).
+
+tcf(c_121056,plain,![X0:$i,X1:$i,X2:$i]:  
+    (~p__d__holds3(X0,X1,X2)|~p__d__instance(X0,c__SymmetricRelation)|
+    p__d__holds3(X0,X2,X1)),
+    inference(renaming,[status(thm)],[c_121055])).
+
+tcf(c_121075,plain,![X0:$i,X1:$i]:  
+    (~p__overlapsSpatially(X0,X1)|~p__d__instance(c__overlapsSpatially,c__SymmetricRelation)|
+    p__d__holds3(c__overlapsSpatially,X1,X0)),
+    inference(superposition,[status(thm)],[c_16851,c_121056])).
+
+tcf(c_121131,plain,![X0:$i,X1:$i]:  
+    (~p__overlapsSpatially(X0,X1)|p__d__holds3(c__overlapsSpatially,X1,X0)),
+    inference(forward_subsumption_resolution,[status(thm)],[c_121075,c_1949])).
+
+tcf(c_121265,plain,![X0:$i,X1:$i]:  
+    (~p__overlapsSpatially(X0,X1)|~p__d__instance(X0,c__Object)|~p__d__instance(X1,c__Object)|
+    p__overlapsSpatially(X1,X0)),
+    inference(superposition,[status(thm)],[c_121131,c_8656])).
+
+tcf(c_121301,plain,![X0:$i,X1:$i]:  
+    (~p__overlapsSpatially(X0,X1)|p__overlapsSpatially(X1,X0)),
+    inference(global_subsumption_just,
+              [status(thm)],
+              [c_121265,c_9799,c_9798,c_121265])).
+
+tcf(c_206462,plain,![X0:$i,X1:$i]:  
+    (~p__d__instance(X0,c__Object)|~p__partlyLocated(X0,X1)|p__d__instance(sK107(X0,X1),c__Object)),
+    inference(global_subsumption_just,[status(thm)],[c_1031,c_10269,c_1031])).
+
+tcf(c_206463,plain,![X0:$i,X1:$i]:  
+    (~p__partlyLocated(X0,X1)|~p__d__instance(X0,c__Object)|p__d__instance(sK107(X0,X1),c__Object)),
+    inference(renaming,[status(thm)],[c_206462])).
+
+tcf(c_206488,plain,![X0:$i,X1:$i]:  
+    (~p__partlyLocated(X0,X1)|~p__d__instance(X0,c__Object)|p__overlapsSpatially(sK107(X0,X1),sK107(X0,X1))),
+    inference(superposition,[status(thm)],[c_206463,c_117840])).
+
+tcf(c_206541,plain,![X0:$i,X1:$i,X2:$i]:  
+    (~p__partlyLocated(X0,X1)|~p__d__instance(X0,c__Object)|~p__d__instance(X2,c__Object)|
+    p__part(sK107(X0,X1),X2)),
+    inference(superposition,[status(thm)],[c_206463,c_17037])).
+
+tcf(c_207466,plain,![X0:$i,X1:$i,X2:$i]:  
+    (~p__partlyLocated(X0,X1)|~p__d__instance(X0,c__Object)|p__overlapsSpatially(sK107(X0,X1),X2)),
+    inference(superposition,[status(thm)],[c_206488,c_16839])).
+
+tcf(c_207520,plain,![X0:$i,X1:$i,X2:$i]:  
+    (~p__partlyLocated(X0,X1)|~p__d__instance(X0,c__Object)|p__overlapsSpatially(X2,sK107(X0,X1))),
+    inference(superposition,[status(thm)],[c_207466,c_121301])).
+
+tcf(c_207647,plain,![X0:$i,X1:$i,X2:$i]:  
+    (~p__partlyLocated(X0,X1)|~p__d__instance(X0,c__Object)|p__d__instance(X2,c__Object)),
+    inference(superposition,[status(thm)],[c_207466,c_9799])).
+
+tcf(c_207649,plain,![X0:$i,X1:$i,X2:$i]:  
+    (~p__part(sK107(X0,X1),X2)|~p__partlyLocated(X0,X1)|~p__d__instance(X0,c__Object)),
+    inference(superposition,[status(thm)],[c_207466,c_17587])).
+
+tcf(c_208593,plain,![X0:$i,X1:$i]:  
+    (~p__d__instance(X0,c__Object)|~p__partlyLocated(X0,X1)),
+    inference(global_subsumption_just,
+              [status(thm)],
+              [c_207520,c_206541,c_207647,c_207649])).
+
+tcf(c_208594,plain,![X0:$i,X1:$i]:  
+    (~p__partlyLocated(X0,X1)|~p__d__instance(X0,c__Object)),
+    inference(renaming,[status(thm)],[c_208593])).
+
+tcf(c_208595,plain, 
+    (~p__d__instance(c__Object,c__Object)|~p__partlyLocated(c__Object,c__Object)),
+    inference(instantiation,[status(thm)],[c_208594])).
+
+tcf(c_252367,plain,![X0:$i,X1:$i]:  
+    (p__overlapsSpatially(sK36(X0,c__Object),X1)|p__d__disjoint(X0,c__Object)),
+    inference(superposition,[status(thm)],[c_117976,c_16839])).
+
+tcf(c_252589,plain,![X0:$i,X1:$i]:  
+    (p__d__instance(X0,c__Object)|p__d__disjoint(X1,c__Object)),
+    inference(superposition,[status(thm)],[c_252367,c_9799])).
+
+tcf(c_253462,plain, 
+    (p__d__instance(c__Object,c__Object)|p__d__disjoint(c__Object,c__Object)),
+    inference(instantiation,[status(thm)],[c_252589])).
+
+tcf(c_253463,plain, 
+    ($false),
+    inference(prop_impl_just,
+              [status(thm)],
+              [c_253462,c_208595,c_78812,c_18012,c_15924,c_15743,c_15609,
+               c_14589,c_13582,c_340])).
+
+
+% SZS output end CNFRefutation for 000030.p
+
+------                               Statistics
+
+------ Problem properties
+
+clauses:                                10790
+conjectures:                            1
+epr:                                    7714
+horn:                                   10496
+ground:                                 4638
+unary:                                  4642
+binary:                                 3042
+lits:                                   24133
+lits_eq:                                330
+fd_pure:                                0
+fd_pseudo:                              0
+fd_cond:                                6
+fd_pseudo_cond:                         64
+ac_symbols:                             0
+
+------ General
+
+abstr_ref_over_cycles:                  0
+abstr_ref_under_cycles:                 0
+gc_basic_clause_elim:                   0
+num_of_symbols:                         5269
+num_of_terms:                           131850
+
+parsing_time:                           0.112
+unif_index_cands_time:                  0.023
+unif_index_add_time:                    0.01
+orderings_time:                         0.001
+out_proof_time:                         0.001
+total_time:                             19.334
+
+------ Preprocessing
+
+num_of_splits:                          0
+num_of_fresh_symb:                      10
+num_of_reused_defs:                     0
+num_eq_ax_congr_red:                    2647
+num_of_sem_filtered_clauses:            0
+num_of_subtypes:                        0
+monotx_restored_types:                  0
+sat_num_of_epr_types:                   0
+sat_num_of_non_cyclic_types:            0
+sat_guarded_non_collapsed_types:        0
+num_pure_diseq_elim:                    0
+simp_replaced_by:                       0
+res_preprocessed:                       0
+sup_preprocessed:                       16
+prep_upred:                             0
+prep_unflattend:                        0
+prep_well_definedness:                  0
+smt_new_axioms:                         0
+pred_elim_cands:                        0
+pred_elim:                              0
+pred_elim_cl:                           0
+pred_elim_cycles:                       0
+merged_defs:                            0
+merged_defs_ncl:                        0
+bin_hyper_res:                          0
+prep_cycles:                            0
+
+splitting_time:                         0.
+sem_filter_time:                        0.
+monotx_time:                            0.
+subtype_inf_time:                       0.
+res_prep_time:                          0.
+sup_prep_time:                          0.015
+pred_elim_time:                         0.
+bin_hyper_res_time:                     0.
+prep_time_total:                        0.
+
+------ Propositional Solver
+
+prop_solver_calls:                      149
+prop_fast_solver_calls:                 16283
+smt_solver_calls:                       8
+smt_fast_solver_calls:                  0
+prop_num_of_clauses:                    74438
+prop_preprocess_simplified:             14863
+prop_fo_subsumed:                       1530
+
+prop_solver_time:                       0.212
+prop_fast_solver_time:                  0.027
+prop_unsat_core_time:                   0.001
+smt_solver_time:                        0.017
+smt_fast_solver_time:                   0.
+
+------ QBF
+
+qbf_q_res:                              0
+qbf_num_tautologies:                    0
+qbf_prep_cycles:                        0
+
+------ BMC1
+
+bmc1_current_bound:                     -1
+bmc1_last_solved_bound:                 -1
+bmc1_unsat_core_size:                   -1
+bmc1_unsat_core_parents_size:           -1
+bmc1_merge_next_fun:                    0
+
+bmc1_unsat_core_clauses_time:           0.
+
+------ Instantiation
+
+inst_num_of_clauses:                    undef
+inst_num_in_passive:                    undef
+inst_num_in_active:                     0
+inst_num_of_loops:                      0
+inst_num_in_unprocessed:                0
+inst_num_of_learning_restarts:          0
+inst_num_moves_active_passive:          0
+inst_lit_activity:                      0
+inst_lit_activity_moves:                0
+inst_num_tautologies:                   0
+inst_num_prop_implied:                  0
+inst_num_existing_simplified:           0
+inst_num_eq_res_simplified:             0
+inst_num_child_elim:                    0
+inst_num_of_dismatching_blockings:      0
+inst_num_of_non_proper_insts:           0
+inst_num_of_duplicates:                 0
+inst_inst_num_from_inst_to_res:         0
+
+inst_time_sim_new:                      0.
+inst_time_sim_given:                    0.
+inst_time_dismatching_checking:         0.
+inst_time_total:                        0.
+
+------ Resolution
+
+res_num_of_clauses:                     undef
+res_num_in_passive:                     undef
+res_num_in_active:                      0
+res_num_of_loops:                       0
+res_forward_subset_subsumed:            0
+res_backward_subset_subsumed:           0
+res_forward_subsumed:                   0
+res_backward_subsumed:                  0
+res_forward_subsumption_resolution:     0
+res_backward_subsumption_resolution:    0
+res_clause_to_clause_subsumption:       49895
+res_subs_bck_cnt:                       14
+res_orphan_elimination:                 0
+res_tautology_del:                      0
+res_num_eq_res_simplified:              0
+res_num_sel_changes:                    0
+res_moves_from_active_to_pass:          0
+
+res_time_sim_new:                       0.
+res_time_sim_fw_given:                  0.
+res_time_sim_bw_given:                  0.
+res_time_total:                         0.
+
+------ Superposition
+
+sup_num_of_clauses:                     43171
+sup_num_in_active:                      3629
+sup_num_in_passive:                     39542
+sup_num_of_loops:                       4006
+sup_fw_superposition:                   22597
+sup_bw_superposition:                   21379
+sup_eq_factoring:                       4
+sup_eq_resolution:                      0
+sup_immediate_simplified:               19
+sup_given_eliminated:                   97
+comparisons_done:                       2976
+comparisons_avoided:                    0
+comparisons_inc_criteria:               0
+sup_deep_cl_discarded:                  0
+sup_num_of_deepenings:                  0
+sup_num_of_restarts:                    0
+
+sup_time_generating:                    0.191
+sup_time_sim_fw_full:                   0.135
+sup_time_sim_bw_full:                   0.159
+sup_time_sim_fw_immed:                  0.263
+sup_time_sim_bw_immed:                  0.547
+sup_time_prep_sim_fw_input:             0.003
+sup_time_prep_sim_bw_input:             0.005
+sup_time_total:                         18.938
+
+------ Simplifications
+
+sim_repeated:                           2099
+sim_fw_subset_subsumed:                 507
+sim_bw_subset_subsumed:                 579
+sim_fw_subsumed:                        236
+sim_bw_subsumed:                        333
+sim_fw_subsumption_res:                 38
+sim_bw_subsumption_res:                 35
+sim_fw_unit_subs:                       103
+sim_bw_unit_subs:                       22
+sim_tautology_del:                      170
+sim_eq_tautology_del:                   31
+sim_eq_res_simp:                        0
+sim_fw_demodulated:                     0
+sim_bw_demodulated:                     0
+sim_encompassment_demod:                0
+sim_demod_cache_hit_pos:                0
+sim_demod_cache_hit_neg:                11959
+sim_demod_cache_miss:                   1648
+sim_light_normalised:                   0
+sim_ac_normalised:                      0
+sim_joinable_taut:                      0
+sim_joinable_simp:                      0
+sim_fw_ac_demod:                        0
+sim_bw_ac_demod:                        0
+sim_smt_subsumption:                    0
+sim_smt_simplified:                     0
+sim_ground_joinable:                    0
+sim_bw_ground_joinable:                 0
+sim_connectedness:                      0
+
+sim_time_fw_subset_subs:                0.035
+sim_time_bw_subset_subs:                0.01
+sim_time_fw_subs:                       0.034
+sim_time_bw_subs:                       0.165
+sim_time_fw_subs_res:                   0.061
+sim_time_bw_subs_res:                   0.
+sim_time_fw_unit_subs:                  0.213
+sim_time_bw_unit_subs:                  0.004
+sim_time_tautology_del:                 0.007
+sim_time_eq_tautology_del:              0.001
+sim_time_eq_res_simp:                   0.001
+sim_time_fw_demod:                      0.005
+sim_time_bw_demod:                      0.
+sim_time_light_norm:                    0.021
+sim_time_joinable:                      0.
+sim_time_ac_norm:                       0.001
+sim_time_fw_ac_demod:                   0.
+sim_time_bw_ac_demod:                   0.
+sim_time_smt_subs:                      0.
+sim_time_fw_gjoin:                      0.001
+sim_time_fw_connected:                  0.
+

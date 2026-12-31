@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest1341, conjecture,
+	(?[LENGTH,HALF]: 
+		(
+			( f__MultiplicationFn2(HALF,c__2) = LENGTH )
+		)
+	)
+).
+

@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest1732, conjecture,
+	(?[OBJECT,WIDTH]: 
+		(
+			(
+				(
+					p__d__instance(WIDTH,c__LengthMeasure)
+				)
+			 &
+				(
+					p__d__instance(OBJECT,c__SelfConnectedObject)
+				)
+			 &
+				(
+					p__width(OBJECT,WIDTH)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest5216, conjecture,
+	(?[SPINE]: 
+		(
+			~ (
+				p__d__instance(SPINE,c__SpinalColumn)
+			)
+		)
+	)
+).
+

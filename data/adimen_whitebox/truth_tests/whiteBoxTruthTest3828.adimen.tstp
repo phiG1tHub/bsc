@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest3828, conjecture,
+	(?[EV]: 
+		(
+			(![R]: 
+				(
+					(
+						~ (
+							p__d__instance(R,c__Electricity)
+						)
+					 |
+						~ (
+							p__resource(EV,R)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

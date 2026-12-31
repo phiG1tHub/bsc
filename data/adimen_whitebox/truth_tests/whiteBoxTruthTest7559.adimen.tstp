@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest7559, conjecture,
+	(?[IRON]: 
+		(
+			(![BASE]: 
+				(
+					(
+						~ (
+							p__d__instance(BASE,c__CorpuscularObject)
+						)
+					 |
+						~ (
+							p__bottom(BASE,IRON)
+						)
+					 |
+						~ (
+							p__material(c__Metal,BASE)
+						)
+					 |
+						~ (
+							p__attribute(BASE,c__Flat)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

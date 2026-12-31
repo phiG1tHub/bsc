@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest0568, conjecture,
+	(?[REL]: 
+		(
+			~ (
+				p__valence(REL,c__5)
+			)
+		)
+	)
+).
+

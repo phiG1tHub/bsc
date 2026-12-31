@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest1231, conjecture,
+	(?[QUANT,NUMBER]: 
+		(
+			( f__MagnitudeFn1(QUANT) = NUMBER )
+		)
+	)
+).
+

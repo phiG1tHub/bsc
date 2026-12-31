@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest4543, conjecture,
+	(?[G]: 
+		(
+			p__d__instance(G,c__ThyroidGland)
+		)
+	)
+).
+

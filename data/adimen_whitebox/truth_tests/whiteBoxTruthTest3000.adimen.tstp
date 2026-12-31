@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest3000, conjecture,
+	(?[WEAPON]: 
+		(
+			p__d__instance(WEAPON,c__Weapon)
+		)
+	)
+).
+

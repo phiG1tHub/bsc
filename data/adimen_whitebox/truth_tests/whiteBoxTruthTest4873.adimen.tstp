@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest4873, conjecture,
+	(?[Agent,Obj,Money]: 
+		(
+			p__price(Obj,Money,Agent)
+		)
+	)
+).
+

@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest1716, conjecture,
+	(?[OBJ2,OBJ1]: 
+		(
+			~ (
+				p__surface(OBJ1,OBJ2)
+			)
+		)
+	)
+).
+

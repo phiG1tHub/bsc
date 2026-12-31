@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest1959, conjecture,
+	(?[REP]: 
+		(
+			p__d__instance(REP,c__Replication)
+		)
+	)
+).
+

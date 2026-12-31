@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest2674, conjecture,
+	(?[BANK]: 
+		(
+			p__d__instance(BANK,c__ShoreArea)
+		)
+	)
+).
+

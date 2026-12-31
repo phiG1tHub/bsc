@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest2140, conjecture,
+	(?[OBJ]: 
+		(
+			~ (
+				p__attribute(OBJ,c__Gas)
+			)
+		)
+	)
+).
+

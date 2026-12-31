@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest6523, conjecture,
+	(?[GRP]: 
+		(
+			p__d__instance(GRP,c__Orchestra)
+		)
+	)
+).
+

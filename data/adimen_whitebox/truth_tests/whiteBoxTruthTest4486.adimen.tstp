@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest4486, conjecture,
+	(?[S]: 
+		(
+			(![F]: 
+				(
+					(
+						~ (
+							p__d__instance(F,c__Fabric)
+						)
+					 |
+						~ (
+							p__patient(S,F)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

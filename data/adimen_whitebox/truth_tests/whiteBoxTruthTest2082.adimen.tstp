@@ -1,0 +1,36 @@
+fof( whiteBoxTruthTest2082, conjecture,
+	(?[EVENT,OBJ]: 
+		(
+			(
+				~ (
+					p__d__instance(EVENT,c__Translocation)
+				)
+			 |
+				~ (
+					p__d__instance(OBJ,c__Object)
+				)
+			 |
+				(
+					(
+						~ (
+							p__patient(EVENT,OBJ)
+						)
+					)
+				 &
+					(
+						~ (
+							p__agent(EVENT,OBJ)
+						)
+					)
+				 &
+					(
+						~ (
+							p__experiencer(EVENT,OBJ)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

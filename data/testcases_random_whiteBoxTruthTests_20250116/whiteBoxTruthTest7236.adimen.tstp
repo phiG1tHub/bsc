@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest7236, conjecture,
+	(?[U,P]: 
+		(
+			p__brother(U,P)
+		)
+	)
+).
+

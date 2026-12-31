@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest3501, conjecture,
+	(?[P]: 
+		(
+			~ (
+				p__d__instance(P,c__Wading)
+			)
+		)
+	)
+).
+

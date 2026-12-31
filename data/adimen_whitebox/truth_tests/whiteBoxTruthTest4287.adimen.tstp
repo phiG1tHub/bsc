@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest4287, conjecture,
+	(?[POLYGON,PART]: 
+		(
+			p__sideOfFigure(PART,POLYGON)
+		)
+	)
+).
+

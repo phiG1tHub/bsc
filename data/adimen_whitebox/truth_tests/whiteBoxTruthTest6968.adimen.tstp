@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest6968, conjecture,
+	(?[B]: 
+		(
+			(![O]: 
+				(
+					(
+						~ (
+							p__d__instance(O,c__Oven)
+						)
+					 |
+						~ (
+							p__instrument(B,O)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest5206, conjecture,
+	(?[BEVERAGE]: 
+		(
+			(![ALCOHOL]: 
+				(
+					(
+						~ (
+							p__d__instance(ALCOHOL,c__Alcohol)
+						)
+					 |
+						~ (
+							p__part(ALCOHOL,BEVERAGE)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

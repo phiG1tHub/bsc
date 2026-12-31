@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest2810, conjecture,
+	(?[JUNCT]: 
+		(
+			(![OBJ1,OBJ2]: 
+				(
+					(
+						~ (
+							p__d__instance(OBJ1,c__BodyPart)
+						)
+					 |
+						~ (
+							p__d__instance(OBJ2,c__BodyPart)
+						)
+					 |
+						~ (
+							p__connects(JUNCT,OBJ1,OBJ2)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

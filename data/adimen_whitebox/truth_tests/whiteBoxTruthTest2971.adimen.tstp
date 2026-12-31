@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest2971, conjecture,
+	(?[RA,P]: 
+		(
+			(
+				(
+					p__d__instance(P,c__Physical)
+				)
+			 &
+				(
+					p__represents(RA,P)
+				)
+			)
+		)
+	)
+).
+

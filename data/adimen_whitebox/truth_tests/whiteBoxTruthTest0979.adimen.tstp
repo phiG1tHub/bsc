@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest0979, conjecture,
+	(?[CLASS,INST1,INST2]: 
+		(
+			(
+				~ (
+					p__d__instance(CLASS,c__MutuallyDisjointClass)
+				)
+			 |
+				~ (
+					p__d__instance(INST1,CLASS)
+				)
+			 |
+				~ (
+					p__d__instance(INST2,INST1)
+				)
+			)
+		)
+	)
+).
+

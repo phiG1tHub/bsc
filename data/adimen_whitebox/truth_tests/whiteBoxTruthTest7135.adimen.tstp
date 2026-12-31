@@ -1,0 +1,32 @@
+fof( whiteBoxTruthTest7135, conjecture,
+	(?[COLLECTION,OBJ,TIME,PLACE]: 
+		(
+			(
+				(
+					p__d__instance(PLACE,c__Object)
+				)
+			 &
+				(
+					p__d__instance(TIME,c__TimePosition)
+				)
+			 &
+				(
+					p__d__instance(COLLECTION,c__Collection)
+				)
+			 &
+				(
+					p__d__instance(OBJ,c__SelfConnectedObject)
+				)
+			 &
+				(
+					p__locatedAtTime(COLLECTION,TIME,PLACE)
+				)
+			 &
+				(
+					p__memberAtTime(OBJ,COLLECTION,TIME)
+				)
+			)
+		)
+	)
+).
+

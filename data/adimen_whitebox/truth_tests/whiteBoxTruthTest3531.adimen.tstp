@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest3531, conjecture,
+	(?[REMEMBER]: 
+		(
+			p__d__instance(REMEMBER,c__Remembering)
+		)
+	)
+).
+

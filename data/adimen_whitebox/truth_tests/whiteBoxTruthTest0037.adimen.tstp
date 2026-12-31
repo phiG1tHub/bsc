@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest0037, conjecture,
+	(?[PRED2,NUMBER]: 
+		(
+			~ (
+				p__valence(PRED2,NUMBER)
+			)
+		)
+	)
+).
+

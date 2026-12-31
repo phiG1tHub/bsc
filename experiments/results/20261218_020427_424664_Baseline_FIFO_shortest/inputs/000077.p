@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest0501, conjecture,
+	(?[REL]: 
+		(
+			p__d__instance(REL,c__PropositionalAttitude)
+		)
+	)
+).
+include('../../symbol_meaning_proof_guidance/similarity_for_conjecture/adimen.sumo.tstp').

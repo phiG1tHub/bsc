@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest3819, conjecture,
+	(?[H]: 
+		(
+			p__capability(c__MotionUpward,c__instrument,H)
+		)
+	)
+).
+

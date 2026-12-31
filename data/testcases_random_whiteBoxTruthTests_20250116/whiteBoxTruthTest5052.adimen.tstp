@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest5052, conjecture,
+	(?[POWDER]: 
+		(
+			p__d__instance(POWDER,c__Powder)
+		)
+	)
+).
+

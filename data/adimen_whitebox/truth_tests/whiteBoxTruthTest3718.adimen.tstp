@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest3718, conjecture,
+	(?[E,D]: 
+		(
+			(
+				(
+					p__d__instance(E,c__RadioEmission)
+				)
+			 &
+				(
+					p__destination(E,D)
+				)
+			)
+		)
+	)
+).
+

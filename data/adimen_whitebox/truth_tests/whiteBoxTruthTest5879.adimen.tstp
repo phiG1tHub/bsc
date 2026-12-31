@@ -1,0 +1,30 @@
+fof( whiteBoxTruthTest5879, conjecture,
+	(?[SERIES,BOOK1,BOOK2]: 
+		(
+			(
+				(
+					p__d__instance(BOOK1,c__Book)
+				)
+			 &
+				(
+					p__d__instance(BOOK2,c__Book)
+				)
+			 &
+				(
+					p__subsumesContentInstance(SERIES,BOOK1)
+				)
+			 &
+				(
+					p__subsumesContentInstance(SERIES,BOOK2)
+				)
+			 &
+				(
+					~ (
+						( BOOK1 = BOOK2 )
+					)
+				)
+			)
+		)
+	)
+).
+

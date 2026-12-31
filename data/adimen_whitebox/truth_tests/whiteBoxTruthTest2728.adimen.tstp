@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest2728, conjecture,
+	(?[FISH]: 
+		(
+			p__d__instance(FISH,c__Fish)
+		)
+	)
+).
+

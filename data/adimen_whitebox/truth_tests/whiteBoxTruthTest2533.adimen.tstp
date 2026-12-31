@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest2533, conjecture,
+	(?[WAR,BATTLE]: 
+		(
+			(
+				(
+					p__d__instance(BATTLE,c__Battle)
+				)
+			 &
+				(
+					p__subProcess(BATTLE,WAR)
+				)
+			)
+		)
+	)
+).
+

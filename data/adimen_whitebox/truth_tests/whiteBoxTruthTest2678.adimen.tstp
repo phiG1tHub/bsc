@@ -1,0 +1,44 @@
+fof( whiteBoxTruthTest2678, conjecture,
+	(?[ISLAND,AREA,PART1,PART2]: 
+		(
+			(
+				(
+					p__d__instance(PART1,c__Object)
+				)
+			 &
+				(
+					p__d__instance(PART2,c__Object)
+				)
+			 &
+				(
+					p__d__instance(AREA,c__LandArea)
+				)
+			 &
+				(
+					p__part(PART1,ISLAND)
+				)
+			 &
+				(
+					p__part(PART2,AREA)
+				)
+			 &
+				(
+					~ (
+						p__part(ISLAND,AREA)
+					)
+				)
+			 &
+				(
+					~ (
+						p__part(AREA,ISLAND)
+					)
+				)
+			 &
+				(
+					p__meetsSpatially(PART1,PART2)
+				)
+			)
+		)
+	)
+).
+

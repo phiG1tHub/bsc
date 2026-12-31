@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest2411, conjecture,
+	(?[READ]: 
+		(
+			~ (
+				p__d__instance(READ,c__Reading)
+			)
+		)
+	)
+).
+

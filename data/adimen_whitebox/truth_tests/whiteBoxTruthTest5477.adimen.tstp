@@ -1,0 +1,38 @@
+fof( whiteBoxTruthTest5477, conjecture,
+	(?[INSECT,GROUP]: 
+		(
+			(
+				(
+					p__d__instance(GROUP,c__Group)
+				)
+			 &
+				(
+					p__member(INSECT,GROUP)
+				)
+			 &
+				(
+					(![MEMBER]: 
+						(
+							(
+								~ (
+									p__d__instance(MEMBER,c__SelfConnectedObject)
+								)
+							 |
+								~ (
+									p__member(MEMBER,GROUP)
+								)
+							 |
+								~ (
+									p__capability(c__Replication,c__agent,MEMBER)
+								)
+							 |
+								( MEMBER = INSECT )
+							)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

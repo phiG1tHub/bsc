@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest4916, conjecture,
+	(?[C]: 
+		(
+			(![T]: 
+				(
+					(
+						~ (
+							p__d__instance(T,c__Tomb)
+						)
+					 |
+						~ (
+							p__located(T,C)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

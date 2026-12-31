@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest1137, conjecture,
+	(?[AC,PC]: 
+		(
+			(
+				(
+					p__d__instance(PC,c__Physical)
+				)
+			 &
+				(
+					p__abstractCounterpart(AC,PC)
+				)
+			)
+		)
+	)
+).
+

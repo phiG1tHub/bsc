@@ -1,0 +1,30 @@
+fof( whiteBoxTruthTest4821, conjecture,
+	(?[BROOD,MEMBER1,MEMBER2]: 
+		(
+			(
+				~ (
+					p__d__instance(MEMBER1,c__Organism)
+				)
+			 |
+				~ (
+					p__d__instance(MEMBER2,c__Organism)
+				)
+			 |
+				~ (
+					p__d__instance(BROOD,c__Brood)
+				)
+			 |
+				~ (
+					p__member(MEMBER1,BROOD)
+				)
+			 |
+				~ (
+					p__member(MEMBER2,BROOD)
+				)
+			 |
+				( MEMBER1 = MEMBER2 )
+			)
+		)
+	)
+).
+

@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest1330, conjecture,
+	(?[RADIUS,POINT,PART]: 
+		(
+			~ (
+				p__geometricDistance(PART,POINT,RADIUS)
+			)
+		)
+	)
+).
+

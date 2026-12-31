@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest4739, conjecture,
+	(?[S,O]: 
+		(
+			(
+				(
+					p__d__instance(O,c__FinancialCompany)
+				)
+			 &
+				(
+					p__agent(S,O)
+				)
+			)
+		)
+	)
+).
+

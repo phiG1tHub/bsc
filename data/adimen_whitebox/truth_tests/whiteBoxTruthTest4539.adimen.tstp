@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest4539, conjecture,
+	(?[H,G,P]: 
+		(
+			(
+				(
+					p__d__instance(G,c__ThyroidGland)
+				)
+			 &
+				(
+					p__part(G,H)
+				)
+			 &
+				(
+					p__d__instance(P,c__PathologicProcess)
+				)
+			 &
+				(
+					p__eventLocated(P,G)
+				)
+			)
+		)
+	)
+).
+

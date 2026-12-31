@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest7122, conjecture,
+	(?[GROUP,TYPE]: 
+		(
+			~ (
+				p__memberType(GROUP,TYPE)
+			)
+		)
+	)
+).
+

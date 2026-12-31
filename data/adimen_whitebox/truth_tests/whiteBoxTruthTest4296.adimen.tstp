@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest4296, conjecture,
+	(?[T,A]: 
+		(
+			~ (
+				p__angleOfFigure(A,T)
+			)
+		)
+	)
+).
+

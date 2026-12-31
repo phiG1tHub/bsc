@@ -1,0 +1,69 @@
+# Python
+.env
+__pycache__/
+*.pyc
+.venv/
+.pre-uv/
+dist/
+
+#node
+.pnpm-store/
+
+# Outputs
+outputs/*.png
+
+# VS Code
+.vscode/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# builds
+iprover/iprover-build
+iprover-build/
+**/iprover-build/
+embeddings_bench/build/
+*.egg-info/
+/tests/resources/adimen_symbol_similarity/agent.log
+
+# Dependencies
+node_modules/
+**/node_modules/
+
+# TPTP datasets
+TPTP*/
+**/TPTP*/
+iprover/nextjs-app/TPTP-v9.2.1/*
+
+# Eprover
+eprover-E-3.2.5/
+evaluation/venv/
+
+# Results
+experiments/results/
+
+# scratch work
+Protokolle/
+py_scratch_work/
+# generated files
+evaluation/plots/
+/scripts/artifacts/
+/artifacts/*
+!/artifacts/models/
+/artifacts/models/**/*
+!/artifacts/models/**/
+!/artifacts/models/**/*.json
+!/artifacts/models/**/README.md
+!/artifacts/models/**/vocab.txt
+/tests/resources/adimen_whitebox/truth_tests/
+
+
+# Personal PyCharm state
+.idea/workspace.xml
+.idea/indexLayout.xml
+.idea/projectSettingsUpdater.xml
+
+# Separate local Docker repository
+/docker_stuff /
+/scripts/

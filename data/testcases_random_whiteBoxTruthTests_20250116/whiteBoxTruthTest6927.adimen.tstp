@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest6927, conjecture,
+	(?[BLEED]: 
+		(
+			~ (
+				p__d__instance(BLEED,c__Bleeding)
+			)
+		)
+	)
+).
+

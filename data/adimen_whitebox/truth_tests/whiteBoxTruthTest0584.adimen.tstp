@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest0584, conjecture,
+	(?[CLASS,RELATION]: 
+		(
+			(
+				~ (
+					p__reflexiveOn(RELATION,CLASS)
+				)
+			 |
+				~ (
+					p__d__instance(RELATION,c__TransitiveRelation)
+				)
+			 |
+				~ (
+					p__d__instance(RELATION,c__AntisymmetricRelation)
+				)
+			)
+		)
+	)
+).
+

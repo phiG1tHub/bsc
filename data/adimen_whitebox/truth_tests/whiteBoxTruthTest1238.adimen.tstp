@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest1238, conjecture,
+	(?[OBJECT,DISTANCE,TIME]: 
+		(
+			~ (
+				p__measure(OBJECT,f__SpeedFn2(DISTANCE,TIME))
+			)
+		)
+	)
+).
+

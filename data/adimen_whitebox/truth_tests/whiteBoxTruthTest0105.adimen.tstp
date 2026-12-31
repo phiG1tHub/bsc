@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest0105, conjecture,
+	(?[REL1,REL2]: 
+		(
+			(
+				~ (
+					p__d__instance(REL1,c__QuaternaryRelation)
+				)
+			 |
+				~ (
+					p__d__instance(REL2,c__QuaternaryRelation)
+				)
+			 |
+				~ (
+					p__disjointRelation(REL1,REL2)
+				)
+			)
+		)
+	)
+).
+

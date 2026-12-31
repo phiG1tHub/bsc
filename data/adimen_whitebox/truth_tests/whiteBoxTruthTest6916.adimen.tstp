@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest6916, conjecture,
+	(?[FIELD]: 
+		(
+			~ (
+				p__d__instance(FIELD,c__FieldOfStudy)
+			)
+		)
+	)
+).
+

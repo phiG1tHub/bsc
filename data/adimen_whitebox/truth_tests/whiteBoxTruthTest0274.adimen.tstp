@@ -1,0 +1,22 @@
+fof( whiteBoxTruthTest0274, conjecture,
+	(?[MIXTURE,SUBSTANCE]: 
+		(
+			(
+				~ (
+					p__d__instance(SUBSTANCE,c__Object)
+				)
+			 |
+				~ (
+					p__d__instance(MIXTURE,c__Mixture)
+				)
+			 |
+				~ (
+					p__part(SUBSTANCE,MIXTURE)
+				)
+			 |
+				p__d__instance(SUBSTANCE,c__Mixture)
+			)
+		)
+	)
+).
+

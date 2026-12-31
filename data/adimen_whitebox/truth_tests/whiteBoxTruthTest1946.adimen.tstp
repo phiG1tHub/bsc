@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest1946, conjecture,
+	(?[DIGEST]: 
+		(
+			~ (
+				p__d__instance(DIGEST,c__Digesting)
+			)
+		)
+	)
+).
+

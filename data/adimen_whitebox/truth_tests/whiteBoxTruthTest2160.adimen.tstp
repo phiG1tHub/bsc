@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest2160, conjecture,
+	(?[INJECT]: 
+		(
+			p__d__instance(INJECT,c__Injecting)
+		)
+	)
+).
+

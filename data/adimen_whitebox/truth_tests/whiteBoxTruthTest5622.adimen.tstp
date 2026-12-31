@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest5622, conjecture,
+	(?[CAMERA]: 
+		(
+			~ (
+				p__capability(c__Photographing,c__instrument,CAMERA)
+			)
+		)
+	)
+).
+

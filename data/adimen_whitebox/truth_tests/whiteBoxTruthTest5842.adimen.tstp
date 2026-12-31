@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest5842, conjecture,
+	(?[SHOT]: 
+		(
+			(![MOVIE]: 
+				(
+					(
+						~ (
+							p__d__instance(MOVIE,c__MotionPicture)
+						)
+					 |
+						~ (
+							p__subsumesContentInstance(MOVIE,SHOT)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

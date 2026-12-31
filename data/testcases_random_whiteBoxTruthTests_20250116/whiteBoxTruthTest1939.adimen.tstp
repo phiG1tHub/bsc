@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest1939, conjecture,
+	(?[FOOD]: 
+		(
+			p__attribute(FOOD,c__Liquid)
+		)
+	)
+).
+

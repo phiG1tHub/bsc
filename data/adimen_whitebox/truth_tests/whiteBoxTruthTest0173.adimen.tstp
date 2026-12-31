@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest0173, conjecture,
+	(?[E1,E3,ATT]: 
+		(
+			p__greaterThanByQuality(E1,E3,ATT)
+		)
+	)
+).
+

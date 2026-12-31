@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest0008, conjecture,
+	(?[CLASS,ENTITY]: 
+		(
+			p__immediateInstance(ENTITY,CLASS)
+		)
+	)
+).
+

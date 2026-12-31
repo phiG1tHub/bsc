@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest5590, conjecture,
+	(?[WHOLE,MOST]: 
+		(
+			(
+				(
+					p__d__instance(WHOLE,c__Object)
+				)
+			 &
+				(
+					p__d__instance(MOST,c__Object)
+				)
+			 &
+				(
+					p__most(MOST,WHOLE)
+				)
+			)
+		)
+	)
+).
+

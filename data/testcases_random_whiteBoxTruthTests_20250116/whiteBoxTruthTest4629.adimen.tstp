@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest4629, conjecture,
+	(?[ROAD]: 
+		(
+			p__d__instance(ROAD,c__Roadway)
+		)
+	)
+).
+

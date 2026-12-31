@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest2077, conjecture,
+	(?[CBO,PLAN]: 
+		(
+			(
+				(
+					p__d__instance(PLAN,c__Plan)
+				)
+			 &
+				(
+					p__containsInformation(CBO,PLAN)
+				)
+			)
+		)
+	)
+).
+

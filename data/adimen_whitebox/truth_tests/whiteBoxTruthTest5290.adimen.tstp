@@ -1,0 +1,30 @@
+fof( whiteBoxTruthTest5290, conjecture,
+	(?[NOSE]: 
+		(
+			(![N1,N2]: 
+				(
+					(
+						~ (
+							p__d__instance(N1,c__Nostril)
+						)
+					 |
+						~ (
+							p__d__instance(N2,c__Nostril)
+						)
+					 |
+						( N1 = N2 )
+					 |
+						~ (
+							p__connected(N1,NOSE)
+						)
+					 |
+						~ (
+							p__connected(N2,NOSE)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

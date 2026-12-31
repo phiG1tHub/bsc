@@ -1,0 +1,12 @@
+fof( whiteBoxTruthTest5369, conjecture,
+	(?[SKELETON]: 
+		(
+			(
+				p__d__instance(SKELETON,c__Skeleton)
+			 |
+				p__d__instance(SKELETON,c__Exoskeleton)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest4855, conjecture,
+	(?[CS]: 
+		(
+			p__d__instance(CS,c__CommunicationSystem)
+		)
+	)
+).
+

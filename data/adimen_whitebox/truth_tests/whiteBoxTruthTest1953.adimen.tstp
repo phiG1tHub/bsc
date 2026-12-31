@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest1953, conjecture,
+	(?[DECOMP]: 
+		(
+			p__d__instance(DECOMP,c__ChemicalDecomposition)
+		)
+	)
+).
+

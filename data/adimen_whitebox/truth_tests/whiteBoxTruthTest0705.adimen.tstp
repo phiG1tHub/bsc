@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest0705, conjecture,
+	(?[END2,MID,END1]: 
+		(
+			(
+				~ (
+					p__d__instance(END2,c__Object)
+				)
+			 |
+				~ (
+					p__d__instance(MID,c__Object)
+				)
+			 |
+				~ (
+					p__d__instance(END1,c__Object)
+				)
+			 |
+				~ (
+					p__between(END1,MID,END2)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest3767, conjecture,
+	(?[X,PROC,KIDNEY]: 
+		(
+			(
+				(
+					p__d__instance(PROC,c__PhysiologicProcess)
+				)
+			 &
+				(
+					p__instrument(PROC,KIDNEY)
+				)
+			 &
+				(
+					p__d__instance(KIDNEY,c__Kidney)
+				)
+			 &
+				(
+					p__result(PROC,X)
+				)
+			)
+		)
+	)
+).
+

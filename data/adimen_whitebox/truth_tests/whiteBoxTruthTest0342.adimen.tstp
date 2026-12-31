@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest0342, conjecture,
+	(?[LANG]: 
+		(
+			(![PLAN]: 
+				(
+					(
+						~ (
+							p__d__instance(PLAN,c__Planning)
+						)
+					 |
+						~ (
+							p__result(PLAN,LANG)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest5799, conjecture,
+	(?[D,O,P]: 
+		(
+			(
+				(
+					p__d__instance(P,c__Writing)
+				)
+			 &
+				(
+					p__destination(P,D)
+				)
+			 &
+				(
+					p__patient(P,O)
+				)
+			)
+		)
+	)
+).
+

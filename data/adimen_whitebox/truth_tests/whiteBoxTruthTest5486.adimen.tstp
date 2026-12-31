@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest5486, conjecture,
+	(?[E]: 
+		(
+			p__d__instance(E,c__Elbow)
+		)
+	)
+).
+

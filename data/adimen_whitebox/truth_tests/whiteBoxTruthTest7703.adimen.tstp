@@ -1,0 +1,32 @@
+fof( whiteBoxTruthTest7703, conjecture,
+	(?[X]: 
+		(
+			(![LOC,REST]: 
+				(
+					(
+						~ (
+							p__d__instance(LOC,c__GeographicArea)
+						)
+					 |
+						~ (
+							p__refers(X,LOC)
+						)
+					 |
+						~ (
+							p__d__instance(REST,c__Restaurant)
+						)
+					 |
+						~ (
+							p__located(REST,LOC)
+						)
+					 |
+						~ (
+							p__refers(X,REST)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

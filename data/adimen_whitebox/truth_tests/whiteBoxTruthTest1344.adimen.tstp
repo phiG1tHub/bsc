@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest1344, conjecture,
+	(?[OBJ2,OBJ1,QUANT]: 
+		(
+			~ (
+				p__distance(OBJ2,OBJ1,QUANT)
+			)
+		)
+	)
+).
+

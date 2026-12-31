@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest6940, conjecture,
+	(?[D]: 
+		(
+			~ (
+				p__d__instance(D,c__Diet)
+			)
+		)
+	)
+).
+

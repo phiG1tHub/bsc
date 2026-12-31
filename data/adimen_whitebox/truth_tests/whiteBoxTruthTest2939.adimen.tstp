@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest2939, conjecture,
+	(?[ARTIFACT1,ARTIFACT2]: 
+		(
+			p__version(ARTIFACT1,ARTIFACT2)
+		)
+	)
+).
+

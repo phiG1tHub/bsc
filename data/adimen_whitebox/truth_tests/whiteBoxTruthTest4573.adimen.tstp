@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest4573, conjecture,
+	(?[ANIMAL,BITE,MOUTH]: 
+		(
+			(
+				(
+					p__d__instance(MOUTH,c__Mouth)
+				)
+			 &
+				(
+					p__part(MOUTH,ANIMAL)
+				)
+			 &
+				(
+					p__instrument(BITE,MOUTH)
+				)
+			)
+		)
+	)
+).
+

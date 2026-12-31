@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest2448, conjecture,
+	(?[INVESTIGATE,PROP]: 
+		(
+			(
+				~ (
+					p__d__instance(INVESTIGATE,c__Investigating)
+				)
+			 |
+				~ (
+					p__patient(INVESTIGATE,PROP)
+				)
+			)
+		)
+	)
+).
+

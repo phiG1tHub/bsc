@@ -1,0 +1,40 @@
+fof( whiteBoxTruthTest4446, conjecture,
+	(?[S]: 
+		(
+			(![M,T,I]: 
+				(
+					(
+						~ (
+							p__d__instance(T,c__Object)
+						)
+					 |
+						~ (
+							p__d__instance(M,c__Making)
+						)
+					 |
+						~ (
+							p__result(M,S)
+						)
+					 |
+						~ (
+							p__resource(M,T)
+						)
+					 |
+						~ (
+							p__part(T,I)
+						)
+					 |
+						~ (
+							p__d__instance(I,c__Insect)
+						)
+					 |
+						~ (
+							p__attribute(I,c__Larval)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

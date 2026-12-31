@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest5065, conjecture,
+	(?[ICE]: 
+		(
+			(
+				(
+					p__d__instance(ICE,c__Water)
+				)
+			 &
+				(
+					p__attribute(ICE,c__Solid)
+				)
+			)
+		)
+	)
+).
+

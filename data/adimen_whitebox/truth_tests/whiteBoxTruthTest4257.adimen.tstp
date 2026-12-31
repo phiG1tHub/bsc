@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest4257, conjecture,
+	(?[BOARD]: 
+		(
+			p__capability(c__Constructing,c__resource,BOARD)
+		)
+	)
+).
+

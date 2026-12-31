@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest0977, conjecture,
+	(?[CLASS1,CLASS2]: 
+		(
+			p__d__disjoint(CLASS1,CLASS2)
+		)
+	)
+).
+

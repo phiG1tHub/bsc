@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest5334, conjecture,
+	(?[O]: 
+		(
+			(![B]: 
+				(
+					(
+						~ (
+							p__d__instance(B,c__Bone)
+						)
+					 |
+						~ (
+							p__result(O,B)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

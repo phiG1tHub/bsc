@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest2927, conjecture,
+	(?[MAKING]: 
+		(
+			p__d__instance(MAKING,c__Making)
+		)
+	)
+).
+

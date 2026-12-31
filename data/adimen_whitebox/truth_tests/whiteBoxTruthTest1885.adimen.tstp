@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest1885, conjecture,
+	(?[OBJ1,HOLE,OBJ2]: 
+		(
+			(
+				~ (
+					p__d__instance(HOLE,c__Hole)
+				)
+			 |
+				~ (
+					p__d__instance(OBJ1,c__Object)
+				)
+			 |
+				~ (
+					( OBJ1 = f__HoleSkinFn1(HOLE) )
+				)
+			 |
+				~ (
+					p__d__instance(OBJ2,c__Object)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,80 @@
+fof( whiteBoxTruthTest2901, conjecture,
+	(?[TEXT,INT2,INT1,EDITION1,EDITION2,CBO1,CBO2,PUB1,PUB2,DATE1,DATE2]: 
+		(
+			(
+				~ (
+					p__d__instance(INT1,c__PositiveInteger)
+				)
+			 |
+				~ (
+					p__d__subclass(TEXT,c__ContentBearingObject)
+				)
+			 |
+				~ (
+					p__d__subclass(EDITION1,c__ContentBearingObject)
+				)
+			 |
+				~ (
+					p__d__instance(INT2,c__PositiveInteger)
+				)
+			 |
+				~ (
+					p__d__subclass(EDITION2,c__ContentBearingObject)
+				)
+			 |
+				~ (
+					p__d__instance(DATE1,c__Day)
+				)
+			 |
+				~ (
+					p__d__instance(DATE2,c__Day)
+				)
+			 |
+				~ (
+					( f__EditionFn2(TEXT,INT1) = EDITION1 )
+				)
+			 |
+				~ (
+					( f__EditionFn2(TEXT,INT2) = EDITION2 )
+				)
+			 |
+				~ (
+					p__greaterThan(INT2,INT1)
+				)
+			 |
+				~ (
+					p__d__instance(PUB1,c__Publication)
+				)
+			 |
+				~ (
+					p__d__instance(PUB2,c__Publication)
+				)
+			 |
+				~ (
+					p__d__instance(CBO1,EDITION1)
+				)
+			 |
+				~ (
+					p__d__instance(CBO2,EDITION2)
+				)
+			 |
+				~ (
+					p__patient(PUB1,CBO1)
+				)
+			 |
+				~ (
+					p__patient(PUB2,CBO2)
+				)
+			 |
+				~ (
+					p__date(PUB1,DATE1)
+				)
+			 |
+				~ (
+					p__date(PUB2,DATE2)
+				)
+			)
+		)
+	)
+).
+

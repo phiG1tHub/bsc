@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest8009, conjecture,
+	(?[O1,O2,PATH,T]: 
+		(
+			~ (
+				p__beforeOnPath(O1,O2,PATH,T)
+			)
+		)
+	)
+).
+

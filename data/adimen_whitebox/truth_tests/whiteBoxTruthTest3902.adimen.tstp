@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest3902, conjecture,
+	(?[M,C,Q]: 
+		(
+			(
+				(
+					p__d__instance(M,c__Measuring)
+				)
+			 &
+				(
+					p__result(M,Q)
+				)
+			 &
+				(
+					p__instrument(M,C)
+				)
+			 &
+				(
+					p__d__instance(C,c__Clock)
+				)
+			)
+		)
+	)
+).
+

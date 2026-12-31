@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest6698, conjecture,
+	(?[C]: 
+		(
+			p__d__instance(C,c__Chromatography)
+		)
+	)
+).
+

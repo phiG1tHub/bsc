@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest0965, conjecture,
+	(?[SET,NUMBER]: 
+		(
+			(
+				(
+					p__d__instance(NUMBER,c__NonnegativeInteger)
+				)
+			 &
+				(
+					( NUMBER = f__CardinalityFn1(SET) )
+				)
+			)
+		)
+	)
+).
+

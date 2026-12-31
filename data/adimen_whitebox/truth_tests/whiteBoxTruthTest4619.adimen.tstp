@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest4619, conjecture,
+	(?[OBJ2,MEAS]: 
+		(
+			p__capacity(OBJ2,MEAS)
+		)
+	)
+).
+

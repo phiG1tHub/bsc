@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest2896, conjecture,
+	(?[ORG,INST]: 
+		(
+			(![PUB]: 
+				(
+					(
+						~ (
+							p__d__instance(PUB,c__Publication)
+						)
+					 |
+						~ (
+							p__agent(PUB,ORG)
+						)
+					 |
+						~ (
+							p__patient(PUB,INST)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

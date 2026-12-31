@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest5896, conjecture,
+	(?[PAPER]: 
+		(
+			p__d__instance(PAPER,c__Newspaper)
+		)
+	)
+).
+

@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest6460, conjecture,
+	(?[Rock]: 
+		(
+			p__d__instance(Rock,c__Rock)
+		)
+	)
+).
+

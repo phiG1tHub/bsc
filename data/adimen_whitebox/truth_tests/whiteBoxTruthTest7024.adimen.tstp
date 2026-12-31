@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest7024, conjecture,
+	(?[X,N]: 
+		(
+			~ (
+				p__measure(X,f__MeasureFn2(N,c__PoundMass))
+			)
+		)
+	)
+).
+

@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest6656, conjecture,
+	(?[E]: 
+		(
+			(![H]: 
+				(
+					(
+						~ (
+							p__d__instance(H,c__Head)
+						)
+					 |
+						~ (
+							p__properPart(H,E)
+						)
+					 |
+						~ (
+							p__attribute(H,c__Pain)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

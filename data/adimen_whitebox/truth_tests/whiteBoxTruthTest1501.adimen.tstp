@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest1501, conjecture,
+	(?[REL,OBJ1,OBJ2]: 
+		(
+			(
+				~ (
+					p__d__instance(OBJ2,c__Physical)
+				)
+			 |
+				~ (
+					p__d__instance(OBJ1,c__Physical)
+				)
+			 |
+				~ (
+					p__d__instance(REL,c__BinaryPredicate)
+				)
+			 |
+				~ (
+					p__d__instance(REL,c__SpatialRelation)
+				)
+			 |
+				~ (
+					p__d__holds3(REL,OBJ1,OBJ2)
+				)
+			)
+		)
+	)
+).
+

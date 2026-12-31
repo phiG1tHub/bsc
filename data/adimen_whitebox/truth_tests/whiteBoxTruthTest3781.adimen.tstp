@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest3781, conjecture,
+	(?[PROC,FECES]: 
+		(
+			(
+				(
+					p__d__instance(FECES,c__Feces)
+				)
+			 &
+				(
+					p__patient(PROC,FECES)
+				)
+			)
+		)
+	)
+).
+

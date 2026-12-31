@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest1215, conjecture,
+	(?[MEGAUNIT,UNIT]: 
+		(
+			( MEGAUNIT = f__MegaFn1(UNIT) )
+		)
+	)
+).
+

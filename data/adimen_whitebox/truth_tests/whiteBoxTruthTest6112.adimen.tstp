@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest6112, conjecture,
+	(?[SERVICE]: 
+		(
+			~ (
+				p__d__instance(SERVICE,c__ReligiousService)
+			)
+		)
+	)
+).
+

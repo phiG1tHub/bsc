@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest4806, conjecture,
+	(?[DESCENDANTS,PERSON,MEMBER]: 
+		(
+			(
+				(
+					p__d__instance(DESCENDANTS,c__FamilyGroup)
+				)
+			 &
+				(
+					p__d__instance(PERSON,c__Human)
+				)
+			 &
+				(
+					( f__DescendantsFn1(PERSON) = DESCENDANTS )
+				)
+			 &
+				(
+					p__d__instance(MEMBER,c__Organism)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest3558, conjecture,
+	(?[MEM1,MEM2]: 
+		(
+			(![DESIRE]: 
+				(
+					(
+						~ (
+							p__d__instance(DESIRE,c__Formula)
+						)
+					 |
+						~ (
+							p__desires(MEM1,DESIRE)
+						)
+					 |
+						~ (
+							p__desires(MEM2,DESIRE)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

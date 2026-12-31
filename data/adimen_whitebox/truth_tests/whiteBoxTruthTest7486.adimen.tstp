@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest7486, conjecture,
+	(?[PLACE,STATE]: 
+		(
+			p__postDistrict(PLACE,STATE)
+		)
+	)
+).
+

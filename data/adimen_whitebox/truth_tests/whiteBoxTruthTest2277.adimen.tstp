@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest2277, conjecture,
+	(?[AGENT2,AGENT1,OBJECT,BUY]: 
+		(
+			(
+				(
+					p__d__instance(BUY,c__Buying)
+				)
+			 &
+				(
+					p__agent(BUY,AGENT1)
+				)
+			 &
+				(
+					p__origin(BUY,AGENT2)
+				)
+			 &
+				(
+					p__patient(BUY,OBJECT)
+				)
+			)
+		)
+	)
+).
+

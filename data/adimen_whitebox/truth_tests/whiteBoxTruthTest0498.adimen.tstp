@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest0498, conjecture,
+	(?[REL,AGENT,FORMULA]: 
+		(
+			(
+				(
+					p__d__instance(REL,c__PropositionalAttitude)
+				)
+			 &
+				(
+					p__d__holds3(REL,AGENT,FORMULA)
+				)
+			)
+		)
+	)
+).
+

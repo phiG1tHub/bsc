@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest7583, conjecture,
+	(?[M]: 
+		(
+			(![PROC]: 
+				(
+					(
+						~ (
+							p__d__instance(PROC,c__RadiatingElectromagnetic)
+						)
+					 |
+						~ (
+							p__instrument(PROC,M)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

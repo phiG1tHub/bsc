@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest5904, conjecture,
+	(?[WEEK,PAPER]: 
+		(
+			(![PUBLICATION,ISSUE]: 
+				(
+					(
+						~ (
+							p__d__instance(PUBLICATION,c__Publication)
+						)
+					 |
+						~ (
+							p__temporalPart(f__WhenFn1(PUBLICATION),WEEK)
+						)
+					 |
+						~ (
+							p__result(PUBLICATION,ISSUE)
+						)
+					 |
+						~ (
+							p__d__instance(ISSUE,PAPER)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

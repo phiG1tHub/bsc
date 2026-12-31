@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest5343, conjecture,
+	(?[F,A]: 
+		(
+			(
+				~ (
+					p__d__instance(F,c__Feeding)
+				)
+			 |
+				~ (
+					p__destination(F,A)
+				)
+			)
+		)
+	)
+).
+

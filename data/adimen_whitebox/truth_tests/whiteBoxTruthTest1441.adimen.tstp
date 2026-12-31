@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest1441, conjecture,
+	(?[INTERVAL2,INTERVAL1]: 
+		(
+			p__finishes(INTERVAL1,INTERVAL2)
+		)
+	)
+).
+

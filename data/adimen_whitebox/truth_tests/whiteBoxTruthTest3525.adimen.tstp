@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest3525, conjecture,
+	(?[M]: 
+		(
+			p__d__instance(M,c__Mailing)
+		)
+	)
+).
+

@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest1980, conjecture,
+	(?[PROCESS]: 
+		(
+			(![ANIMAL]: 
+				(
+					(
+						~ (
+							p__d__instance(ANIMAL,c__Animal)
+						)
+					 |
+						~ (
+							p__experiencer(PROCESS,ANIMAL)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

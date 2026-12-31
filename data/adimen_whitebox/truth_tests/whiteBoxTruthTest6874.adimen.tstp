@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest6874, conjecture,
+	(?[P]: 
+		(
+			~ (
+				p__hasExpertise(P,c__FieldOfLaw)
+			)
+		)
+	)
+).
+

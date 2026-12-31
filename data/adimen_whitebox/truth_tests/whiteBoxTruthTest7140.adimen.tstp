@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest7140, conjecture,
+	(?[COLLECTION,OBJ,TIME]: 
+		(
+			p__memberAtTime(OBJ,COLLECTION,TIME)
+		)
+	)
+).
+

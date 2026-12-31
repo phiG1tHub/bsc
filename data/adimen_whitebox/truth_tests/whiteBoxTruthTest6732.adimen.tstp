@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest6732, conjecture,
+	(?[H]: 
+		(
+			(
+				(
+					p__d__instance(H,c__Object)
+				)
+			 &
+				(
+					p__attribute(H,c__Pregnant)
+				)
+			)
+		)
+	)
+).
+

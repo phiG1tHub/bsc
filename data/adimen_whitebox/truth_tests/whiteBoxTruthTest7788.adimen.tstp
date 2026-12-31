@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest7788, conjecture,
+	(?[ORIGIN]: 
+		(
+			p__d__instance(ORIGIN,c__ContactSite)
+		)
+	)
+).
+

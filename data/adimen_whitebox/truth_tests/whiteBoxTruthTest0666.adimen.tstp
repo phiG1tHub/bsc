@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest0666, conjecture,
+	(?[PROC,AGENT]: 
+		(
+			(
+				(
+					p__d__instance(AGENT,c__Agent)
+				)
+			 &
+				(
+					p__d__subclass(PROC,c__Process)
+				)
+			 &
+				(
+					p__hasSkill(PROC,AGENT)
+				)
+			)
+		)
+	)
+).
+

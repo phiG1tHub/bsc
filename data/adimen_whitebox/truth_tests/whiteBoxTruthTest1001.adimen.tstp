@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest1001, conjecture,
+	(?[NODE2,NODE1,ARC]: 
+		(
+			p__links(NODE1,NODE2,ARC)
+		)
+	)
+).
+

@@ -1,0 +1,32 @@
+fof( whiteBoxTruthTest2604, conjecture,
+	(?[REGION]: 
+		(
+			(
+				(
+					p__d__instance(REGION,c__Object)
+				)
+			 &
+				(
+					(?[EMIT]: 
+						(
+							(
+								(
+									p__d__instance(EMIT,c__RadiatingLight)
+								)
+							 &
+								(
+									p__patient(EMIT,REGION)
+								)
+							 &
+								(
+									p__d__instance(REGION,c__Region)
+								)
+							)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

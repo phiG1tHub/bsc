@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest6741, conjecture,
+	(?[A,EM,E]: 
+		(
+			(
+				(
+					p__d__instance(E,c__Eyelid)
+				)
+			 &
+				(
+					p__part(E,A)
+				)
+			 &
+				(
+					p__patient(EM,E)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest6323, conjecture,
+	(?[CATCH,BALL]: 
+		(
+			(
+				~ (
+					p__d__instance(CATCH,c__Catching)
+				)
+			 |
+				~ (
+					p__patient(CATCH,BALL)
+				)
+			)
+		)
+	)
+).
+

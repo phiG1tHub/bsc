@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest1412, conjecture,
+	(?[THING,POS]: 
+		(
+			~ (
+				p__temporalPart(POS,f__WhenFn1(THING))
+			)
+		)
+	)
+).
+

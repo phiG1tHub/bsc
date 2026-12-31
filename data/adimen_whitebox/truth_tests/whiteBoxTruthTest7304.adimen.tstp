@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest7304, conjecture,
+	(?[IMPRISON,INTERVAL,AGENT]: 
+		(
+			(
+				~ (
+					p__d__instance(IMPRISON,c__Imprisoning)
+				)
+			 |
+				~ (
+					p__detainee(IMPRISON,AGENT)
+				)
+			 |
+				~ (
+					p__d__instance(AGENT,c__Human)
+				)
+			 |
+				~ (
+					p__time(IMPRISON,INTERVAL)
+				)
+			 |
+				~ (
+					p__d__instance(INTERVAL,c__TimeInterval)
+				)
+			)
+		)
+	)
+).
+

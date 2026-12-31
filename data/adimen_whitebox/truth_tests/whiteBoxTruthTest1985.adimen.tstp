@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest1985, conjecture,
+	(?[ORG,PART,DISEASE]: 
+		(
+			(
+				(
+					p__d__instance(PART,c__Object)
+				)
+			 &
+				(
+					p__part(PART,ORG)
+				)
+			 &
+				(
+					p__d__instance(DISEASE,c__DiseaseOrSyndrome)
+				)
+			 &
+				(
+					p__attribute(PART,DISEASE)
+				)
+			)
+		)
+	)
+).
+

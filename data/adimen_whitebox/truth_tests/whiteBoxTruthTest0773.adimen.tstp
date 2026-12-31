@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest0773, conjecture,
+	(?[PROCESS,PROP]: 
+		(
+			(
+				~ (
+					p__d__instance(PROP,c__Proposition)
+				)
+			 |
+				~ (
+					p__d__instance(PROCESS,c__Process)
+				)
+			 |
+				~ (
+					p__realization(PROCESS,PROP)
+				)
+			)
+		)
+	)
+).
+

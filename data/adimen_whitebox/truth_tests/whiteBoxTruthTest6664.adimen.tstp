@@ -1,0 +1,54 @@
+fof( whiteBoxTruthTest6664, conjecture,
+	(?[OBJ]: 
+		(
+			(![PROCESS,RESOURCE1,RESOURCE2,PRIMARY1,PRIMARY2]: 
+				(
+					(
+						~ (
+							p__d__instance(PROCESS,c__Process)
+						)
+					 |
+						~ (
+							p__d__instance(RESOURCE1,c__Object)
+						)
+					 |
+						~ (
+							p__d__instance(RESOURCE2,c__Object)
+						)
+					 |
+						~ (
+							p__result(PROCESS,OBJ)
+						)
+					 |
+						~ (
+							p__resource(PROCESS,RESOURCE1)
+						)
+					 |
+						~ (
+							p__resource(PROCESS,RESOURCE2)
+						)
+					 |
+						~ (
+							p__attribute(RESOURCE1,PRIMARY1)
+						)
+					 |
+						~ (
+							p__attribute(RESOURCE2,PRIMARY2)
+						)
+					 |
+						~ (
+							p__d__instance(PRIMARY1,c__PrimaryColor)
+						)
+					 |
+						~ (
+							p__d__instance(PRIMARY2,c__PrimaryColor)
+						)
+					 |
+						( PRIMARY1 = PRIMARY2 )
+					)
+				)
+			)
+		)
+	)
+).
+

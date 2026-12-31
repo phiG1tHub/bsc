@@ -1,0 +1,36 @@
+fof( whiteBoxTruthTest1840, conjecture,
+	(?[HOLE1,HOLE2,OBJ1,OBJ2]: 
+		(
+			(
+				(
+					p__d__instance(OBJ1,c__SelfConnectedObject)
+				)
+			 &
+				(
+					p__d__instance(HOLE1,c__Hole)
+				)
+			 &
+				(
+					p__d__instance(OBJ2,c__SelfConnectedObject)
+				)
+			 &
+				(
+					p__d__instance(HOLE2,c__Hole)
+				)
+			 &
+				(
+					p__hole(HOLE1,OBJ1)
+				)
+			 &
+				(
+					p__hole(HOLE2,OBJ2)
+				)
+			 &
+				(
+					p__overlapsSpatially(HOLE1,HOLE2)
+				)
+			)
+		)
+	)
+).
+

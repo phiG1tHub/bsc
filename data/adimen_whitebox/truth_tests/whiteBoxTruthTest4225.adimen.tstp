@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest4225, conjecture,
+	(?[R,H]: 
+		(
+			(
+				(
+					p__d__instance(H,c__Horse)
+				)
+			 &
+				(
+					p__instrument(R,H)
+				)
+			)
+		)
+	)
+).
+

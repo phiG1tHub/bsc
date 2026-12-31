@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest0675, conjecture,
+	(?[OBJ1,OBJ2]: 
+		(
+			p__partlyLocated(OBJ1,OBJ2)
+		)
+	)
+).
+

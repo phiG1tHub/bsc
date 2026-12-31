@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest1232, conjecture,
+	(?[NUMBER]: 
+		(
+			~ (
+				( NUMBER = f__MultiplicationFn2(c__1,NUMBER) )
+			)
+		)
+	)
+).
+

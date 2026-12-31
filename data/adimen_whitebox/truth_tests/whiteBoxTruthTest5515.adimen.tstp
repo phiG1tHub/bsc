@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest5515, conjecture,
+	(?[EXPRESS,AGENT,THING]: 
+		(
+			(
+				~ (
+					p__d__instance(AGENT,c__CognitiveAgent)
+				)
+			 |
+				~ (
+					p__d__instance(THING,c__Formula)
+				)
+			 |
+				~ (
+					p__d__instance(EXPRESS,c__ExpressingApproval)
+				)
+			 |
+				~ (
+					p__agent(EXPRESS,AGENT)
+				)
+			 |
+				~ (
+					p__patient(EXPRESS,THING)
+				)
+			)
+		)
+	)
+).
+

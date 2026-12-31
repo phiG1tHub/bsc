@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest5921, conjecture,
+	(?[B,H]: 
+		(
+			(
+				(
+					p__d__instance(H,c__Human)
+				)
+			 &
+				(
+					p__refers(B,H)
+				)
+			)
+		)
+	)
+).
+

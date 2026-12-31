@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest1642, conjecture,
+	(?[DAY]: 
+		(
+			p__d__instance(DAY,c__Day)
+		)
+	)
+).
+

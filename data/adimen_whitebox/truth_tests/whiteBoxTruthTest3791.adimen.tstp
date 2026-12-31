@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest3791, conjecture,
+	(?[R]: 
+		(
+			p__d__instance(R,c__Bathroom)
+		)
+	)
+).
+

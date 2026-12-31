@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest6043, conjecture,
+	(?[PLANT]: 
+		(
+			(
+				p__d__instance(PLANT,c__Building)
+			 |
+				(?[BUILDING]: 
+					(
+						(
+							(
+								p__d__instance(BUILDING,c__Building)
+							)
+						 &
+							(
+								p__located(BUILDING,PLANT)
+							)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

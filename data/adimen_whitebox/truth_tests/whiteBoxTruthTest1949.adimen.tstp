@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest1949, conjecture,
+	(?[INGEST]: 
+		(
+			p__d__instance(INGEST,c__Ingesting)
+		)
+	)
+).
+

@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest6253, conjecture,
+	(?[ART]: 
+		(
+			p__d__instance(ART,c__ArtWork)
+		)
+	)
+).
+

@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest4167, conjecture,
+	(?[BED1]: 
+		(
+			p__d__instance(BED1,c__SingleBed)
+		)
+	)
+).
+

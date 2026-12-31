@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest2869, conjecture,
+	(?[TEXT,PART]: 
+		(
+			(
+				(
+					p__d__instance(PART,c__Object)
+				)
+			 &
+				(
+					p__part(PART,TEXT)
+				)
+			 &
+				(
+					p__d__instance(PART,c__LinguisticExpression)
+				)
+			)
+		)
+	)
+).
+

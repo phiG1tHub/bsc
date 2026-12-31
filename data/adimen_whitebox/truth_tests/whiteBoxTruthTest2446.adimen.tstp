@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest2446, conjecture,
+	(?[H]: 
+		(
+			~ (
+				p__d__instance(H,c__Hunting)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest2734, conjecture,
+	(?[MAN]: 
+		(
+			p__d__instance(MAN,c__Man)
+		)
+	)
+).
+

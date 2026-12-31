@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest7346, conjecture,
+	(?[P,A]: 
+		(
+			(
+				~ (
+					p__d__instance(A,c__Object)
+				)
+			 |
+				~ (
+					p__d__instance(P,c__Agent)
+				)
+			 |
+				~ (
+					p__financialAsset(P,A)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest0227, conjecture,
+	(?[OBJ1,OBJ2]: 
+		(
+			~ (
+				p__contains(OBJ1,OBJ2)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest0082, conjecture,
+	(?[CLASS,PRED1,PRED2]: 
+		(
+			(
+				~ (
+					p__subrelation(PRED1,PRED2)
+				)
+			 |
+				~ (
+					p__d__instance(PRED2,CLASS)
+				)
+			 |
+				~ (
+					p__d__instance(CLASS,c__InheritableRelation)
+				)
+			)
+		)
+	)
+).
+

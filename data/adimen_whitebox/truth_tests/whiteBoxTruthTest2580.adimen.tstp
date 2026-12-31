@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest2580, conjecture,
+	(?[ATTR]: 
+		(
+			~ (
+				p__d__instance(ATTR,c__OlfactoryAttribute)
+			)
+		)
+	)
+).
+

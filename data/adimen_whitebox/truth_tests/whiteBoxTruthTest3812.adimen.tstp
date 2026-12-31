@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest3812, conjecture,
+	(?[C]: 
+		(
+			(![H]: 
+				(
+					(
+						~ (
+							p__d__instance(H,c__CorpuscularObject)
+						)
+					 |
+						~ (
+							p__d__instance(H,c__HoistingDevice)
+						)
+					 |
+						~ (
+							p__component(H,C)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest4172, conjecture,
+	(?[X]: 
+		(
+			(![BED]: 
+				(
+					(
+						~ (
+							p__d__instance(BED,c__CorpuscularObject)
+						)
+					 |
+						~ (
+							p__d__instance(BED,c__Bed)
+						)
+					 |
+						~ (
+							p__component(X,BED)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

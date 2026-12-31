@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest0535, conjecture,
+	(?[FORMULA]: 
+		(
+			p__truth(FORMULA,c__True)
+		)
+	)
+).
+

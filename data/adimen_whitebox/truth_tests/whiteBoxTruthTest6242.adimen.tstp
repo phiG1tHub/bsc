@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest6242, conjecture,
+	(?[S]: 
+		(
+			(![U]: 
+				(
+					(
+						~ (
+							p__d__instance(U,c__University)
+						)
+					 |
+						~ (
+							p__part(S,U)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest1217, conjecture,
+	(?[GIGAUNIT,UNIT]: 
+		(
+			(
+				~ (
+					p__d__instance(GIGAUNIT,c__UnitOfMeasure)
+				)
+			 |
+				~ (
+					p__d__instance(UNIT,c__UnitOfMeasure)
+				)
+			 |
+				~ (
+					( GIGAUNIT = f__GigaFn1(UNIT) )
+				)
+			)
+		)
+	)
+).
+

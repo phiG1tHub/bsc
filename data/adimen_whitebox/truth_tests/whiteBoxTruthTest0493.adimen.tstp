@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest0493, conjecture,
+	(?[FORMULA1,FORMULA2]: 
+		(
+			p__independentProbability(FORMULA1,FORMULA2)
+		)
+	)
+).
+

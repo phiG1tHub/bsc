@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest6385, conjecture,
+	(?[CM]: 
+		(
+			~ (
+				p__d__instance(CM,c__CentripetalMotion)
+			)
+		)
+	)
+).
+

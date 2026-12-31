@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest0859, conjecture,
+	(?[NUMBER1,NUMBER,NUMBER2]: 
+		(
+			~ (
+				( f__MinFn2(NUMBER1,NUMBER2) = NUMBER )
+			)
+		)
+	)
+).
+

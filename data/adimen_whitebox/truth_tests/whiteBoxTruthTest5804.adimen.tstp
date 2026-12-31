@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest5804, conjecture,
+	(?[DSTORE]: 
+		(
+			~ (
+				p__attribute(DSTORE,c__Blank)
+			)
+		)
+	)
+).
+

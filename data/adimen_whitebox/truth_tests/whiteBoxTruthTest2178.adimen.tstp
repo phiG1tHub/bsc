@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest2178, conjecture,
+	(?[IMPEL]: 
+		(
+			~ (
+				p__d__instance(IMPEL,c__Impelling)
+			)
+		)
+	)
+).
+

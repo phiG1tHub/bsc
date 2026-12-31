@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest3373, conjecture,
+	(?[COLOR1]: 
+		(
+			p__d__instance(COLOR1,c__ColorAttribute)
+		)
+	)
+).
+

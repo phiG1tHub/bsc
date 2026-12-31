@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest3599, conjecture,
+	(?[SHELL]: 
+		(
+			p__d__instance(SHELL,c__ProjectileShell)
+		)
+	)
+).
+

@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest5817, conjecture,
+	(?[SM,MC]: 
+		(
+			(
+				(
+					p__d__instance(MC,c__MusicalComposition)
+				)
+			 &
+				(
+					p__containsInformation(SM,MC)
+				)
+			)
+		)
+	)
+).
+

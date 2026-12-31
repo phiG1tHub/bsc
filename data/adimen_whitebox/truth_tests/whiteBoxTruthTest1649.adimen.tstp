@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest1649, conjecture,
+	(?[HOUR]: 
+		(
+			( f__CardinalityFn1(f__TemporalCompositionFn2(HOUR,c__Minute)) = c__60 )
+		)
+	)
+).
+

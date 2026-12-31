@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest5745, conjecture,
+	(?[SP,CUST]: 
+		(
+			p__serviceRecipient(SP,CUST)
+		)
+	)
+).
+

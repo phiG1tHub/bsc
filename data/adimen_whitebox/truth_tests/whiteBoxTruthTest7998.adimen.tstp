@@ -1,0 +1,46 @@
+fof( whiteBoxTruthTest7998, conjecture,
+	(?[C,CS,D,S,SP,CP]: 
+		(
+			(
+				(
+					p__d__instance(SP,c__Proposition)
+				)
+			 &
+				(
+					p__d__instance(CP,c__Proposition)
+				)
+			 &
+				(
+					p__d__instance(D,c__Disagreeing)
+				)
+			 &
+				(
+					p__subProcess(C,D)
+				)
+			 &
+				(
+					p__d__instance(S,c__Stating)
+				)
+			 &
+				(
+					p__containsInformation(S,SP)
+				)
+			 &
+				(
+					p__containsInformation(C,CP)
+				)
+			 &
+				(
+					p__refers(CP,SP)
+				)
+			 &
+				(
+					~ (
+						p__consistent(CS,SP)
+					)
+				)
+			)
+		)
+	)
+).
+

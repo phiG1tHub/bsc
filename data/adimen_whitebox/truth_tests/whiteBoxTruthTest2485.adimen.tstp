@@ -1,0 +1,70 @@
+fof( whiteBoxTruthTest2485, conjecture,
+	(?[DIS]: 
+		(
+			(![A1,A2,STATE1,STATE2,STMT1,STMT2]: 
+				(
+					(
+						~ (
+							p__d__instance(STATE1,c__Process)
+						)
+					 |
+						~ (
+							p__d__instance(STATE1,c__ContentBearingPhysical)
+						)
+					 |
+						~ (
+							p__d__instance(STATE2,c__Process)
+						)
+					 |
+						~ (
+							p__d__instance(STATE2,c__ContentBearingPhysical)
+						)
+					 |
+						~ (
+							p__d__instance(A1,c__Agent)
+						)
+					 |
+						~ (
+							p__d__instance(A2,c__Agent)
+						)
+					 |
+						~ (
+							p__d__instance(STMT1,c__Proposition)
+						)
+					 |
+						~ (
+							p__d__instance(STMT2,c__Proposition)
+						)
+					 |
+						~ (
+							p__subProcess(STATE1,DIS)
+						)
+					 |
+						~ (
+							p__subProcess(STATE2,DIS)
+						)
+					 |
+						~ (
+							p__agent(STATE1,A1)
+						)
+					 |
+						~ (
+							p__agent(STATE2,A2)
+						)
+					 |
+						~ (
+							p__containsInformation(STATE1,STMT1)
+						)
+					 |
+						~ (
+							p__containsInformation(STATE2,STMT2)
+						)
+					 |
+						p__consistent(STMT1,STMT2)
+					)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest1675, conjecture,
+	(?[OBJ2,OBJ1,OBJ3]: 
+		(
+			p__connects(OBJ1,OBJ2,OBJ3)
+		)
+	)
+).
+

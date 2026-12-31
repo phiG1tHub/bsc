@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest6216, conjecture,
+	(?[COURSE1]: 
+		(
+			~ (
+				p__d__instance(COURSE1,c__EducationalCourse)
+			)
+		)
+	)
+).
+

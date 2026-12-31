@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest0937, conjecture,
+	(?[LIST]: 
+		(
+			~ (
+				p__d__instance(LIST,c__List)
+			)
+		)
+	)
+).
+

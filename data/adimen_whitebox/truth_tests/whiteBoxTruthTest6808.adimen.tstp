@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest6808, conjecture,
+	(?[COPY,THING1,THING2]: 
+		(
+			(
+				(
+					p__d__instance(THING1,c__Object)
+				)
+			 &
+				(
+					p__d__instance(THING2,c__Object)
+				)
+			 &
+				(
+					p__d__instance(COPY,c__Copying)
+				)
+			 &
+				(
+					p__resource(COPY,THING1)
+				)
+			 &
+				(
+					p__result(COPY,THING2)
+				)
+			)
+		)
+	)
+).
+

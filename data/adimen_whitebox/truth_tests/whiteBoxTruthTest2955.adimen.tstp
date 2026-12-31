@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest2955, conjecture,
+	(?[RESIDENCE]: 
+		(
+			(
+				p__d__instance(RESIDENCE,c__House)
+			 |
+				(?[BUILDING]: 
+					(
+						(
+							(
+								p__d__instance(BUILDING,c__ResidentialBuilding)
+							)
+						 &
+							(
+								p__part(RESIDENCE,BUILDING)
+							)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

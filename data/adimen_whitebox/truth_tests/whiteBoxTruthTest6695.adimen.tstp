@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest6695, conjecture,
+	(?[D,S]: 
+		(
+			(
+				(
+					p__patient(D,S)
+				)
+			 &
+				(
+					p__d__instance(S,c__Solution)
+				)
+			 &
+				(
+					p__attribute(S,c__Liquid)
+				)
+			)
+		)
+	)
+).
+

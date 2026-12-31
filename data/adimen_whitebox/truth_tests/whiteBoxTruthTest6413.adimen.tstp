@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest6413, conjecture,
+	(?[CRAFT]: 
+		(
+			p__capability(c__SpaceTransportation,c__instrument,CRAFT)
+		)
+	)
+).
+

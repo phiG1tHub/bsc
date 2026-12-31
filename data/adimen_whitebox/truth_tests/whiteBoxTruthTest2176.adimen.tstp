@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest2176, conjecture,
+	(?[IMPACT]: 
+		(
+			~ (
+				p__d__instance(IMPACT,c__Impacting)
+			)
+		)
+	)
+).
+

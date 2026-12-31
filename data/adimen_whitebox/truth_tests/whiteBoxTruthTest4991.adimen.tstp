@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest4991, conjecture,
+	(?[P,A]: 
+		(
+			(
+				(
+					p__d__instance(A,c__AminoAcid)
+				)
+			 &
+				(
+					p__part(A,P)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest0305, conjecture,
+	(?[OBJ,THING]: 
+		(
+			p__represents(OBJ,THING)
+		)
+	)
+).
+

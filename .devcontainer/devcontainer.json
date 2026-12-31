@@ -1,0 +1,12 @@
+{
+  "name": "Clause Selection (CPU)",
+  "build": {
+    "dockerfile": "Dockerfile",
+    "target": "uv",
+    "options": ["--platform=linux/amd64"]
+  },
+  "runArgs": [
+    "--platform=linux/amd64",
+    "--add-host=host.docker.internal:host-gateway"
+  ]
+}

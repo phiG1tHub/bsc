@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest5350, conjecture,
+	(?[L]: 
+		(
+			(![T]: 
+				(
+					(
+						~ (
+							p__d__instance(T,c__Tongue)
+						)
+					 |
+						~ (
+							p__instrument(L,T)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

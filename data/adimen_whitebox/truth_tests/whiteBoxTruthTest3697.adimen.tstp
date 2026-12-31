@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest3697, conjecture,
+	(?[X]: 
+		(
+			~ (
+				p__d__instance(X,c__FossilFuel)
+			)
+		)
+	)
+).
+

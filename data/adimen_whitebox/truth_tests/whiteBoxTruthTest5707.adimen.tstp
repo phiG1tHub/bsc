@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest5707, conjecture,
+	(?[ATTR]: 
+		(
+			p__d__instance(ATTR,c__DeonticAttribute)
+		)
+	)
+).
+

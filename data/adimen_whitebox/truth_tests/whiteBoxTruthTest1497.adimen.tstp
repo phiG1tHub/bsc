@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest1497, conjecture,
+	(?[INTERVAL1,INTERVAL2]: 
+		(
+			p__overlapsTemporally(INTERVAL1,INTERVAL2)
+		)
+	)
+).
+

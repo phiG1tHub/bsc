@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest0830, conjecture,
+	(?[NUMBER,INT]: 
+		(
+			( f__CeilingFn1(NUMBER) = INT )
+		)
+	)
+).
+

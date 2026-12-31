@@ -1,0 +1,30 @@
+fof( whiteBoxTruthTest7497, conjecture,
+	(?[PLACE,GEO]: 
+		(
+			(
+				~ (
+					p__located(PLACE,GEO)
+				)
+			 |
+				~ (
+					p__d__instance(PLACE,c__PostalPlace)
+				)
+			 |
+				(
+					(
+						~ (
+							p__d__instance(GEO,c__Nation)
+						)
+					)
+				 &
+					(
+						~ (
+							p__d__instance(GEO,c__DependencyOrSpecialSovereigntyArea)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

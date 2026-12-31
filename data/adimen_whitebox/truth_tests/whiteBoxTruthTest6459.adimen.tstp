@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest6459, conjecture,
+	(?[INSTALL]: 
+		(
+			p__d__instance(INSTALL,c__Installing)
+		)
+	)
+).
+

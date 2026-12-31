@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest2268, conjecture,
+	(?[BUY,AGENT]: 
+		(
+			(
+				(
+					p__d__instance(AGENT,c__Agent)
+				)
+			 &
+				(
+					p__d__instance(BUY,c__Buying)
+				)
+			 &
+				(
+					p__agent(BUY,AGENT)
+				)
+			)
+		)
+	)
+).
+

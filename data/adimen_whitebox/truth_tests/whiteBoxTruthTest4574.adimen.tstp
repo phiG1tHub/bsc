@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest4574, conjecture,
+	(?[BITE]: 
+		(
+			~ (
+				p__d__instance(BITE,c__Biting)
+			)
+		)
+	)
+).
+

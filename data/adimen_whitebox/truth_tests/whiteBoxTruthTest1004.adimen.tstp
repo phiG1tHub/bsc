@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest1004, conjecture,
+	(?[GRAPH,PATH]: 
+		(
+			~ (
+				p__subGraph(PATH,GRAPH)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest2665, conjecture,
+	(?[LAND1]: 
+		(
+			~ (
+				p__d__instance(LAND1,c__LandArea)
+			)
+		)
+	)
+).
+

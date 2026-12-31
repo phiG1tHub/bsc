@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest4129, conjecture,
+	(?[WIRE]: 
+		(
+			p__d__instance(WIRE,c__Wire)
+		)
+	)
+).
+

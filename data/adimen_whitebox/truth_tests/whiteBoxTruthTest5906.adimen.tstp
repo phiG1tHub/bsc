@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest5906, conjecture,
+	(?[PAPER]: 
+		(
+			~ (
+				p__d__subclass(PAPER,c__Newspaper)
+			)
+		)
+	)
+).
+

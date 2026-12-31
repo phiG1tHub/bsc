@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest3002, conjecture,
+	(?[WEAPON]: 
+		(
+			~ (
+				p__capability(c__Damaging,c__instrument,WEAPON)
+			)
+		)
+	)
+).
+

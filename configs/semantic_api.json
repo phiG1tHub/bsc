@@ -1,0 +1,25 @@
+{
+  "extends": "reduced_baseline_adimen_1000.json",
+  "runner": {
+    "experiment_label": "semantic with api",
+    "interactive": true,
+    "jobs": 1,
+    "limit": 1,
+    "timeout": 10,
+    "interactive_prover_flags": [
+      "--sup_passive_queue_type", "priority_queues",
+      "--sup_passive_queues", "[[+age];[+external_score]]",
+      "--sup_passive_queues_freq", "[1;5]"
+    ]
+
+  },
+  "agent": {
+    "options": {
+      "clause_heuristic": "semantic",
+      "embedding_device": "cpu",
+      "embedding_batch_size": 10000,
+      "embedding_backend": "api",
+      "semantic_submit_batch_size": 10000
+    }
+  }
+}

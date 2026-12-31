@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest5661, conjecture,
+	(?[LAW]: 
+		(
+			p__modalAttribute(LAW,c__Law)
+		)
+	)
+).
+

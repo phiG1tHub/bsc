@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest7218, conjecture,
+	(?[H,N]: 
+		(
+			p__nephew(N,H)
+		)
+	)
+).
+

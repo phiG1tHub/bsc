@@ -1,0 +1,32 @@
+fof( whiteBoxTruthTest3910, conjecture,
+	(?[P,W,C]: 
+		(
+			(
+				(
+					p__d__instance(C,c__WearableItem)
+				)
+			 &
+				(
+					p__d__instance(P,c__Animal)
+				)
+			 &
+				(
+					p__wears(P,C)
+				)
+			 &
+				(
+					p__located(C,W)
+				)
+			 &
+				(
+					p__d__instance(C,c__Clock)
+				)
+			 &
+				(
+					p__d__instance(W,c__Wrist)
+				)
+			)
+		)
+	)
+).
+

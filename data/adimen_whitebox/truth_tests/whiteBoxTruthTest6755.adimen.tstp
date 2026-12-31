@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest6755, conjecture,
+	(?[ANIMAL,KEEP,PERSON]: 
+		(
+			(
+				(
+					p__d__instance(KEEP,c__Keeping)
+				)
+			 &
+				(
+					p__agent(KEEP,PERSON)
+				)
+			 &
+				(
+					p__d__instance(PERSON,c__Human)
+				)
+			 &
+				(
+					p__patient(KEEP,ANIMAL)
+				)
+			)
+		)
+	)
+).
+

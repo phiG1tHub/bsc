@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest5882, conjecture,
+	(?[NUMBER,PERIODICAL,ISSUE]: 
+		(
+			(
+				(
+					p__d__instance(NUMBER,c__PositiveInteger)
+				)
+			 &
+				(
+					p__d__subclass(PERIODICAL,c__Periodical)
+				)
+			 &
+				(
+					p__d__subclass(ISSUE,c__Periodical)
+				)
+			 &
+				(
+					( f__PeriodicalIssueFn2(PERIODICAL,NUMBER) = ISSUE )
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest2093, conjecture,
+	(?[MOTION,OBJ]: 
+		(
+			(
+				(
+					p__d__instance(OBJ,c__Object)
+				)
+			 &
+				(
+					p__moves(MOTION,OBJ)
+				)
+			)
+		)
+	)
+).
+

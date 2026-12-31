@@ -1,0 +1,30 @@
+fof( whiteBoxTruthTest6215, conjecture,
+	(?[PROGRAM,COURSE1,COURSE2]: 
+		(
+			(
+				(
+					p__d__instance(COURSE1,c__EducationalCourse)
+				)
+			 &
+				(
+					p__d__instance(COURSE2,c__EducationalCourse)
+				)
+			 &
+				(
+					~ (
+						( COURSE1 = COURSE2 )
+					)
+				)
+			 &
+				(
+					p__subPlan(COURSE1,PROGRAM)
+				)
+			 &
+				(
+					p__subPlan(COURSE2,PROGRAM)
+				)
+			)
+		)
+	)
+).
+

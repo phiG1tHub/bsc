@@ -1,0 +1,12 @@
+{
+  "extends": "reduced_baseline.json",
+  "runner": {
+    "experiment_label": "adimen-1000-reduced-baseline-fifo-shortest",
+    "timeout": 60,
+    "timeout_grace": 5.0,
+    "limit": 1000,
+    "cores": 1,
+    "jobs": 1,
+    "mode": "single"
+  }
+}

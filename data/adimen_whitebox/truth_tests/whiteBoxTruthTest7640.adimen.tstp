@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest7640, conjecture,
+	(?[GAME,VIDEO]: 
+		(
+			(
+				(
+					p__d__instance(VIDEO,c__VideoRecording)
+				)
+			 &
+				(
+					p__represents(VIDEO,GAME)
+				)
+			)
+		)
+	)
+).
+

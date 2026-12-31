@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest2809, conjecture,
+	(?[JUNCT]: 
+		(
+			~ (
+				p__d__instance(JUNCT,c__BodyJunction)
+			)
+		)
+	)
+).
+

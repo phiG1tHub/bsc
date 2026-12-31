@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest4402, conjecture,
+	(?[SS]: 
+		(
+			(![S]: 
+				(
+					(
+						~ (
+							p__d__instance(S,c__SelfConnectedObject)
+						)
+					 |
+						~ (
+							p__d__instance(S,c__Shoe)
+						)
+					 |
+						~ (
+							p__bottom(SS,S)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

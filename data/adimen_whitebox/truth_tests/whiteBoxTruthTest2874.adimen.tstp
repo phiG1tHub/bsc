@@ -1,0 +1,36 @@
+fof( whiteBoxTruthTest2874, conjecture,
+	(?[CLASS,TEXT,AGENT,CONTENT]: 
+		(
+			(
+				(
+					p__d__instance(TEXT,c__ContentBearingPhysical)
+				)
+			 &
+				(
+					p__d__instance(AGENT,c__CognitiveAgent)
+				)
+			 &
+				(
+					p__d__instance(TEXT,CLASS)
+				)
+			 &
+				(
+					p__d__subclass(CLASS,c__FactualText)
+				)
+			 &
+				(
+					p__authors(AGENT,CLASS)
+				)
+			 &
+				(
+					p__subsumesContentInstance(TEXT,CONTENT)
+				)
+			 &
+				(
+					p__d__instance(CONTENT,c__Formula)
+				)
+			)
+		)
+	)
+).
+

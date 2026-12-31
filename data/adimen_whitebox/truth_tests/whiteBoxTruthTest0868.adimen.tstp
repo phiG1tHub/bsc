@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest0868, conjecture,
+	(?[NUMBER2,NUMBER,NUMBER1]: 
+		(
+			( f__AdditionFn2(f__MultiplicationFn2(f__FloorFn1(f__DivisionFn2(NUMBER1,NUMBER2)),NUMBER2),NUMBER) = NUMBER1 )
+		)
+	)
+).
+

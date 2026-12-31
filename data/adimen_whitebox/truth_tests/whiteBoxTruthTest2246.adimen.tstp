@@ -1,0 +1,64 @@
+fof( whiteBoxTruthTest2246, conjecture,
+	(?[TRANS]: 
+		(
+			(![AGENT1,AGENT2,GIVE1,GIVE2,OBJ1,OBJ2]: 
+				(
+					(
+						~ (
+							p__d__instance(AGENT1,c__Agent)
+						)
+					 |
+						~ (
+							p__d__instance(AGENT2,c__Agent)
+						)
+					 |
+						~ (
+							p__d__instance(GIVE1,c__Giving)
+						)
+					 |
+						~ (
+							p__d__instance(GIVE2,c__Giving)
+						)
+					 |
+						~ (
+							p__subProcess(GIVE1,TRANS)
+						)
+					 |
+						~ (
+							p__subProcess(GIVE2,TRANS)
+						)
+					 |
+						~ (
+							p__agent(GIVE1,AGENT1)
+						)
+					 |
+						~ (
+							p__agent(GIVE2,AGENT2)
+						)
+					 |
+						~ (
+							p__patient(GIVE1,OBJ1)
+						)
+					 |
+						~ (
+							p__patient(GIVE2,OBJ2)
+						)
+					 |
+						~ (
+							p__destination(GIVE1,AGENT2)
+						)
+					 |
+						~ (
+							p__destination(GIVE2,AGENT1)
+						)
+					 |
+						( AGENT1 = AGENT2 )
+					 |
+						( OBJ1 = OBJ2 )
+					)
+				)
+			)
+		)
+	)
+).
+

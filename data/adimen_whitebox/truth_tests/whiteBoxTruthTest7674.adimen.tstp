@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest7674, conjecture,
+	(?[X]: 
+		(
+			p__attribute(X,c__WheelchairAccessible)
+		)
+	)
+).
+

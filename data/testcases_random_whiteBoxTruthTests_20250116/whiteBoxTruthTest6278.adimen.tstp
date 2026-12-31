@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest6278, conjecture,
+	(?[REL,CLASS]: 
+		(
+			~ (
+				p__domain(REL,c__1,CLASS)
+			)
+		)
+	)
+).
+

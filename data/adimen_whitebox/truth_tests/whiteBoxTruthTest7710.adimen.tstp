@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest7710, conjecture,
+	(?[EARPHONE]: 
+		(
+			p__d__instance(EARPHONE,c__Earphone)
+		)
+	)
+).
+

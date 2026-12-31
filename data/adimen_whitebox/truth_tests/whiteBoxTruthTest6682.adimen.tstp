@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest6682, conjecture,
+	(?[WORD]: 
+		(
+			(![SYLLABLE]: 
+				(
+					(
+						~ (
+							p__d__instance(SYLLABLE,c__Syllable)
+						)
+					 |
+						~ (
+							p__part(SYLLABLE,WORD)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest0874, conjecture,
+	(?[NUMBER1,NUMBER2,NUMBER]: 
+		(
+			(
+				~ (
+					p__d__instance(NUMBER2,c__RealNumber)
+				)
+			 |
+				~ (
+					p__d__instance(NUMBER1,c__Quantity)
+				)
+			 |
+				~ (
+					p__d__instance(NUMBER,c__RealNumber)
+				)
+			 |
+				~ (
+					( f__RemainderFn2(NUMBER1,NUMBER2) = NUMBER )
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest6221, conjecture,
+	(?[COURSE,CLASS,ORG]: 
+		(
+			(
+				(
+					p__realization(CLASS,COURSE)
+				)
+			 &
+				(
+					p__d__instance(CLASS,c__EducationalProcess)
+				)
+			 &
+				(
+					p__eventLocated(CLASS,ORG)
+				)
+			 &
+				(
+					p__d__instance(ORG,c__EducationalOrganization)
+				)
+			)
+		)
+	)
+).
+

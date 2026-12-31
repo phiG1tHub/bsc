@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest2146, conjecture,
+	(?[TRANSFER]: 
+		(
+			~ (
+				p__d__instance(TRANSFER,c__Transfer)
+			)
+		)
+	)
+).
+

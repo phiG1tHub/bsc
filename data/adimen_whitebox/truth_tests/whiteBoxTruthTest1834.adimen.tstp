@@ -1,0 +1,36 @@
+fof( whiteBoxTruthTest1834, conjecture,
+	(?[HOLE1,HOLE2,OBJ,HOLE3]: 
+		(
+			(
+				(
+					p__d__instance(OBJ,c__SelfConnectedObject)
+				)
+			 &
+				(
+					p__d__instance(HOLE1,c__Hole)
+				)
+			 &
+				(
+					p__d__instance(HOLE2,c__Hole)
+				)
+			 &
+				(
+					p__hole(HOLE1,OBJ)
+				)
+			 &
+				(
+					p__hole(HOLE2,OBJ)
+				)
+			 &
+				(
+					p__d__instance(HOLE3,c__Hole)
+				)
+			 &
+				(
+					p__part(HOLE3,f__MereologicalSumFn2(HOLE1,HOLE2))
+				)
+			)
+		)
+	)
+).
+

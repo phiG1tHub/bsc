@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest5733, conjecture,
+	(?[C]: 
+		(
+			p__property(C,c__PurchaseContract)
+		)
+	)
+).
+

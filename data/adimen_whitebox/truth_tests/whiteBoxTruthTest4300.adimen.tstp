@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest4300, conjecture,
+	(?[ANGLE]: 
+		(
+			~ (
+				p__d__instance(ANGLE,c__TwoDimensionalAngle)
+			)
+		)
+	)
+).
+

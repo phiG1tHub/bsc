@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest1743, conjecture,
+	(?[OBJECT,HEIGHT]: 
+		(
+			p__height(OBJECT,HEIGHT)
+		)
+	)
+).
+

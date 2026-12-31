@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest7987, conjecture,
+	(?[A,B]: 
+		(
+			(
+				(
+					p__d__instance(B,c__Agent)
+				)
+			 &
+				(
+					p__d__instance(A,c__Process)
+				)
+			 &
+				(
+					p__benefits(A,B)
+				)
+			)
+		)
+	)
+).
+

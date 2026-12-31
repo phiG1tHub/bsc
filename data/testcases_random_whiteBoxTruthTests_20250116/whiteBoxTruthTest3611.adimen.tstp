@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest3611, conjecture,
+	(?[SHOOT,PROJECTILE,GUN]: 
+		(
+			(
+				(
+					p__d__instance(PROJECTILE,c__Projectile)
+				)
+			 &
+				(
+					p__patient(SHOOT,PROJECTILE)
+				)
+			 &
+				(
+					p__d__instance(GUN,c__Gun)
+				)
+			 &
+				(
+					p__instrument(SHOOT,GUN)
+				)
+			)
+		)
+	)
+).
+

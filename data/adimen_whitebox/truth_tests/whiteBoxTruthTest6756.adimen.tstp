@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest6756, conjecture,
+	(?[A,E,F]: 
+		(
+			(
+				(
+					p__d__instance(A,c__Herbivore)
+				)
+			 &
+				(
+					p__agent(E,A)
+				)
+			 &
+				(
+					p__d__instance(E,c__Eating)
+				)
+			 &
+				(
+					p__patient(E,F)
+				)
+			)
+		)
+	)
+).
+

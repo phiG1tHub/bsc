@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest5909, conjecture,
+	(?[C]: 
+		(
+			~ (
+				p__d__instance(C,c__HolidayCard)
+			)
+		)
+	)
+).
+

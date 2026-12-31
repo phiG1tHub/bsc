@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest7593, conjecture,
+	(?[DETECT]: 
+		(
+			~ (
+				p__d__instance(DETECT,c__SmokeDetector)
+			)
+		)
+	)
+).
+

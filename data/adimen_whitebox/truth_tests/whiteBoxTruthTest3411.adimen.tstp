@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest3411, conjecture,
+	(?[OBJ,PART]: 
+		(
+			(
+				~ (
+					p__d__instance(OBJ,c__Object)
+				)
+			 |
+				~ (
+					p__d__instance(PART,c__Object)
+				)
+			 |
+				~ (
+					p__attribute(OBJ,c__Wet)
+				)
+			 |
+				~ (
+					p__part(PART,OBJ)
+				)
+			)
+		)
+	)
+).
+

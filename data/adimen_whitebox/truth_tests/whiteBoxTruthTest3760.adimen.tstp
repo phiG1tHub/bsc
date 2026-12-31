@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest3760, conjecture,
+	(?[X]: 
+		(
+			(![PROC,INT]: 
+				(
+					(
+						~ (
+							p__d__instance(PROC,c__PhysiologicProcess)
+						)
+					 |
+						~ (
+							p__instrument(PROC,INT)
+						)
+					 |
+						~ (
+							p__d__instance(INT,c__Intestine)
+						)
+					 |
+						~ (
+							p__result(PROC,X)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

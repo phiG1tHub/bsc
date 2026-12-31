@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest4243, conjecture,
+	(?[BOTTLE,STUFF]: 
+		(
+			(
+				~ (
+					p__d__instance(BOTTLE,c__SelfConnectedObject)
+				)
+			 |
+				~ (
+					p__d__instance(STUFF,c__Object)
+				)
+			 |
+				~ (
+					p__d__instance(BOTTLE,c__Bottle)
+				)
+			 |
+				~ (
+					p__contains(BOTTLE,STUFF)
+				)
+			)
+		)
+	)
+).
+

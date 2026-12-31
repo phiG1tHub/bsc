@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest5552, conjecture,
+	(?[NOD]: 
+		(
+			~ (
+				p__d__instance(NOD,c__Nodding)
+			)
+		)
+	)
+).
+

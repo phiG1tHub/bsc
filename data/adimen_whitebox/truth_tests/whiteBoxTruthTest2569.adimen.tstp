@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest2569, conjecture,
+	(?[PERCEPT]: 
+		(
+			p__d__instance(PERCEPT,c__Perception)
+		)
+	)
+).
+

@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest4058, conjecture,
+	(?[DRAW]: 
+		(
+			p__d__instance(DRAW,c__Drawing)
+		)
+	)
+).
+

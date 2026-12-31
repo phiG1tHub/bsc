@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest2172, conjecture,
+	(?[OBJ,IMPACT]: 
+		(
+			(
+				(
+					p__d__instance(IMPACT,c__Impacting)
+				)
+			 &
+				(
+					p__patient(IMPACT,OBJ)
+				)
+			)
+		)
+	)
+).
+

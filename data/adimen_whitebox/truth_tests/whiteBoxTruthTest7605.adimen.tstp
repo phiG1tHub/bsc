@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest7605, conjecture,
+	(?[CARRYING]: 
+		(
+			~ (
+				p__d__subclass(CARRYING,c__Carrying)
+			)
+		)
+	)
+).
+

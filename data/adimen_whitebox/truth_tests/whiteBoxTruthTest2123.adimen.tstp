@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest2123, conjecture,
+	(?[AREA]: 
+		(
+			p__d__instance(AREA,c__WaterArea)
+		)
+	)
+).
+

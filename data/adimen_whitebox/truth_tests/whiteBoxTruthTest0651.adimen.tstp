@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest0651, conjecture,
+	(?[PROC,ROLE,ARG2]: 
+		(
+			p__capability(PROC,ROLE,ARG2)
+		)
+	)
+).
+

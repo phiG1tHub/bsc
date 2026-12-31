@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest5399, conjecture,
+	(?[I,S]: 
+		(
+			(
+				(
+					p__d__instance(S,c__Stomach)
+				)
+			 &
+				(
+					p__connected(I,S)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest0864, conjecture,
+	(?[NUMBER]: 
+		(
+			( c__1 = f__MultiplicationFn2(NUMBER,f__ReciprocalFn1(NUMBER)) )
+		)
+	)
+).
+

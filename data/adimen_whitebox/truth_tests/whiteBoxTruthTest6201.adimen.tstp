@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest6201, conjecture,
+	(?[DEGREE]: 
+		(
+			p__d__instance(DEGREE,c__AcademicDegree)
+		)
+	)
+).
+

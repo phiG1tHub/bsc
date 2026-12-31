@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest4852, conjecture,
+	(?[CO]: 
+		(
+			(![CS,C]: 
+				(
+					(
+						~ (
+							p__d__instance(C,c__Communication)
+						)
+					 |
+						~ (
+							p__d__instance(CS,c__CommunicationSystem)
+						)
+					 |
+						~ (
+							p__instrument(C,CS)
+						)
+					 |
+						~ (
+							p__agent(C,CO)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

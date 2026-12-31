@@ -1,0 +1,58 @@
+fof( whiteBoxTruthTest4786, conjecture,
+	(?[AUDITORIUM,SEAT,STAGE,SEE,PERSON]: 
+		(
+			(
+				(
+					p__d__instance(SEAT,c__AuditoriumSeat)
+				)
+			 &
+				(
+					p__part(SEAT,AUDITORIUM)
+				)
+			 &
+				(
+					p__part(STAGE,AUDITORIUM)
+				)
+			 &
+				(
+					p__d__instance(AUDITORIUM,c__Auditorium)
+				)
+			 &
+				(
+					p__d__instance(STAGE,c__PerformanceStage)
+				)
+			 &
+				(
+					p__located(PERSON,SEAT)
+				)
+			 &
+				(
+					p__d__instance(PERSON,c__Human)
+				)
+			 &
+				(
+					p__d__subclass(SEE,c__Seeing)
+				)
+			 &
+				(
+					(![INST]: 
+						(
+							(
+								~ (
+									p__d__instance(INST,c__Process)
+								)
+							 |
+								~ (
+									p__d__instance(INST,SEE)
+								)
+							 |
+								p__patient(INST,STAGE)
+							)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

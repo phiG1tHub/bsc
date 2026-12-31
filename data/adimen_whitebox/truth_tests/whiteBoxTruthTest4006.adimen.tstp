@@ -1,0 +1,44 @@
+fof( whiteBoxTruthTest4006, conjecture,
+	(?[F,O]: 
+		(
+			(![C,P1,P2]: 
+				(
+					(
+						~ (
+							p__d__instance(P1,c__Object)
+						)
+					 |
+						~ (
+							p__d__instance(P2,c__Object)
+						)
+					 |
+						~ (
+							p__d__instance(C,c__Covering)
+						)
+					 |
+						~ (
+							p__subProcess(C,F)
+						)
+					 |
+						~ (
+							p__part(P1,O)
+						)
+					 |
+						~ (
+							p__part(P2,O)
+						)
+					 |
+						~ (
+							p__instrument(C,P1)
+						)
+					 |
+						~ (
+							p__patient(C,P2)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

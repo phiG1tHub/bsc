@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest5339, conjecture,
+	(?[CHEW]: 
+		(
+			p__d__instance(CHEW,c__Chewing)
+		)
+	)
+).
+

@@ -1,0 +1,36 @@
+fof( whiteBoxTruthTest3533, conjecture,
+	(?[AGENT,THREATEN,DEST,PROP]: 
+		(
+			(
+				~ (
+					p__d__instance(AGENT,c__Agent)
+				)
+			 |
+				~ (
+					p__d__instance(PROP,c__Formula)
+				)
+			 |
+				~ (
+					p__d__instance(DEST,c__CognitiveAgent)
+				)
+			 |
+				~ (
+					p__d__instance(THREATEN,c__Threatening)
+				)
+			 |
+				~ (
+					p__agent(THREATEN,AGENT)
+				)
+			 |
+				~ (
+					p__patient(THREATEN,PROP)
+				)
+			 |
+				~ (
+					p__destination(THREATEN,DEST)
+				)
+			)
+		)
+	)
+).
+

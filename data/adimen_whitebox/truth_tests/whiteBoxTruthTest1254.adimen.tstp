@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest1254, conjecture,
+	(?[N]: 
+		(
+			~ (
+				( f__MeasureFn2(N,c__Horsepower) = f__MeasureFn2(f__MultiplicationFn2(N,c__746),c__Watt) )
+			)
+		)
+	)
+).
+

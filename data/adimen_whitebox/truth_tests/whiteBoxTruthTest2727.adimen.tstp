@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest2727, conjecture,
+	(?[PROC,CELL]: 
+		(
+			(
+				(
+					p__located(PROC,CELL)
+				)
+			 &
+				(
+					p__d__instance(CELL,c__Cell)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest3403, conjecture,
+	(?[LINE1,LINE2]: 
+		(
+			p__parallel(LINE1,LINE2)
+		)
+	)
+).
+

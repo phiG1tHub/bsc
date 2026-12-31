@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest1905, conjecture,
+	(?[PROC,OBJ]: 
+		(
+			(
+				(
+					p__d__instance(OBJ,c__Organism)
+				)
+			 &
+				(
+					p__eventLocated(PROC,OBJ)
+				)
+			)
+		)
+	)
+).
+

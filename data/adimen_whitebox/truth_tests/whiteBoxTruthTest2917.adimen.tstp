@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest2917, conjecture,
+	(?[CURRENCY,MEASURE]: 
+		(
+			(
+				(
+					p__d__instance(MEASURE,c__CurrencyMeasure)
+				)
+			 &
+				(
+					p__monetaryValue(CURRENCY,MEASURE)
+				)
+			)
+		)
+	)
+).
+

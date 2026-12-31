@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest2878, conjecture,
+	(?[CLASS,AGENT]: 
+		(
+			~ (
+				p__authors(AGENT,CLASS)
+			)
+		)
+	)
+).
+

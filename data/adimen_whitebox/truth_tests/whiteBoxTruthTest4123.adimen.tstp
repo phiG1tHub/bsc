@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest4123, conjecture,
+	(?[METAL]: 
+		(
+			p__d__subclass(METAL,c__Metal)
+		)
+	)
+).
+

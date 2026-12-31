@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest3523, conjecture,
+	(?[C,M,T]: 
+		(
+			(
+				(
+					p__d__instance(M,c__Mailing)
+				)
+			 &
+				(
+					p__subProcess(M,C)
+				)
+			 &
+				(
+					p__d__instance(T,c__Text)
+				)
+			 &
+				(
+					p__patient(M,T)
+				)
+			 &
+				(
+					p__patient(C,T)
+				)
+			)
+		)
+	)
+).
+

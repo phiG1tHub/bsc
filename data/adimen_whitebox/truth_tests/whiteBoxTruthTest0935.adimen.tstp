@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest0935, conjecture,
+	(?[AVERAGE,LIST,LISTITEM]: 
+		(
+			(
+				(
+					p__d__instance(AVERAGE,c__RealNumber)
+				)
+			 &
+				(
+					p__d__instance(LIST,c__List)
+				)
+			 &
+				(
+					p__average(LIST,AVERAGE)
+				)
+			 &
+				(
+					p__inList(LISTITEM,LIST)
+				)
+			)
+		)
+	)
+).
+

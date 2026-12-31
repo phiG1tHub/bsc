@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest0711, conjecture,
+	(?[PATH,OBJ1,OBJ2,OBJ3]: 
+		(
+			p__betweenOnPath(OBJ1,OBJ2,OBJ3,PATH)
+		)
+	)
+).
+

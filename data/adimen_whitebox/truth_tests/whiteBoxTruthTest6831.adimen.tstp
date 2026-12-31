@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest6831, conjecture,
+	(?[FM]: 
+		(
+			~ (
+				p__d__instance(FM,c__FilmMaking)
+			)
+		)
+	)
+).
+

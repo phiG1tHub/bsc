@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest2069, conjecture,
+	(?[DECISION,ACTION]: 
+		(
+			p__refers(DECISION,ACTION)
+		)
+	)
+).
+

@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest5452, conjecture,
+	(?[FINGER]: 
+		(
+			(![HAND]: 
+				(
+					(
+						~ (
+							p__d__instance(HAND,c__Hand)
+						)
+					 |
+						~ (
+							p__part(FINGER,HAND)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

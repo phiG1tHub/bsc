@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest4324, conjecture,
+	(?[P,C]: 
+		(
+			~ (
+				( f__CenterOfCircleFn1(C) = P )
+			)
+		)
+	)
+).
+

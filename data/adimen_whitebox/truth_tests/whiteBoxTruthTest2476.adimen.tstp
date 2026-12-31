@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest2476, conjecture,
+	(?[EXPRESS]: 
+		(
+			p__d__instance(EXPRESS,c__Expressing)
+		)
+	)
+).
+

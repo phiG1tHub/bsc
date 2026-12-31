@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest2754, conjecture,
+	(?[CLOUD]: 
+		(
+			p__d__instance(CLOUD,c__WaterCloud)
+		)
+	)
+).
+

@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest6641, conjecture,
+	(?[PERSON]: 
+		(
+			(![PROP]: 
+				(
+					(
+						~ (
+							p__d__instance(PROP,c__Formula)
+						)
+					 |
+						~ (
+							p__fears(PERSON,PROP)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

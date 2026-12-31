@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest5516, conjecture,
+	(?[AGENT,THING]: 
+		(
+			(
+				(
+					~ (
+						p__wants(AGENT,THING)
+					)
+				)
+			 &
+				(
+					~ (
+						p__desires(AGENT,THING)
+					)
+				)
+			)
+		)
+	)
+).
+

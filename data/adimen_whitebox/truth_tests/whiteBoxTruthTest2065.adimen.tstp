@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest2065, conjecture,
+	(?[DECISION,ACTION]: 
+		(
+			(
+				(
+					p__d__instance(ACTION,c__LegalAction)
+				)
+			 &
+				(
+					p__refers(DECISION,ACTION)
+				)
+			)
+		)
+	)
+).
+

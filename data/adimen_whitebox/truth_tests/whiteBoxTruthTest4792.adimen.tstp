@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest4792, conjecture,
+	(?[SEE,INST]: 
+		(
+			(
+				(
+					p__d__instance(INST,c__Process)
+				)
+			 &
+				(
+					p__d__instance(INST,SEE)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest0802, conjecture,
+	(?[NUMBER]: 
+		(
+			( f__PredecessorFn1(NUMBER) = f__SubtractionFn2(NUMBER,c__1) )
+		)
+	)
+).
+

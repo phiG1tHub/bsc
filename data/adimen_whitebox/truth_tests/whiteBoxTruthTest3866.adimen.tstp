@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest3866, conjecture,
+	(?[DEVICE]: 
+		(
+			(![SOURCE]: 
+				(
+					(
+						~ (
+							p__d__instance(SOURCE,c__Device)
+						)
+					 |
+						~ (
+							p__powerPlant(DEVICE,SOURCE)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

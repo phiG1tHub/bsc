@@ -1,0 +1,48 @@
+fof( whiteBoxTruthTest3491, conjecture,
+	(?[A,S2START,S1START,S1,S2]: 
+		(
+			(
+				~ (
+					p__d__instance(S1START,c__TimePoint)
+				)
+			 |
+				~ (
+					p__d__instance(S2START,c__TimePoint)
+				)
+			 |
+				~ (
+					p__d__instance(A,c__Ambulating)
+				)
+			 |
+				~ (
+					p__subProcess(S1,A)
+				)
+			 |
+				~ (
+					p__d__instance(S1,c__Stepping)
+				)
+			 |
+				~ (
+					p__subProcess(S2,A)
+				)
+			 |
+				~ (
+					p__d__instance(S2,c__Stepping)
+				)
+			 |
+				~ (
+					( S1START = f__BeginFn1(f__WhenFn1(S1)) )
+				)
+			 |
+				~ (
+					( S2START = f__BeginFn1(f__WhenFn1(S2)) )
+				)
+			 |
+				p__before(S1START,S2START)
+			 |
+				p__before(S2START,S1START)
+			)
+		)
+	)
+).
+

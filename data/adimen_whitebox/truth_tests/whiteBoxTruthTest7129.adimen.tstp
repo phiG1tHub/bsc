@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest7129, conjecture,
+	(?[GROUP,NUMBER,TYPE]: 
+		(
+			p__memberTypeCount(GROUP,TYPE,NUMBER)
+		)
+	)
+).
+

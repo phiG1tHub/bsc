@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest7959, conjecture,
+	(?[D,F]: 
+		(
+			(
+				(
+					p__d__instance(D,c__Object)
+				)
+			 &
+				(
+					p__d__instance(F,c__Formula)
+				)
+			 &
+				(
+					p__attribute(D,c__DeviceNormal)
+				)
+			 &
+				(
+					p__hasPurpose(D,F)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest4955, conjecture,
+	(?[U1,A1]: 
+		(
+			p__subOrganization(U1,f__GovernmentFn1(A1))
+		)
+	)
+).
+

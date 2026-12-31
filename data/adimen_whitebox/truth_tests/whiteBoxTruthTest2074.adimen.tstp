@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest2074, conjecture,
+	(?[EVENT,CBO]: 
+		(
+			(
+				(
+					p__d__instance(EVENT,c__Planning)
+				)
+			 &
+				(
+					p__result(EVENT,CBO)
+				)
+			 &
+				(
+					p__d__instance(CBO,c__ContentBearingObject)
+				)
+			)
+		)
+	)
+).
+

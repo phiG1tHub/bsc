@@ -1,0 +1,20 @@
+{
+  "extends": "symbol_similarity_adimen_1000_queues.json",
+  "runner": {
+    "experiment_label": "adimen-1000-symbol-similarity-numberbatch-mean-vector",
+    "timeout": 15,
+    "jobs": 16,
+    "interactive_prover_flags": [
+      "--sup_passive_queue_type", "priority_queues",
+      "--sup_passive_queues", "[[+age];[-num_symb];[+external_score]]",
+      "--sup_passive_queues_freq", "[1;5;5]"
+    ]
+  },
+  "agent": {
+    "options": {
+      "clause_heuristic": "symbol_similarity",
+      "symbol_top_n": 0,
+      "symbol_score_aggregation": "mean_vector"
+    }
+  }
+}

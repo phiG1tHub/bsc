@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest5578, conjecture,
+	(?[W,T]: 
+		(
+			~ (
+				p__third(T,W)
+			)
+		)
+	)
+).
+

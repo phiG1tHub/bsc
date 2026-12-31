@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest7394, conjecture,
+	(?[P,D]: 
+		(
+			p__birthdate(P,D)
+		)
+	)
+).
+

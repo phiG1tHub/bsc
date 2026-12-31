@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest1409, conjecture,
+	(?[TIME1,TIME2,SITUATION]: 
+		(
+			(
+				~ (
+					p__d__instance(SITUATION,c__Formula)
+				)
+			 |
+				~ (
+					p__d__instance(TIME1,c__TimePosition)
+				)
+			 |
+				~ (
+					p__d__instance(TIME2,c__TimePosition)
+				)
+			 |
+				~ (
+					p__holdsDuring(TIME1,SITUATION)
+				)
+			 |
+				~ (
+					p__temporalPart(TIME2,TIME1)
+				)
+			)
+		)
+	)
+).
+

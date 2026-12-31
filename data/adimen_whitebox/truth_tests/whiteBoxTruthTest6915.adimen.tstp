@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest6915, conjecture,
+	(?[PERSON,FIELD,LEARN]: 
+		(
+			(
+				(
+					p__d__instance(LEARN,c__Learning)
+				)
+			 &
+				(
+					p__agent(LEARN,PERSON)
+				)
+			 &
+				(
+					p__realization(LEARN,FIELD)
+				)
+			)
+		)
+	)
+).
+

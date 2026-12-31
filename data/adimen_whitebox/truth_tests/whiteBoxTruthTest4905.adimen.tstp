@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest4905, conjecture,
+	(?[AREA,POPULATION]: 
+		(
+			( POPULATION = f__CardinalityFn1(f__ResidentFn1(AREA)) )
+		)
+	)
+).
+

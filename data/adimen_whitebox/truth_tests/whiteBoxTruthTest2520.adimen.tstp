@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest2520, conjecture,
+	(?[COOPERATE]: 
+		(
+			~ (
+				p__d__instance(COOPERATE,c__Cooperation)
+			)
+		)
+	)
+).
+

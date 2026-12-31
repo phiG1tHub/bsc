@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest5850, conjecture,
+	(?[S]: 
+		(
+			~ (
+				p__d__instance(S,c__MotionPictureScene)
+			)
+		)
+	)
+).
+

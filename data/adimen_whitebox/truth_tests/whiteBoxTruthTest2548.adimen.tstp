@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest2548, conjecture,
+	(?[BATTLE]: 
+		(
+			(![ATTACK]: 
+				(
+					(
+						~ (
+							p__d__instance(ATTACK,c__ViolentContest)
+						)
+					 |
+						~ (
+							p__subProcess(ATTACK,BATTLE)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

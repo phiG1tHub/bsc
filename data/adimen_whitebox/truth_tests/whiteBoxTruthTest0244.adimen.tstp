@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest0244, conjecture,
+	(?[PROCESS]: 
+		(
+			p__d__instance(PROCESS,c__IntentionalProcess)
+		)
+	)
+).
+

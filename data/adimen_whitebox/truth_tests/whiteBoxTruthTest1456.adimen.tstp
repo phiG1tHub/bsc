@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest1456, conjecture,
+	(?[PROC,TIME]: 
+		(
+			~ (
+				p__before(TIME,f__BeginFn1(f__WhenFn1(PROC)))
+			)
+		)
+	)
+).
+

@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest1453, conjecture,
+	(?[TIME1,TIME2,TIME]: 
+		(
+			(
+				~ (
+					p__d__instance(TIME,c__TimePoint)
+				)
+			 |
+				~ (
+					p__beforeOrEqual(TIME1,TIME)
+				)
+			 |
+				~ (
+					p__beforeOrEqual(TIME,TIME2)
+				)
+			)
+		)
+	)
+).
+

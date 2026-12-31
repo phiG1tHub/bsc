@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest5138, conjecture,
+	(?[L]: 
+		(
+			(![S,O]: 
+				(
+					(
+						~ (
+							p__d__instance(S,c__SelfConnectedObject)
+						)
+					 |
+						~ (
+							p__surface(S,O)
+						)
+					 |
+						~ (
+							p__d__instance(O,c__Organ)
+						)
+					 |
+						~ (
+							p__located(L,S)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

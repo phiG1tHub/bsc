@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest1108, conjecture,
+	(?[GRAPH,PATHCLASS]: 
+		(
+			(
+				(
+					p__d__instance(GRAPH,c__Graph)
+				)
+			 &
+				(
+					p__d__subclass(PATHCLASS,c__GraphPath)
+				)
+			 &
+				(
+					( f__MinimalCutSetFn1(GRAPH) = PATHCLASS )
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest5710, conjecture,
+	(?[PROP]: 
+		(
+			(![CLAUSE]: 
+				(
+					(
+						~ (
+							p__d__instance(CLAUSE,c__ContentBearingPhysical)
+						)
+					 |
+						~ (
+							p__containsInformation(CLAUSE,PROP)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

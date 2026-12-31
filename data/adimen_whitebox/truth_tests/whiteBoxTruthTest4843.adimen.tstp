@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest4843, conjecture,
+	(?[SPORT]: 
+		(
+			p__d__subclass(SPORT,c__Sport)
+		)
+	)
+).
+

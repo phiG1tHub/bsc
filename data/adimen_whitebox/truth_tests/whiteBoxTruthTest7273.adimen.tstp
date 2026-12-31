@@ -1,0 +1,32 @@
+fof( whiteBoxTruthTest7273, conjecture,
+	(?[PLACE,OBJ,TIME,REGION]: 
+		(
+			(
+				(
+					p__d__instance(PLACE,c__GeographicArea)
+				)
+			 &
+				(
+					p__d__instance(TIME,c__TimePosition)
+				)
+			 &
+				(
+					p__d__instance(OBJ,c__Object)
+				)
+			 &
+				(
+					p__d__instance(REGION,c__GeographicArea)
+				)
+			 &
+				(
+					p__locatedAtTime(OBJ,TIME,PLACE)
+				)
+			 &
+				(
+					p__geographicSubregion(PLACE,REGION)
+				)
+			)
+		)
+	)
+).
+

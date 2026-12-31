@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest6939, conjecture,
+	(?[P,E]: 
+		(
+			(
+				(
+					p__subProcess(E,P)
+				)
+			 &
+				(
+					p__d__instance(E,c__Eating)
+				)
+			)
+		)
+	)
+).
+

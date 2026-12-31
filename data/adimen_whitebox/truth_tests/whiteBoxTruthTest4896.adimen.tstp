@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest4896, conjecture,
+	(?[PERSON,AREA]: 
+		(
+			~ (
+				p__member(PERSON,f__ResidentFn1(AREA))
+			)
+		)
+	)
+).
+

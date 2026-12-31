@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest5812, conjecture,
+	(?[M]: 
+		(
+			(![P]: 
+				(
+					(
+						~ (
+							p__d__instance(P,c__MakingMusic)
+						)
+					 |
+						~ (
+							p__record(M,P)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

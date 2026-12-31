@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest2644, conjecture,
+	(?[COND]: 
+		(
+			(![COOL]: 
+				(
+					(
+						~ (
+							p__d__instance(COOL,c__Cooling)
+						)
+					 |
+						~ (
+							p__subProcess(COOL,COND)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

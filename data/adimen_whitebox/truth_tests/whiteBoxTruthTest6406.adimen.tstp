@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest6406, conjecture,
+	(?[TRANSPORT]: 
+		(
+			(![CRAFT,REGION]: 
+				(
+					(
+						~ (
+							p__d__instance(CRAFT,c__Spacecraft)
+						)
+					 |
+						~ (
+							p__d__instance(REGION,c__SpaceRegion)
+						)
+					 |
+						~ (
+							p__instrument(TRANSPORT,CRAFT)
+						)
+					 |
+						~ (
+							p__eventLocated(TRANSPORT,REGION)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

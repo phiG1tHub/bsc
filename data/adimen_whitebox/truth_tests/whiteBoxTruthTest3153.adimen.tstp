@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest3153, conjecture,
+	(?[ORG,GOV]: 
+		(
+			p__subOrganization(ORG,GOV)
+		)
+	)
+).
+

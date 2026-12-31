@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest7339, conjecture,
+	(?[WHOLE,PART]: 
+		(
+			~ (
+				p__typicalPart(PART,WHOLE)
+			)
+		)
+	)
+).
+

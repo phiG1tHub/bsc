@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest6108, conjecture,
+	(?[SERMON]: 
+		(
+			p__d__instance(SERMON,c__Sermon)
+		)
+	)
+).
+

@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest2163, conjecture,
+	(?[INJECT,SUBSTANCE,ANIMAL]: 
+		(
+			(
+				(
+					p__patient(INJECT,SUBSTANCE)
+				)
+			 &
+				(
+					p__d__instance(SUBSTANCE,c__BiologicallyActiveSubstance)
+				)
+			 &
+				(
+					p__attribute(SUBSTANCE,c__Liquid)
+				)
+			 &
+				(
+					p__destination(INJECT,ANIMAL)
+				)
+			 &
+				(
+					p__d__instance(ANIMAL,c__Animal)
+				)
+			)
+		)
+	)
+).
+

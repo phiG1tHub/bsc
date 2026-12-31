@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest1623, conjecture,
+	(?[CLASS,INTERVAL,TIME]: 
+		(
+			(
+				(
+					p__d__instance(TIME,c__TimeInterval)
+				)
+			 &
+				(
+					p__d__instance(TIME,CLASS)
+				)
+			 &
+				(
+					p__starts(TIME,INTERVAL)
+				)
+			)
+		)
+	)
+).
+

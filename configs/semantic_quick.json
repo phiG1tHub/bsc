@@ -1,0 +1,13 @@
+{
+  "extends": "semantic_cpu.json",
+  "runner": {
+    "experiment_label": "semantic-quick",
+    "timeout": 10,
+    "limit": 5
+  },
+  "agent": {
+    "options": {
+      "semantic_picks": 2
+    }
+  }
+}

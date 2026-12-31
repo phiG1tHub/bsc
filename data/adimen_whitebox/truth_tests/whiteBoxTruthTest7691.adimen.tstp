@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest7691, conjecture,
+	(?[OBJ,MEAS]: 
+		(
+			~ (
+				p__voltageMeasure(OBJ,MEAS)
+			)
+		)
+	)
+).
+

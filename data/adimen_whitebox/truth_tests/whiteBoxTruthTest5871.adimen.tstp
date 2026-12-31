@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest5871, conjecture,
+	(?[TEXT,INT1,VOLUME1]: 
+		(
+			( f__SeriesVolumeFn2(TEXT,INT1) = VOLUME1 )
+		)
+	)
+).
+

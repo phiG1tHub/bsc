@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest1113, conjecture,
+	(?[GRAPH,PATHCLASS]: 
+		(
+			( f__MinimalCutSetFn1(GRAPH) = PATHCLASS )
+		)
+	)
+).
+

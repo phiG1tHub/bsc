@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest1719, conjecture,
+	(?[OBJ2,OBJ1,PART]: 
+		(
+			(
+				~ (
+					p__d__instance(OBJ2,c__Object)
+				)
+			 |
+				~ (
+					p__d__instance(OBJ1,c__Object)
+				)
+			 |
+				~ (
+					p__d__instance(PART,c__Object)
+				)
+			 |
+				~ (
+					p__interiorPart(OBJ1,OBJ2)
+				)
+			 |
+				~ (
+					p__superficialPart(PART,OBJ2)
+				)
+			)
+		)
+	)
+).
+

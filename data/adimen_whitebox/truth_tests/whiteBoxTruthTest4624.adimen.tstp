@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest4624, conjecture,
+	(?[PLACE,AGENT]: 
+		(
+			~ (
+				p__postContactSite(PLACE,AGENT)
+			)
+		)
+	)
+).
+

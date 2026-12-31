@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest2193, conjecture,
+	(?[TRANS,DEVICE]: 
+		(
+			(
+				(
+					p__d__instance(DEVICE,c__TransportationDevice)
+				)
+			 &
+				(
+					p__instrument(TRANS,DEVICE)
+				)
+			)
+		)
+	)
+).
+

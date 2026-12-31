@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest5695, conjecture,
+	(?[AGENT,CONTENT]: 
+		(
+			(
+				~ (
+					p__d__instance(CONTENT,c__Agreement)
+				)
+			 |
+				~ (
+					p__d__instance(AGENT,c__CognitiveAgent)
+				)
+			 |
+				~ (
+					p__partyToAgreement(AGENT,CONTENT)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest2238, conjecture,
+	(?[DEST,AGENT,RETURN]: 
+		(
+			(![GIVE]: 
+				(
+					(
+						~ (
+							p__d__instance(GIVE,c__Giving)
+						)
+					 |
+						~ (
+							p__agent(GIVE,DEST)
+						)
+					 |
+						~ (
+							p__destination(GIVE,AGENT)
+						)
+					 |
+						~ (
+							p__earlier(f__WhenFn1(GIVE),f__WhenFn1(RETURN))
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

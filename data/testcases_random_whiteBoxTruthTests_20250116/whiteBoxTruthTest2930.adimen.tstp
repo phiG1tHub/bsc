@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest2930, conjecture,
+	(?[PRODUCT]: 
+		(
+			(![MANUFACTURE]: 
+				(
+					(
+						~ (
+							p__d__instance(MANUFACTURE,c__Manufacture)
+						)
+					 |
+						~ (
+							p__result(MANUFACTURE,PRODUCT)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

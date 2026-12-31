@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest3386, conjecture,
+	(?[OBJ,SURFACE,ATTRIBUTE]: 
+		(
+			(
+				(
+					p__d__instance(OBJ,c__SelfConnectedObject)
+				)
+			 &
+				(
+					p__d__instance(SURFACE,c__SelfConnectedObject)
+				)
+			 &
+				(
+					p__d__instance(ATTRIBUTE,c__TextureAttribute)
+				)
+			 &
+				(
+					p__attribute(OBJ,ATTRIBUTE)
+				)
+			 &
+				(
+					p__surface(SURFACE,OBJ)
+				)
+			)
+		)
+	)
+).
+

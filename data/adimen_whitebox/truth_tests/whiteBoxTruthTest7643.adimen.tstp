@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest7643, conjecture,
+	(?[X]: 
+		(
+			~ (
+				p__d__instance(X,c__ElectricalPlug)
+			)
+		)
+	)
+).
+

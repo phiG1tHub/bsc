@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest4267, conjecture,
+	(?[LINE,CIRCLE]: 
+		(
+			(
+				~ (
+					p__d__instance(CIRCLE,c__TwoDimensionalFigure)
+				)
+			 |
+				~ (
+					p__d__instance(LINE,c__OneDimensionalFigure)
+				)
+			 |
+				~ (
+					p__tangent(LINE,CIRCLE)
+				)
+			)
+		)
+	)
+).
+

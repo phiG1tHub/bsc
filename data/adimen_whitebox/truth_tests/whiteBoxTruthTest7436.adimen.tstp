@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest7436, conjecture,
+	(?[S3,S1,S2]: 
+		(
+			( S3 = f__StringConcatenateFn2(S1,S2) )
+		)
+	)
+).
+

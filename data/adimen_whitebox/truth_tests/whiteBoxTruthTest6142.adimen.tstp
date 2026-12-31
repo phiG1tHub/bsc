@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest6142, conjecture,
+	(?[RESOLUTION]: 
+		(
+			p__d__instance(RESOLUTION,c__Resolution)
+		)
+	)
+).
+

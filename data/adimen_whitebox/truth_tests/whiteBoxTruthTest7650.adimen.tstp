@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest7650, conjecture,
+	(?[OUTLET]: 
+		(
+			p__d__instance(OUTLET,c__ElectricalOutlet)
+		)
+	)
+).
+

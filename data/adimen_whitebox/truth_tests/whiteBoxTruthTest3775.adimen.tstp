@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest3775, conjecture,
+	(?[PROC]: 
+		(
+			~ (
+				p__d__instance(PROC,c__Urination)
+			)
+		)
+	)
+).
+

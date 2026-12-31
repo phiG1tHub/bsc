@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest2906, conjecture,
+	(?[PUB1,DATE1]: 
+		(
+			~ (
+				p__date(PUB1,DATE1)
+			)
+		)
+	)
+).
+

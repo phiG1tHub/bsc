@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest6512, conjecture,
+	(?[S]: 
+		(
+			(![A]: 
+				(
+					(
+						~ (
+							p__d__instance(A,c__Agent)
+						)
+					 |
+						~ (
+							p__agent(S,A)
+						)
+					 |
+						~ (
+							p__experiencer(S,A)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

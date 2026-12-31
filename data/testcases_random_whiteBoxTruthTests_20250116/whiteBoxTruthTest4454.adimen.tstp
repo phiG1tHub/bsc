@@ -1,0 +1,36 @@
+fof( whiteBoxTruthTest4454, conjecture,
+	(?[W]: 
+		(
+			(![M,H,S]: 
+				(
+					(
+						~ (
+							p__d__instance(M,c__Making)
+						)
+					 |
+						~ (
+							p__result(M,W)
+						)
+					 |
+						~ (
+							p__resource(M,H)
+						)
+					 |
+						~ (
+							p__part(H,S)
+						)
+					 |
+						~ (
+							p__d__instance(H,c__Hair)
+						)
+					 |
+						~ (
+							p__d__instance(S,c__Sheep)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

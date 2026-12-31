@@ -1,0 +1,40 @@
+fof( whiteBoxTruthTest5593, conjecture,
+	(?[WHOLE,MOST,HALF,NUMBER1,NUMBER2,UNIT]: 
+		(
+			(
+				(
+					p__d__instance(HALF,c__Object)
+				)
+			 &
+				(
+					p__d__instance(UNIT,c__UnitOfMeasure)
+				)
+			 &
+				(
+					p__d__instance(NUMBER1,c__RealNumber)
+				)
+			 &
+				(
+					p__d__instance(NUMBER2,c__RealNumber)
+				)
+			 &
+				(
+					p__half(HALF,WHOLE)
+				)
+			 &
+				(
+					p__measure(HALF,f__MeasureFn2(NUMBER1,UNIT))
+				)
+			 &
+				(
+					p__measure(MOST,f__MeasureFn2(NUMBER2,UNIT))
+				)
+			 &
+				(
+					p__greaterThan(NUMBER2,NUMBER1)
+				)
+			)
+		)
+	)
+).
+

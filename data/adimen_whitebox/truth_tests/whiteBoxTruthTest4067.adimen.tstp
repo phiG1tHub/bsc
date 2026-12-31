@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest4067, conjecture,
+	(?[F,L]: 
+		(
+			(
+				(
+					p__d__instance(L,c__Lens)
+				)
+			 &
+				(
+					p__patient(F,L)
+				)
+			)
+		)
+	)
+).
+

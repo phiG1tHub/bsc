@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest3657, conjecture,
+	(?[M,W]: 
+		(
+			(
+				(
+					p__d__instance(W,c__WaterVehicle)
+				)
+			 &
+				(
+					p__part(M,W)
+				)
+			)
+		)
+	)
+).
+

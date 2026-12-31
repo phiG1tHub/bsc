@@ -1,0 +1,70 @@
+fof( whiteBoxTruthTest1075, conjecture,
+	(?[PATH,ARC1,SUM,SUBPATH,NUMBER1]: 
+		(
+			(
+				~ (
+					p__d__instance(PATH,c__GraphPath)
+				)
+			 |
+				~ (
+					p__d__instance(SUM,c__Quantity)
+				)
+			 |
+				~ (
+					p__d__instance(SUBPATH,c__GraphPath)
+				)
+			 |
+				~ (
+					p__d__instance(ARC1,c__GraphArc)
+				)
+			 |
+				~ (
+					p__d__instance(NUMBER1,c__Quantity)
+				)
+			 |
+				~ (
+					( f__PathWeightFn1(PATH) = SUM )
+				)
+			 |
+				~ (
+					p__subGraph(SUBPATH,PATH)
+				)
+			 |
+				~ (
+					p__graphPart(ARC1,PATH)
+				)
+			 |
+				~ (
+					p__arcWeight(ARC1,NUMBER1)
+				)
+			 |
+				(?[ARC2]: 
+					(
+						(
+							(
+								p__d__instance(ARC2,c__GraphElement)
+							)
+						 &
+							(
+								p__graphPart(ARC2,PATH)
+							)
+						 &
+							(
+								~ (
+									p__graphPart(ARC2,SUBPATH)
+								)
+							)
+						 &
+							(
+								~ (
+									( ARC2 = ARC1 )
+								)
+							)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

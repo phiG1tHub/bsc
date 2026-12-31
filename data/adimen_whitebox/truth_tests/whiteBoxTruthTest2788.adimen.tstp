@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest2788, conjecture,
+	(?[STRUCTURE]: 
+		(
+			(![PROC]: 
+				(
+					(
+						~ (
+							p__d__instance(PROC,c__PathologicProcess)
+						)
+					 |
+						~ (
+							p__result(PROC,STRUCTURE)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

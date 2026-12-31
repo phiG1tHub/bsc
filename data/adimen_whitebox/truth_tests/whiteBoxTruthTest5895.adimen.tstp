@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest5895, conjecture,
+	(?[CHAPTER,BOOK]: 
+		(
+			(
+				(
+					p__d__instance(BOOK,c__Book)
+				)
+			 &
+				(
+					p__subsumesContentInstance(BOOK,CHAPTER)
+				)
+			)
+		)
+	)
+).
+

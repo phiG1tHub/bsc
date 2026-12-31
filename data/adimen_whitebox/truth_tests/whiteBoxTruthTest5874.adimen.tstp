@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest5874, conjecture,
+	(?[SERIES]: 
+		(
+			~ (
+				p__d__subclass(SERIES,c__Series)
+			)
+		)
+	)
+).
+

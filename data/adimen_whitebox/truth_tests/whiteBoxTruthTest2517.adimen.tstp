@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest2517, conjecture,
+	(?[DECLARE,PROP,NORM]: 
+		(
+			~ (
+				p__deprivesNorm(DECLARE,PROP,NORM)
+			)
+		)
+	)
+).
+

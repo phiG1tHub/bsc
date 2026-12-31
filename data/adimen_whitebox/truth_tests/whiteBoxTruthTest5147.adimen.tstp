@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest5147, conjecture,
+	(?[T,M,B]: 
+		(
+			(
+				(
+					p__d__instance(M,c__Muscle)
+				)
+			 &
+				(
+					p__d__instance(B,c__Bone)
+				)
+			 &
+				(
+					p__connects(T,M,B)
+				)
+			)
+		)
+	)
+).
+

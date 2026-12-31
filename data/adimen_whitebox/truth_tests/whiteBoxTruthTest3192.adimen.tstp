@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest3192, conjecture,
+	(?[ITEM]: 
+		(
+			(
+				(
+					~ (
+						p__d__instance(ITEM,c__Sentence)
+					)
+				)
+			 &
+				(
+					~ (
+						p__d__instance(ITEM,c__Proposition)
+					)
+				)
+			)
+		)
+	)
+).
+

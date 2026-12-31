@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest4370, conjecture,
+	(?[P,G]: 
+		(
+			(![H]: 
+				(
+					(
+						~ (
+							p__d__instance(H,c__Hand)
+						)
+					 |
+						~ (
+							p__part(H,P)
+						)
+					 |
+						~ (
+							p__meetsSpatially(G,H)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

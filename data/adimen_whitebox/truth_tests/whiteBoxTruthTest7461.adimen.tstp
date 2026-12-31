@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest7461, conjecture,
+	(?[PLACE,FLRCODE]: 
+		(
+			~ (
+				p__floorCode(FLRCODE,PLACE)
+			)
+		)
+	)
+).
+

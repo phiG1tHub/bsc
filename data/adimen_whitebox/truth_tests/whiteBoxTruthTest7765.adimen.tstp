@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest7765, conjecture,
+	(?[WATER]: 
+		(
+			~ (
+				p__attribute(WATER,c__WarmTemperature)
+			)
+		)
+	)
+).
+

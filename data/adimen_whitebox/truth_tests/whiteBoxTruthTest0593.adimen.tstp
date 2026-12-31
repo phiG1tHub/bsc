@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest0593, conjecture,
+	(?[RELATION,CLASS]: 
+		(
+			p__totalOrderingOn(RELATION,CLASS)
+		)
+	)
+).
+

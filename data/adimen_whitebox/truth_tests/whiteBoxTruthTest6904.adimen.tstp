@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest6904, conjecture,
+	(?[X]: 
+		(
+			~ (
+				p__attribute(X,c__Accountant)
+			)
+		)
+	)
+).
+

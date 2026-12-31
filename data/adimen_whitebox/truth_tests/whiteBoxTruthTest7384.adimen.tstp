@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest7384, conjecture,
+	(?[INDIV,PLACE]: 
+		(
+			(
+				~ (
+					p__d__instance(PLACE,c__Object)
+				)
+			 |
+				~ (
+					p__d__instance(INDIV,c__Animal)
+				)
+			 |
+				~ (
+					p__birthplace(INDIV,PLACE)
+				)
+			)
+		)
+	)
+).
+

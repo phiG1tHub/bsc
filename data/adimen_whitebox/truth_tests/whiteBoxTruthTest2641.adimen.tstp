@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest2641, conjecture,
+	(?[BOIL]: 
+		(
+			~ (
+				p__d__instance(BOIL,c__Boiling)
+			)
+		)
+	)
+).
+

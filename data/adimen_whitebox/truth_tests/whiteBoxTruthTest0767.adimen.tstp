@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest0767, conjecture,
+	(?[OBJ1,OBJ2]: 
+		(
+			(
+				~ (
+					p__d__instance(OBJ2,c__ContentBearingPhysical)
+				)
+			 |
+				~ (
+					p__d__instance(OBJ1,c__ContentBearingPhysical)
+				)
+			 |
+				~ (
+					p__equivalentContentInstance(OBJ1,OBJ2)
+				)
+			)
+		)
+	)
+).
+

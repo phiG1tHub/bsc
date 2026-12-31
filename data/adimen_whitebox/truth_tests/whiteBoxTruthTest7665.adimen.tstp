@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest7665, conjecture,
+	(?[X]: 
+		(
+			p__d__instance(X,c__Wheelchair)
+		)
+	)
+).
+

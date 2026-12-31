@@ -1,0 +1,38 @@
+fof( whiteBoxTruthTest4158, conjecture,
+	(?[CHAIR,PERSON1,PERSON2]: 
+		(
+			(
+				(
+					p__d__instance(PERSON1,c__Human)
+				)
+			 &
+				(
+					p__d__instance(PERSON2,c__Human)
+				)
+			 &
+				(
+					p__attribute(PERSON1,c__Sitting)
+				)
+			 &
+				(
+					p__attribute(PERSON2,c__Sitting)
+				)
+			 &
+				(
+					p__located(PERSON1,CHAIR)
+				)
+			 &
+				(
+					p__located(PERSON2,CHAIR)
+				)
+			 &
+				(
+					~ (
+						( PERSON1 = PERSON2 )
+					)
+				)
+			)
+		)
+	)
+).
+

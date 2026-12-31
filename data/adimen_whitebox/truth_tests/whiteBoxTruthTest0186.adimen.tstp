@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest0186, conjecture,
+	(?[TIME]: 
+		(
+			p__d__instance(TIME,c__TimePosition)
+		)
+	)
+).
+

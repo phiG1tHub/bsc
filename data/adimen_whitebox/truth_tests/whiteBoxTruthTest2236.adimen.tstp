@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest2236, conjecture,
+	(?[DEST,AGENT,RETURN]: 
+		(
+			(
+				(
+					p__d__instance(AGENT,c__Agent)
+				)
+			 &
+				(
+					p__d__instance(DEST,c__Agent)
+				)
+			 &
+				(
+					p__d__instance(RETURN,c__GivingBack)
+				)
+			 &
+				(
+					p__agent(RETURN,AGENT)
+				)
+			 &
+				(
+					p__destination(RETURN,DEST)
+				)
+			)
+		)
+	)
+).
+

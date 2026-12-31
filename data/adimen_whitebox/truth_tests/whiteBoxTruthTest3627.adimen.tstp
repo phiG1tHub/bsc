@@ -1,0 +1,40 @@
+fof( whiteBoxTruthTest3627, conjecture,
+	(?[G,GUN,P,S,B]: 
+		(
+			(
+				~ (
+					p__d__instance(GUN,c__Physical)
+				)
+			 |
+				~ (
+					p__d__instance(G,c__Gun)
+				)
+			 |
+				~ (
+					p__d__instance(B,c__GunBarrel)
+				)
+			 |
+				~ (
+					p__part(B,G)
+				)
+			 |
+				~ (
+					p__d__instance(S,c__Shooting)
+				)
+			 |
+				~ (
+					p__instrument(S,GUN)
+				)
+			 |
+				~ (
+					p__patient(S,P)
+				)
+			 |
+				~ (
+					p__d__instance(P,c__Projectile)
+				)
+			)
+		)
+	)
+).
+

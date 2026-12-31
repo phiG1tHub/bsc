@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest2312, conjecture,
+	(?[AGENT,OBJ,KEEP]: 
+		(
+			(![PUT]: 
+				(
+					(
+						~ (
+							p__d__instance(PUT,c__Putting)
+						)
+					 |
+						~ (
+							p__agent(PUT,AGENT)
+						)
+					 |
+						~ (
+							p__patient(PUT,OBJ)
+						)
+					 |
+						~ (
+							p__earlier(f__WhenFn1(PUT),f__WhenFn1(KEEP))
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

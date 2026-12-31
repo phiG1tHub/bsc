@@ -1,0 +1,44 @@
+fof( whiteBoxTruthTest5736, conjecture,
+	(?[C]: 
+		(
+			(![SP,SERVICE,CUST]: 
+				(
+					(
+						~ (
+							p__d__instance(SERVICE,c__CognitiveAgent)
+						)
+					 |
+						~ (
+							p__d__instance(CUST,c__CognitiveAgent)
+						)
+					 |
+						~ (
+							p__d__instance(SP,c__ServiceProcess)
+						)
+					 |
+						~ (
+							p__realization(SP,C)
+						)
+					 |
+						~ (
+							p__serviceProvider(SP,SERVICE)
+						)
+					 |
+						~ (
+							p__serviceRecipient(SP,CUST)
+						)
+					 |
+						~ (
+							p__partyToAgreement(SERVICE,C)
+						)
+					 |
+						~ (
+							p__partyToAgreement(CUST,C)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

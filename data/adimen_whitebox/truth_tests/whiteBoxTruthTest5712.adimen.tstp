@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest5712, conjecture,
+	(?[AGREEMENT]: 
+		(
+			p__property(AGREEMENT,c__ActiveAgreement)
+		)
+	)
+).
+

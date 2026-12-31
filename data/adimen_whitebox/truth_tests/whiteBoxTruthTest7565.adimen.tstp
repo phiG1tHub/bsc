@@ -1,0 +1,40 @@
+fof( whiteBoxTruthTest7565, conjecture,
+	(?[OBJ,I]: 
+		(
+			(![HEAT,IRON,PART]: 
+				(
+					(
+						~ (
+							p__d__instance(PART,c__Object)
+						)
+					 |
+						~ (
+							p__d__instance(IRON,c__Physical)
+						)
+					 |
+						~ (
+							p__superficialPart(PART,OBJ)
+						)
+					 |
+						~ (
+							p__d__instance(HEAT,c__Heating)
+						)
+					 |
+						~ (
+							p__patient(HEAT,IRON)
+						)
+					 |
+						~ (
+							p__patient(I,PART)
+						)
+					 |
+						~ (
+							p__instrument(I,IRON)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

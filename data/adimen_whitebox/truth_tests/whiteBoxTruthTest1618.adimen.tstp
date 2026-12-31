@@ -1,0 +1,32 @@
+fof( whiteBoxTruthTest1618, conjecture,
+	(?[TIME1,TIME2]: 
+		(
+			(
+				(
+					~ (
+						p__meetsTemporally(TIME1,TIME2)
+					)
+				)
+			 &
+				(
+					~ (
+						p__meetsTemporally(TIME2,TIME1)
+					)
+				)
+			 &
+				(
+					~ (
+						p__earlier(TIME1,TIME2)
+					)
+				)
+			 &
+				(
+					~ (
+						p__earlier(TIME2,TIME1)
+					)
+				)
+			)
+		)
+	)
+).
+

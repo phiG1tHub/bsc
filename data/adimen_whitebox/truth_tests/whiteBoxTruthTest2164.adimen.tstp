@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest2164, conjecture,
+	(?[SUB]: 
+		(
+			p__d__instance(SUB,c__Substituting)
+		)
+	)
+).
+

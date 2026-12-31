@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest1023, conjecture,
+	(?[GRAPH]: 
+		(
+			(![LOOP]: 
+				(
+					(
+						~ (
+							p__d__instance(LOOP,c__GraphElement)
+						)
+					 |
+						~ (
+							p__d__instance(LOOP,c__GraphCircuit)
+						)
+					 |
+						~ (
+							p__graphPart(LOOP,GRAPH)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest6743, conjecture,
+	(?[EM]: 
+		(
+			p__d__instance(EM,c__EyeMotion)
+		)
+	)
+).
+

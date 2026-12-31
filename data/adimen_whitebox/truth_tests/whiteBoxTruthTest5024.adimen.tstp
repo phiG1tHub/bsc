@@ -1,0 +1,36 @@
+fof( whiteBoxTruthTest5024, conjecture,
+	(?[WATER]: 
+		(
+			(![SYNTHESIS,HYDROGEN,OXYGEN]: 
+				(
+					(
+						~ (
+							p__d__instance(SYNTHESIS,c__ChemicalSynthesis)
+						)
+					 |
+						~ (
+							p__resource(SYNTHESIS,HYDROGEN)
+						)
+					 |
+						~ (
+							p__d__instance(HYDROGEN,c__Hydrogen)
+						)
+					 |
+						~ (
+							p__resource(SYNTHESIS,OXYGEN)
+						)
+					 |
+						~ (
+							p__d__instance(OXYGEN,c__Oxygen)
+						)
+					 |
+						~ (
+							p__result(SYNTHESIS,WATER)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

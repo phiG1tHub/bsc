@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest6687, conjecture,
+	(?[ATTRIBUTE]: 
+		(
+			p__d__instance(ATTRIBUTE,c__PoliticoEconomicAttribute)
+		)
+	)
+).
+

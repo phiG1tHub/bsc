@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest6094, conjecture,
+	(?[AGENT,PROCESS]: 
+		(
+			(
+				(
+					p__d__instance(PROCESS,c__Process)
+				)
+			 &
+				(
+					p__d__instance(AGENT,c__Agent)
+				)
+			 &
+				(
+					p__commentator(AGENT,PROCESS)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest5029, conjecture,
+	(?[OIL]: 
+		(
+			(![MIX,WATER]: 
+				(
+					(
+						~ (
+							p__d__instance(MIX,c__Mixture)
+						)
+					 |
+						~ (
+							p__part(WATER,MIX)
+						)
+					 |
+						~ (
+							p__d__instance(WATER,c__Water)
+						)
+					 |
+						~ (
+							p__part(OIL,MIX)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest5587, conjecture,
+	(?[W,Q]: 
+		(
+			p__quarter(Q,W)
+		)
+	)
+).
+

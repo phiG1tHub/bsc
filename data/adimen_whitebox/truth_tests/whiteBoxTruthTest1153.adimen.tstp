@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest1153, conjecture,
+	(?[NUMBER,UNIT,QUANT]: 
+		(
+			( f__MeasureFn2(NUMBER,UNIT) = QUANT )
+		)
+	)
+).
+

@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest4922, conjecture,
+	(?[PARK]: 
+		(
+			(![GOV]: 
+				(
+					(
+						~ (
+							p__d__instance(GOV,c__Government)
+						)
+					 |
+						~ (
+							p__possesses(GOV,PARK)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

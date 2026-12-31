@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest7618, conjecture,
+	(?[OBJ]: 
+		(
+			p__color(OBJ,c__White)
+		)
+	)
+).
+

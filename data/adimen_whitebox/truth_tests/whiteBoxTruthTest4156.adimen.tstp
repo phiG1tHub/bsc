@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest4156, conjecture,
+	(?[CHAIR]: 
+		(
+			p__d__instance(CHAIR,c__Chair)
+		)
+	)
+).
+

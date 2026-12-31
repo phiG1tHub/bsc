@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest6334, conjecture,
+	(?[FLY]: 
+		(
+			p__d__instance(FLY,c__Flying)
+		)
+	)
+).
+

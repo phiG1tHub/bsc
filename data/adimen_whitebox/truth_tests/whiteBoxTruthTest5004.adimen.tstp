@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest5004, conjecture,
+	(?[CA]: 
+		(
+			~ (
+				p__d__instance(CA,c__ChemicalAcid)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest6922, conjecture,
+	(?[WORK]: 
+		(
+			~ (
+				p__d__subclass(WORK,c__IntentionalProcess)
+			)
+		)
+	)
+).
+

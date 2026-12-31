@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest3112, conjecture,
+	(?[ORG1,ORG2,PARENT]: 
+		(
+			(
+				(
+					p__d__instance(ORG2,c__Organism)
+				)
+			 &
+				(
+					p__d__instance(ORG1,c__Organism)
+				)
+			 &
+				(
+					p__d__instance(PARENT,c__Organism)
+				)
+			 &
+				(
+					p__sibling(ORG1,ORG2)
+				)
+			 &
+				(
+					p__parent(ORG1,PARENT)
+				)
+			)
+		)
+	)
+).
+

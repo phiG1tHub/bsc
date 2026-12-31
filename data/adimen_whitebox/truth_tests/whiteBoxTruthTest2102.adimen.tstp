@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest2102, conjecture,
+	(?[MOTION,OBJ]: 
+		(
+			(
+				~ (
+					p__d__instance(OBJ,c__BodyPart)
+				)
+			 |
+				~ (
+					p__patient(MOTION,OBJ)
+				)
+			)
+		)
+	)
+).
+

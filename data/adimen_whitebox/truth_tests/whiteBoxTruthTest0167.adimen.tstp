@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest0167, conjecture,
+	(?[ATTR1,ATTR2]: 
+		(
+			p__successorAttributeClosure(ATTR1,ATTR2)
+		)
+	)
+).
+

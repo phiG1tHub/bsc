@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest4975, conjecture,
+	(?[CARBON]: 
+		(
+			p__d__instance(CARBON,c__Carbon)
+		)
+	)
+).
+

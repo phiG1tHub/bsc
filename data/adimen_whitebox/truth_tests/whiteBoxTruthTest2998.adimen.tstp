@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest2998, conjecture,
+	(?[DEVICE]: 
+		(
+			(![ATTACH]: 
+				(
+					(
+						~ (
+							p__d__instance(ATTACH,c__Attaching)
+						)
+					 |
+						~ (
+							p__instrument(ATTACH,DEVICE)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

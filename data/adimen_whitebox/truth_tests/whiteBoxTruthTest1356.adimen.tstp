@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest1356, conjecture,
+	(?[OBJ1,TOP]: 
+		(
+			~ (
+				p__top(TOP,OBJ1)
+			)
+		)
+	)
+).
+

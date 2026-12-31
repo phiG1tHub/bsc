@@ -1,0 +1,36 @@
+fof( whiteBoxTruthTest7591, conjecture,
+	(?[X]: 
+		(
+			(![DETECT,SPRINKLER]: 
+				(
+					(
+						~ (
+							p__d__instance(DETECT,c__SelfConnectedObject)
+						)
+					 |
+						~ (
+							p__d__instance(SPRINKLER,c__SelfConnectedObject)
+						)
+					 |
+						~ (
+							p__d__instance(DETECT,c__SmokeDetector)
+						)
+					 |
+						~ (
+							p__d__instance(SPRINKLER,c__WaterSprinkler)
+						)
+					 |
+						~ (
+							p__member(DETECT,X)
+						)
+					 |
+						~ (
+							p__member(SPRINKLER,X)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

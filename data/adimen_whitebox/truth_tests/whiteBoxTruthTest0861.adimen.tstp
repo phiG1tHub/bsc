@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest0861, conjecture,
+	(?[NUMBER1,NUMBER,NUMBER2]: 
+		(
+			(
+				~ (
+					( NUMBER = NUMBER1 )
+				)
+			 |
+				~ (
+					p__lessThan(NUMBER1,NUMBER2)
+				)
+			)
+		)
+	)
+).
+

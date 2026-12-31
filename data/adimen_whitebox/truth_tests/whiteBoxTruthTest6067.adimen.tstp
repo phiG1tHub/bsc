@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest6067, conjecture,
+	(?[C,PUBLISH,PERIODICAL]: 
+		(
+			(
+				(
+					p__d__instance(PUBLISH,c__Publication)
+				)
+			 &
+				(
+					p__agent(PUBLISH,C)
+				)
+			 &
+				(
+					p__patient(PUBLISH,PERIODICAL)
+				)
+			 &
+				(
+					p__d__instance(PERIODICAL,c__Periodical)
+				)
+			)
+		)
+	)
+).
+

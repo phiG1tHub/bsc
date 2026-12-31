@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest6728, conjecture,
+	(?[A]: 
+		(
+			p__capability(c__Hearing,c__agent,A)
+		)
+	)
+).
+

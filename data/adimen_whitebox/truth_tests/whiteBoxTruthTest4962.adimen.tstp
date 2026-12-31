@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest4962, conjecture,
+	(?[L]: 
+		(
+			(![B,T]: 
+				(
+					(
+						~ (
+							p__possesses(L,B)
+						)
+					 |
+						~ (
+							p__d__instance(B,c__Building)
+						)
+					 |
+						~ (
+							p__d__instance(T,c__Text)
+						)
+					 |
+						~ (
+							p__located(T,B)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

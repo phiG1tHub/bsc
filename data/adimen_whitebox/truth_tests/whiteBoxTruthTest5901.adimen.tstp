@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest5901, conjecture,
+	(?[REPORT]: 
+		(
+			p__d__instance(REPORT,c__Report)
+		)
+	)
+).
+

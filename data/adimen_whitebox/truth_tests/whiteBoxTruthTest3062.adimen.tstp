@@ -1,0 +1,18 @@
+fof( whiteBoxTruthTest3062, conjecture,
+	(?[UNIT,MEMBER,HOME]: 
+		(
+			(
+				(
+					p__member(MEMBER,UNIT)
+				)
+			 &
+				(
+					~ (
+						p__home(MEMBER,HOME)
+					)
+				)
+			)
+		)
+	)
+).
+

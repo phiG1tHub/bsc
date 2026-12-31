@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest1646, conjecture,
+	(?[HOUR]: 
+		(
+			p__d__instance(HOUR,c__Hour)
+		)
+	)
+).
+

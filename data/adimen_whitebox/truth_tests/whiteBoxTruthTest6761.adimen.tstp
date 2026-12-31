@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest6761, conjecture,
+	(?[MULE]: 
+		(
+			~ (
+				p__d__instance(MULE,c__Mule)
+			)
+		)
+	)
+).
+

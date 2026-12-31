@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest1129, conjecture,
+	(?[M,G,AC]: 
+		(
+			(
+				~ (
+					p__d__instance(M,c__UnitOfMeasure)
+				)
+			 |
+				~ (
+					p__d__instance(G,c__Graph)
+				)
+			 |
+				~ (
+					p__d__instance(AC,c__GraphElement)
+				)
+			 |
+				~ (
+					p__graphMeasure(G,M)
+				)
+			)
+		)
+	)
+).
+

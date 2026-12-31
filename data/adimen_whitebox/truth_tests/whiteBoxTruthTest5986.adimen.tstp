@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest5986, conjecture,
+	(?[ROOF]: 
+		(
+			(
+				(
+					p__d__instance(ROOF,c__SelfConnectedObject)
+				)
+			 &
+				(
+					p__d__instance(ROOF,c__Roof)
+				)
+			)
+		)
+	)
+).
+

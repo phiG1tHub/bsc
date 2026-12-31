@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest1288, conjecture,
+	(?[N,QUANT]: 
+		(
+			~ (
+				( QUANT = f__MeasureFn2(N,c__AngularDegree) )
+			)
+		)
+	)
+).
+

@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest6010, conjecture,
+	(?[T]: 
+		(
+			(![F]: 
+				(
+					(
+						~ (
+							p__d__instance(F,c__Object)
+						)
+					 |
+						~ (
+							p__instrument(T,F)
+						)
+					 |
+						~ (
+							p__attribute(F,c__Fluid)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

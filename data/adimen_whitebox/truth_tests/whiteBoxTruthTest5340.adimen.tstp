@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest5340, conjecture,
+	(?[CHEW]: 
+		(
+			(![EAT]: 
+				(
+					(
+						~ (
+							p__d__instance(EAT,c__Eating)
+						)
+					 |
+						~ (
+							p__subProcess(CHEW,EAT)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

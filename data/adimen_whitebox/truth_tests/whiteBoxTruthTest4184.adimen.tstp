@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest4184, conjecture,
+	(?[X]: 
+		(
+			(![SHAPE]: 
+				(
+					(
+						~ (
+							p__attribute(X,SHAPE)
+						)
+					 |
+						~ (
+							p__d__instance(SHAPE,c__Quadrilateral)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

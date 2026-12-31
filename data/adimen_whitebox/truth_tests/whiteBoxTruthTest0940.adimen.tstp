@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest0940, conjecture,
+	(?[AVERAGE,LIST]: 
+		(
+			p__average(LIST,AVERAGE)
+		)
+	)
+).
+

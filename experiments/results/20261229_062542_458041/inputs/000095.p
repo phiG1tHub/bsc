@@ -1,0 +1,36 @@
+fof( whiteBoxTruthTest0630, conjecture,
+	(?[SIT1,SIT2,T1,T2]: 
+		(
+			(
+				(
+					p__d__instance(SIT2,c__Formula)
+				)
+			 &
+				(
+					p__d__instance(SIT1,c__Formula)
+				)
+			 &
+				(
+					p__holdsDuring(T2,SIT2)
+				)
+			 &
+				(
+					p__holdsDuring(T1,SIT1)
+				)
+			 &
+				(
+					p__d__instance(T1,c__TimeInterval)
+				)
+			 &
+				(
+					p__d__instance(T2,c__TimeInterval)
+				)
+			 &
+				(
+					p__causesProposition(SIT1,SIT2)
+				)
+			)
+		)
+	)
+).
+include('../../../../data/adimen.sumo.tstp').

@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest4318, conjecture,
+	(?[C,L]: 
+		(
+			~ (
+				( f__DiameterFn1(C) = L )
+			)
+		)
+	)
+).
+

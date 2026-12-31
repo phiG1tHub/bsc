@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest4460, conjecture,
+	(?[POCKET]: 
+		(
+			p__d__instance(POCKET,c__Pocket)
+		)
+	)
+).
+

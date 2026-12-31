@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest2412, conjecture,
+	(?[READ]: 
+		(
+			(![TEXT,PROP]: 
+				(
+					(
+						~ (
+							p__d__instance(PROP,c__Proposition)
+						)
+					 |
+						~ (
+							p__d__instance(TEXT,c__Text)
+						)
+					 |
+						~ (
+							p__containsInformation(TEXT,PROP)
+						)
+					 |
+						~ (
+							p__realization(READ,PROP)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

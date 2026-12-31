@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest7417, conjecture,
+	(?[CHAR,STRING]: 
+		(
+			~ (
+				p__inString(CHAR,STRING)
+			)
+		)
+	)
+).
+

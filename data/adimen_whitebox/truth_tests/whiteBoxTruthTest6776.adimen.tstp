@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest6776, conjecture,
+	(?[C]: 
+		(
+			(
+				~ (
+					p__d__instance(C,c__Cow)
+				)
+			 |
+				~ (
+					p__attribute(C,c__NonFullyFormed)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest3583, conjecture,
+	(?[H]: 
+		(
+			p__d__instance(H,c__Public)
+		)
+	)
+).
+

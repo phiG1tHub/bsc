@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest4111, conjecture,
+	(?[V,W,A]: 
+		(
+			(
+				(
+					p__d__instance(A,c__CorpuscularObject)
+				)
+			 &
+				(
+					p__d__instance(A,c__Axle)
+				)
+			 &
+				(
+					p__component(A,V)
+				)
+			 &
+				(
+					p__connected(W,A)
+				)
+			)
+		)
+	)
+).
+

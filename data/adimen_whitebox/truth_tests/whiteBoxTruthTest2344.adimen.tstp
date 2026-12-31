@@ -1,0 +1,26 @@
+fof( whiteBoxTruthTest2344, conjecture,
+	(?[PROCESS]: 
+		(
+			(![PATIENT]: 
+				(
+					(
+						~ (
+							p__d__instance(PATIENT,c__Physical)
+						)
+					 |
+						~ (
+							p__patient(PROCESS,PATIENT)
+						)
+					 |
+						~ (
+							p__time(PATIENT,f__BeginFn1(f__WhenFn1(PROCESS)))
+						)
+					 |
+						p__time(PATIENT,f__EndFn1(f__WhenFn1(PROCESS)))
+					)
+				)
+			)
+		)
+	)
+).
+

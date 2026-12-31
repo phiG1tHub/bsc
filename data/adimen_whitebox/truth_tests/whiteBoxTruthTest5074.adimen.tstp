@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest5074, conjecture,
+	(?[FIELD,TREE]: 
+		(
+			(
+				(
+					p__d__instance(TREE,c__BotanicalTree)
+				)
+			 &
+				(
+					p__located(TREE,FIELD)
+				)
+			)
+		)
+	)
+).
+

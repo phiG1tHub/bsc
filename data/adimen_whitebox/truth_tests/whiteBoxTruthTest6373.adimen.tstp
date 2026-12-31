@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest6373, conjecture,
+	(?[OBJ,AXIS]: 
+		(
+			(
+				~ (
+					p__d__instance(OBJ,c__Agent)
+				)
+			 |
+				~ (
+					p__d__instance(AXIS,c__Agent)
+				)
+			 |
+				~ (
+					p__axis(AXIS,OBJ)
+				)
+			)
+		)
+	)
+).
+

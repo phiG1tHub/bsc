@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest2496, conjecture,
+	(?[REQUEST,AGENT,FORMULA]: 
+		(
+			(
+				~ (
+					p__d__instance(AGENT,c__CognitiveAgent)
+				)
+			 |
+				~ (
+					p__d__instance(REQUEST,c__Requesting)
+				)
+			 |
+				~ (
+					p__agent(REQUEST,AGENT)
+				)
+			 |
+				~ (
+					p__patient(REQUEST,FORMULA)
+				)
+			 |
+				~ (
+					p__d__instance(FORMULA,c__Formula)
+				)
+			)
+		)
+	)
+).
+

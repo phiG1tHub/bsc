@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest1986, conjecture,
+	(?[PATH]: 
+		(
+			~ (
+				p__d__instance(PATH,c__PathologicProcess)
+			)
+		)
+	)
+).
+

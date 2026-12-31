@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest4186, conjecture,
+	(?[SHAPE]: 
+		(
+			~ (
+				p__d__instance(SHAPE,c__Quadrilateral)
+			)
+		)
+	)
+).
+

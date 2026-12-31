@@ -1,0 +1,46 @@
+fof( whiteBoxTruthTest7716, conjecture,
+	(?[X,LEVELS,NUM]: 
+		(
+			(
+				(
+					p__d__instance(NUM,c__Integer)
+				)
+			 &
+				(
+					p__d__instance(LEVELS,c__Collection)
+				)
+			 &
+				(
+					(![FLR]: 
+						(
+							(
+								~ (
+									p__d__instance(FLR,c__SelfConnectedObject)
+								)
+							 |
+								~ (
+									p__d__instance(FLR,c__BuildingLevel)
+								)
+							 |
+								~ (
+									p__part(FLR,X)
+								)
+							 |
+								p__member(FLR,LEVELS)
+							)
+						)
+					)
+				)
+			 &
+				(
+					p__memberCount(LEVELS,NUM)
+				)
+			 &
+				(
+					p__greaterThanOrEqualTo(NUM,c__10)
+				)
+			)
+		)
+	)
+).
+

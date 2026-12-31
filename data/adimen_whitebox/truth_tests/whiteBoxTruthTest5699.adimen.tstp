@@ -1,0 +1,32 @@
+fof( whiteBoxTruthTest5699, conjecture,
+	(?[T2,INTERVAL,T1,PERIOD]: 
+		(
+			(
+				~ (
+					p__d__instance(INTERVAL,c__TimeInterval)
+				)
+			 |
+				~ (
+					p__d__instance(PERIOD,c__TimeDuration)
+				)
+			 |
+				~ (
+					p__d__instance(T1,c__TimePoint)
+				)
+			 |
+				~ (
+					p__d__instance(T2,c__TimePoint)
+				)
+			 |
+				~ (
+					( INTERVAL = f__TimeIntervalFn2(T1,T2) )
+				)
+			 |
+				~ (
+					p__duration(INTERVAL,PERIOD)
+				)
+			)
+		)
+	)
+).
+

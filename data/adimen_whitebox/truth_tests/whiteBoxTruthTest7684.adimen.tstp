@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest7684, conjecture,
+	(?[COPY,OBJ1,OBJ2]: 
+		(
+			(
+				(
+					p__d__instance(OBJ1,c__Object)
+				)
+			 &
+				(
+					p__d__instance(OBJ2,c__VisualContentBearingObject)
+				)
+			 &
+				(
+					p__patient(COPY,OBJ1)
+				)
+			 &
+				(
+					p__result(COPY,OBJ2)
+				)
+			 &
+				(
+					p__represents(OBJ2,OBJ1)
+				)
+			)
+		)
+	)
+).
+

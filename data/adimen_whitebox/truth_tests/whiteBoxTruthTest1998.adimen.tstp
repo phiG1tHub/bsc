@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest1998, conjecture,
+	(?[POISON]: 
+		(
+			p__d__instance(POISON,c__Poisoning)
+		)
+	)
+).
+

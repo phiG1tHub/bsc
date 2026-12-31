@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest6885, conjecture,
+	(?[PROCESS1]: 
+		(
+			p__d__subclass(PROCESS1,c__DiagnosticProcess)
+		)
+	)
+).
+

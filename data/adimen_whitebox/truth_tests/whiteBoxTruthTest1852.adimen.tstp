@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest1852, conjecture,
+	(?[HOLE1]: 
+		(
+			~ (
+				p__attribute(HOLE1,c__Fillable)
+			)
+		)
+	)
+).
+

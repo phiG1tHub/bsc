@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest3816, conjecture,
+	(?[H]: 
+		(
+			~ (
+				p__d__instance(H,c__HoistingDevice)
+			)
+		)
+	)
+).
+

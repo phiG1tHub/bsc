@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest2764, conjecture,
+	(?[WIND]: 
+		(
+			(![AIR]: 
+				(
+					(
+						~ (
+							p__patient(WIND,AIR)
+						)
+					 |
+						~ (
+							p__d__instance(AIR,c__Air)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

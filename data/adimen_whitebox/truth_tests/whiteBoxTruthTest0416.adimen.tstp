@@ -1,0 +1,18 @@
+fof( whiteBoxTruthTest0416, conjecture,
+	(?[REL]: 
+		(
+			(
+				~ (
+					p__d__instance(REL,c__BinaryRelation)
+				)
+			 |
+				(?[INST]: 
+					(
+						p__d__holds3(REL,INST,INST)
+					)
+				)
+			)
+		)
+	)
+).
+

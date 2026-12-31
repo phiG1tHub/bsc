@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest4064, conjecture,
+	(?[F]: 
+		(
+			p__d__instance(F,c__Focusing)
+		)
+	)
+).
+

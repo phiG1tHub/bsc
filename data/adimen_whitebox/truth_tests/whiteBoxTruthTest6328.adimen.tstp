@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest6328, conjecture,
+	(?[E,T,D]: 
+		(
+			(
+				(
+					p__d__instance(D,c__Decelerating)
+				)
+			 &
+				(
+					p__experiencer(D,E)
+				)
+			 &
+				(
+					( T = f__WhenFn1(D) )
+				)
+			)
+		)
+	)
+).
+

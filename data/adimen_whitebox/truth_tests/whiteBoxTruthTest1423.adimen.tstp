@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest1423, conjecture,
+	(?[INTERVAL,POINT]: 
+		(
+			( f__EndFn1(INTERVAL) = POINT )
+		)
+	)
+).
+

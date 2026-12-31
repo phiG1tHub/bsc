@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest2271, conjecture,
+	(?[BUY]: 
+		(
+			p__d__instance(BUY,c__Buying)
+		)
+	)
+).
+

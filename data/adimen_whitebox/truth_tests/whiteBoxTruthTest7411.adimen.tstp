@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest7411, conjecture,
+	(?[T,O]: 
+		(
+			~ (
+				p__equipmentType(O,T)
+			)
+		)
+	)
+).
+

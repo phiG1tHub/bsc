@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest3737, conjecture,
+	(?[DEVICE]: 
+		(
+			p__attribute(DEVICE,c__Malfunctioning)
+		)
+	)
+).
+

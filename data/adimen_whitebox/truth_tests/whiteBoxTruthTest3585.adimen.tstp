@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest3585, conjecture,
+	(?[P,D]: 
+		(
+			(
+				~ (
+					p__d__instance(P,c__TurningOffDevice)
+				)
+			 |
+				~ (
+					p__patient(P,D)
+				)
+			)
+		)
+	)
+).
+

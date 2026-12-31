@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest5741, conjecture,
+	(?[SP]: 
+		(
+			p__d__instance(SP,c__ServiceProcess)
+		)
+	)
+).
+

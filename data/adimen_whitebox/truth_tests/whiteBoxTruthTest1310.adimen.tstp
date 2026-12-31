@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest1310, conjecture,
+	(?[O,M]: 
+		(
+			~ (
+				p__length(O,M)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest2409, conjecture,
+	(?[DEVELOP,OBJ]: 
+		(
+			(
+				(
+					p__d__instance(OBJ,c__ContentBearingObject)
+				)
+			 &
+				(
+					p__result(DEVELOP,OBJ)
+				)
+			)
+		)
+	)
+).
+

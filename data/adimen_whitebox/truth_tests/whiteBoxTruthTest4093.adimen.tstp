@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest4093, conjecture,
+	(?[W,A]: 
+		(
+			(
+				(
+					p__d__instance(A,c__SelfConnectedObject)
+				)
+			 &
+				(
+					p__d__instance(A,c__RoadVehicle)
+				)
+			 &
+				(
+					p__part(W,f__FrontFn1(A))
+				)
+			)
+		)
+	)
+).
+

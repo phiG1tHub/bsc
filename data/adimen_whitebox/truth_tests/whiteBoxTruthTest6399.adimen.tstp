@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest6399, conjecture,
+	(?[DEPTH,AREA]: 
+		(
+			p__waterDepth(AREA,DEPTH)
+		)
+	)
+).
+

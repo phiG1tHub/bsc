@@ -1,0 +1,22 @@
+fof( whiteBoxTruthTest5888, conjecture,
+	(?[ARTICLE1,BOOK]: 
+		(
+			(![ARTICLE2]: 
+				(
+					(
+						~ (
+							p__d__instance(ARTICLE2,c__Article)
+						)
+					 |
+						( ARTICLE2 = ARTICLE1 )
+					 |
+						~ (
+							p__subsumesContentInstance(BOOK,ARTICLE2)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

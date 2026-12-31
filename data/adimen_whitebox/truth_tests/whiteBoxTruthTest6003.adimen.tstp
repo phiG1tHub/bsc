@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest6003, conjecture,
+	(?[BASEMENT]: 
+		(
+			~ (
+				p__d__instance(BASEMENT,c__Basement)
+			)
+		)
+	)
+).
+

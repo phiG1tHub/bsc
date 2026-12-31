@@ -1,0 +1,36 @@
+fof( whiteBoxTruthTest5629, conjecture,
+	(?[N1,N2,N3,QUANT,N4]: 
+		(
+			(
+				~ (
+					p__d__instance(N3,c__RealNumber)
+				)
+			 |
+				~ (
+					p__d__instance(N2,c__RealNumber)
+				)
+			 |
+				~ (
+					p__d__instance(N1,c__RealNumber)
+				)
+			 |
+				~ (
+					p__d__instance(N4,c__RealNumber)
+				)
+			 |
+				~ (
+					p__d__instance(QUANT,c__PhysicalQuantity)
+				)
+			 |
+				~ (
+					( N4 = f__MultiplicationFn2(N1,f__MultiplicationFn2(N2,N3)) )
+				)
+			 |
+				~ (
+					( QUANT = f__MultiplicationFn2(f__MeasureFn2(N1,c__FootLength),f__MultiplicationFn2(f__MeasureFn2(N2,c__FootLength),f__MeasureFn2(N3,c__FootLength))) )
+				)
+			)
+		)
+	)
+).
+

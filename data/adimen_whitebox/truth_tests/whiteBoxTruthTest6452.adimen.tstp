@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest6452, conjecture,
+	(?[D]: 
+		(
+			p__d__instance(D,c__ExplosiveDevice)
+		)
+	)
+).
+

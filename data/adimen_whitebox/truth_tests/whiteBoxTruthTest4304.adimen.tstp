@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest4304, conjecture,
+	(?[SQUARE]: 
+		(
+			p__d__instance(SQUARE,c__Square)
+		)
+	)
+).
+

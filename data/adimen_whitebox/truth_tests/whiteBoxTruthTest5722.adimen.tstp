@@ -1,0 +1,32 @@
+fof( whiteBoxTruthTest5722, conjecture,
+	(?[C]: 
+		(
+			(![P1,P2]: 
+				(
+					(
+						~ (
+							p__d__instance(P1,c__Human)
+						)
+					 |
+						~ (
+							p__d__instance(P2,c__Human)
+						)
+					 |
+						~ (
+							p__partyToAgreement(P1,C)
+						)
+					 |
+						~ (
+							p__partyToAgreement(P2,C)
+						)
+					 |
+						~ (
+							p__spouse(P1,P2)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

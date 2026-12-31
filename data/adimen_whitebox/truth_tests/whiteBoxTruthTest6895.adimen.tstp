@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest6895, conjecture,
+	(?[H]: 
+		(
+			(
+				~ (
+					p__d__instance(H,c__Agent)
+				)
+			 |
+				~ (
+					p__attribute(H,c__ArtCritic)
+				)
+			)
+		)
+	)
+).
+

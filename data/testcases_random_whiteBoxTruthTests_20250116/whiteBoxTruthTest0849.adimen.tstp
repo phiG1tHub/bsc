@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest0849, conjecture,
+	(?[NUMBER1,NUMBER,NUMBER2]: 
+		(
+			~ (
+				( f__MaxFn2(NUMBER1,NUMBER2) = NUMBER )
+			)
+		)
+	)
+).
+

@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest0844, conjecture,
+	(?[N2,N1,I]: 
+		(
+			( N2 = f__MultiplicationFn2(N1,I) )
+		)
+	)
+).
+

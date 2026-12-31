@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest3218, conjecture,
+	(?[OBJ2,OBJ1]: 
+		(
+			~ (
+				p__orientation(OBJ2,OBJ1,c__Vertical)
+			)
+		)
+	)
+).
+

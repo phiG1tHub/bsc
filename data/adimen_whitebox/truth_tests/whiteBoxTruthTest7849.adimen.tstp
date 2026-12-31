@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest7849, conjecture,
+	(?[ATOM]: 
+		(
+			(
+				(
+					p__d__instance(ATOM,c__Protactinium)
+				)
+			 &
+				(
+					p__d__instance(ATOM,c__Atom)
+				)
+			)
+		)
+	)
+).
+

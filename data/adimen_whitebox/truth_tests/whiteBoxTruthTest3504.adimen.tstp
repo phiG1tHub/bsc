@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest3504, conjecture,
+	(?[H,S,R]: 
+		(
+			(
+				(
+					p__d__instance(R,c__RadiatingLight)
+				)
+			 &
+				(
+					p__d__instance(H,c__Human)
+				)
+			 &
+				(
+					p__d__instance(S,c__Seeing)
+				)
+			 &
+				(
+					p__agent(S,H)
+				)
+			 &
+				(
+					p__patient(S,R)
+				)
+			)
+		)
+	)
+).
+

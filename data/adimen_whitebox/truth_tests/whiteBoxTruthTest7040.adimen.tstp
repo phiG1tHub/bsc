@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest7040, conjecture,
+	(?[X,G,N]: 
+		(
+			(
+				(
+					p__d__instance(N,c__Integer)
+				)
+			 &
+				(
+					p__d__instance(X,c__Kidnapping)
+				)
+			 &
+				(
+					p__d__instance(G,c__GroupOfPeople)
+				)
+			 &
+				(
+					p__memberCount(G,N)
+				)
+			 &
+				(
+					p__patient(X,G)
+				)
+			)
+		)
+	)
+).
+

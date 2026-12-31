@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest5626, conjecture,
+	(?[NUMBER]: 
+		(
+			~ (
+				( f__MeasureFn2(NUMBER,c__LongTon) = f__MeasureFn2(f__MultiplicationFn2(NUMBER,c__2240),c__PoundMass) )
+			)
+		)
+	)
+).
+

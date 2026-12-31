@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest4586, conjecture,
+	(?[ANIMAL,SPIT]: 
+		(
+			(![MOUTH]: 
+				(
+					(
+						~ (
+							p__d__instance(MOUTH,c__Mouth)
+						)
+					 |
+						~ (
+							p__part(MOUTH,ANIMAL)
+						)
+					 |
+						~ (
+							p__origin(SPIT,MOUTH)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

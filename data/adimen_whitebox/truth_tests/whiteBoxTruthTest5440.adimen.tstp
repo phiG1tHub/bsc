@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest5440, conjecture,
+	(?[DIGIT]: 
+		(
+			p__d__instance(DIGIT,c__DigitAppendage)
+		)
+	)
+).
+

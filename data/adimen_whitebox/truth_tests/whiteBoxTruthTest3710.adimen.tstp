@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest3710, conjecture,
+	(?[G]: 
+		(
+			~ (
+				p__d__instance(G,c__Battery)
+			)
+		)
+	)
+).
+

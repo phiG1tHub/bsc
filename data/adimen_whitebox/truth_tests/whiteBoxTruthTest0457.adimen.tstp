@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest0457, conjecture,
+	(?[REL,INST1,INST2,INST3]: 
+		(
+			(
+				(
+					p__d__instance(REL,c__IntransitiveRelation)
+				)
+			 &
+				(
+					p__d__holds3(REL,INST1,INST2)
+				)
+			 &
+				(
+					p__d__holds3(REL,INST2,INST3)
+				)
+			)
+		)
+	)
+).
+

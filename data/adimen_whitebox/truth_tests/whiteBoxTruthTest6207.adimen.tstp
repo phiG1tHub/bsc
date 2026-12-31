@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest6207, conjecture,
+	(?[L,ORG]: 
+		(
+			(
+				(
+					p__d__instance(ORG,c__CognitiveAgent)
+				)
+			 &
+				(
+					p__d__instance(ORG,c__GovernmentOrganization)
+				)
+			 &
+				(
+					p__issuedBy(L,ORG)
+				)
+			)
+		)
+	)
+).
+

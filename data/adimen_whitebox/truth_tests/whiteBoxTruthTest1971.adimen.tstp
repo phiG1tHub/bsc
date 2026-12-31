@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest1971, conjecture,
+	(?[ORGANISM,MOTHER]: 
+		(
+			p__mother(ORGANISM,MOTHER)
+		)
+	)
+).
+

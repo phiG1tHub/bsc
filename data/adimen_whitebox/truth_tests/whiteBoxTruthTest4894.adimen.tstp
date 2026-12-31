@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest4894, conjecture,
+	(?[PERSON,AREA]: 
+		(
+			(
+				(
+					p__d__instance(AREA,c__GeopoliticalArea)
+				)
+			 &
+				(
+					p__d__instance(AREA,c__PermanentResidence)
+				)
+			 &
+				(
+					p__d__instance(PERSON,c__Human)
+				)
+			 &
+				(
+					p__member(PERSON,f__ResidentFn1(AREA))
+				)
+			)
+		)
+	)
+).
+

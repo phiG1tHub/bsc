@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest5585, conjecture,
+	(?[W,Q,H]: 
+		(
+			(
+				(
+					p__d__instance(H,c__Object)
+				)
+			 &
+				(
+					p__half(H,W)
+				)
+			 &
+				(
+					p__half(Q,H)
+				)
+			)
+		)
+	)
+).
+

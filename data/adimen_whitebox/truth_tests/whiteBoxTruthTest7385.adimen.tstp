@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest7385, conjecture,
+	(?[INDIV,PLACE]: 
+		(
+			(![BIRTH]: 
+				(
+					(
+						~ (
+							p__d__instance(BIRTH,c__Birth)
+						)
+					 |
+						~ (
+							p__experiencer(BIRTH,INDIV)
+						)
+					 |
+						~ (
+							p__eventLocated(BIRTH,PLACE)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

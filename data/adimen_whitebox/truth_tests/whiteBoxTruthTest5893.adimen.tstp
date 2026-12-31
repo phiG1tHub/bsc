@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest5893, conjecture,
+	(?[CHAPTER]: 
+		(
+			~ (
+				p__d__instance(CHAPTER,c__Chapter)
+			)
+		)
+	)
+).
+

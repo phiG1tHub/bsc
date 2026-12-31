@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest5454, conjecture,
+	(?[N]: 
+		(
+			p__d__instance(N,c__NailDigit)
+		)
+	)
+).
+

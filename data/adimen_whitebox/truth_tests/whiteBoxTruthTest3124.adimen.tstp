@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest3124, conjecture,
+	(?[AGENT1,DECLARE,OBLIGATION]: 
+		(
+			~ (
+				p__confersObligation(OBLIGATION,DECLARE,AGENT1)
+			)
+		)
+	)
+).
+

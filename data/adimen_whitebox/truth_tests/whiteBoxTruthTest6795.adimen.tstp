@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest6795, conjecture,
+	(?[R]: 
+		(
+			~ (
+				p__d__instance(R,c__Rooster)
+			)
+		)
+	)
+).
+

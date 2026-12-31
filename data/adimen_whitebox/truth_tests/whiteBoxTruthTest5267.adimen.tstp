@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest5267, conjecture,
+	(?[B,V,T]: 
+		(
+			(
+				~ (
+					p__d__instance(V,c__PulmonaryVein)
+				)
+			 |
+				~ (
+					p__d__instance(T,c__Transfer)
+				)
+			 |
+				~ (
+					p__patient(T,B)
+				)
+			 |
+				~ (
+					p__instrument(T,V)
+				)
+			 |
+				~ (
+					p__d__instance(B,c__Blood)
+				)
+			)
+		)
+	)
+).
+

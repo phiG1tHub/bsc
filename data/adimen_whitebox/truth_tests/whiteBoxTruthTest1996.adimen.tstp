@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest1996, conjecture,
+	(?[INJ]: 
+		(
+			(![ORGANISM]: 
+				(
+					(
+						~ (
+							p__d__instance(ORGANISM,c__Organism)
+						)
+					 |
+						~ (
+							p__patient(INJ,ORGANISM)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

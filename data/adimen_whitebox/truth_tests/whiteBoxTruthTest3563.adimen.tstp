@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest3563, conjecture,
+	(?[O,Y]: 
+		(
+			(
+				~ (
+					p__d__instance(Y,c__Integer)
+				)
+			 |
+				~ (
+					p__d__instance(O,c__Organization)
+				)
+			 |
+				~ (
+					p__yearOfFounding(O,Y)
+				)
+			)
+		)
+	)
+).
+

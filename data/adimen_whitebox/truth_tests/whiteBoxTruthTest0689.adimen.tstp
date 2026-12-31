@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest0689, conjecture,
+	(?[PROCESS,LOC]: 
+		(
+			(
+				~ (
+					p__d__instance(LOC,c__Object)
+				)
+			 |
+				~ (
+					p__d__instance(PROCESS,c__Process)
+				)
+			 |
+				~ (
+					p__origin(PROCESS,LOC)
+				)
+			)
+		)
+	)
+).
+

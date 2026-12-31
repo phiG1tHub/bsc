@@ -1,0 +1,48 @@
+fof( whiteBoxTruthTest1375, conjecture,
+	(?[OBJ1,OBJ2]: 
+		(
+			(
+				~ (
+					p__d__instance(OBJ1,c__Object)
+				)
+			 |
+				~ (
+					p__d__instance(OBJ2,c__Object)
+				)
+			 |
+				(?[QUANT1,QUANT2,UNIT]: 
+					(
+						(
+							(
+								p__d__instance(QUANT1,c__RealNumber)
+							)
+						 &
+							(
+								p__d__instance(QUANT2,c__RealNumber)
+							)
+						 &
+							(
+								p__measure(OBJ1,f__MeasureFn2(QUANT1,UNIT))
+							)
+						 &
+							(
+								p__measure(OBJ2,f__MeasureFn2(QUANT2,UNIT))
+							)
+						 &
+							(
+								p__d__instance(UNIT,c__UnitOfLength)
+							)
+						 &
+							(
+								~ (
+									p__greaterThan(QUANT1,QUANT2)
+								)
+							)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

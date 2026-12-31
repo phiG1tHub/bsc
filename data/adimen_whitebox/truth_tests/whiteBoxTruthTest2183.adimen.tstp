@@ -1,0 +1,30 @@
+fof( whiteBoxTruthTest2183, conjecture,
+	(?[PLACE1,MOVEMENT,PLACE2,STAGE]: 
+		(
+			(
+				(
+					p__d__instance(STAGE,c__Process)
+				)
+			 &
+				(
+					p__d__instance(PLACE2,c__Region)
+				)
+			 &
+				(
+					~ (
+						( PLACE1 = PLACE2 )
+					)
+				)
+			 &
+				(
+					p__subProcess(STAGE,MOVEMENT)
+				)
+			 &
+				(
+					p__located(STAGE,PLACE2)
+				)
+			)
+		)
+	)
+).
+

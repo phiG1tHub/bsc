@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest5223, conjecture,
+	(?[C,S]: 
+		(
+			(
+				(
+					p__d__instance(S,c__SpinalColumn)
+				)
+			 &
+				(
+					p__contains(S,C)
+				)
+			)
+		)
+	)
+).
+

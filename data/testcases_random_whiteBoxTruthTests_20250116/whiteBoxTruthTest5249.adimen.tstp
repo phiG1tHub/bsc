@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest5249, conjecture,
+	(?[TRANSFER,HEART]: 
+		(
+			(
+				(
+					p__d__instance(HEART,c__Heart)
+				)
+			 &
+				(
+					p__origin(TRANSFER,HEART)
+				)
+			)
+		)
+	)
+).
+

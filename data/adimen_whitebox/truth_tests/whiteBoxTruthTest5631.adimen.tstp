@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest5631, conjecture,
+	(?[QUANT,N4]: 
+		(
+			( QUANT = f__MeasureFn2(N4,c__CubicFoot) )
+		)
+	)
+).
+

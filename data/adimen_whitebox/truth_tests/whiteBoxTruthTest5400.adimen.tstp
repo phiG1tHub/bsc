@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest5400, conjecture,
+	(?[HYPO]: 
+		(
+			p__d__instance(HYPO,c__Hypothalamus)
+		)
+	)
+).
+

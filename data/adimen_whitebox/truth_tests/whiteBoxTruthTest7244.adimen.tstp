@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest7244, conjecture,
+	(?[P,F]: 
+		(
+			p__stepfather(P,F)
+		)
+	)
+).
+

@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest4939, conjecture,
+	(?[PERSON,TRAINING]: 
+		(
+			(
+				(
+					p__d__instance(TRAINING,c__EducationalProcess)
+				)
+			 &
+				(
+					p__destination(TRAINING,PERSON)
+				)
+			)
+		)
+	)
+).
+

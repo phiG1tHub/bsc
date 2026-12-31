@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest1951, conjecture,
+	(?[DIGEST,DECOMP]: 
+		(
+			(
+				(
+					p__d__instance(DECOMP,c__ChemicalDecomposition)
+				)
+			 &
+				(
+					p__subProcess(DECOMP,DIGEST)
+				)
+			)
+		)
+	)
+).
+

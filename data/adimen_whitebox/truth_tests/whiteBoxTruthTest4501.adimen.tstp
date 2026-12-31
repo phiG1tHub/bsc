@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest4501, conjecture,
+	(?[SI,X]: 
+		(
+			(
+				(
+					p__d__instance(X,c__CorpuscularObject)
+				)
+			 &
+				(
+					p__part(X,SI)
+				)
+			 &
+				(
+					p__material(c__Metal,X)
+				)
+			)
+		)
+	)
+).
+

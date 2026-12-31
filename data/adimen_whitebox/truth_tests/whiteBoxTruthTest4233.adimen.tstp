@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest4233, conjecture,
+	(?[AGENT,OBJECT]: 
+		(
+			p__carries(AGENT,OBJECT)
+		)
+	)
+).
+

@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest5692, conjecture,
+	(?[AGREEMENT,AGENT1]: 
+		(
+			~ (
+				p__partyToAgreement(AGENT1,AGREEMENT)
+			)
+		)
+	)
+).
+

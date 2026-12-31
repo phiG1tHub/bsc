@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest0197, conjecture,
+	(?[OBJ1,OBJ2,PART]: 
+		(
+			(
+				(
+					p__d__instance(OBJ2,c__Object)
+				)
+			 &
+				(
+					p__d__instance(OBJ1,c__Object)
+				)
+			 &
+				(
+					p__part(OBJ1,OBJ2)
+				)
+			 &
+				(
+					p__d__instance(PART,c__Object)
+				)
+			 &
+				(
+					p__overlapsSpatially(PART,OBJ1)
+				)
+			)
+		)
+	)
+).
+include('../../../../data/adimen.sumo.tstp').

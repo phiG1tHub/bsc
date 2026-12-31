@@ -1,0 +1,40 @@
+fof( whiteBoxTruthTest3358, conjecture,
+	(?[PART,OBJ,COLOR,ELEMENT]: 
+		(
+			(
+				(
+					p__d__instance(OBJ,c__Object)
+				)
+			 &
+				(
+					p__d__instance(PART,c__Object)
+				)
+			 &
+				(
+					p__d__instance(ELEMENT,c__Object)
+				)
+			 &
+				(
+					p__attribute(OBJ,c__Monochromatic)
+				)
+			 &
+				(
+					p__superficialPart(PART,OBJ)
+				)
+			 &
+				(
+					p__attribute(PART,COLOR)
+				)
+			 &
+				(
+					p__d__instance(COLOR,c__PrimaryColor)
+				)
+			 &
+				(
+					p__superficialPart(ELEMENT,OBJ)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest5830, conjecture,
+	(?[LABEL]: 
+		(
+			(![OBJ]: 
+				(
+					(
+						~ (
+							p__d__instance(OBJ,c__SelfConnectedObject)
+						)
+					 |
+						~ (
+							p__connected(LABEL,OBJ)
+						)
+					 |
+						~ (
+							p__refers(LABEL,OBJ)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

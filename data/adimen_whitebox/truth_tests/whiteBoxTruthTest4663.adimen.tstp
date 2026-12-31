@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest4663, conjecture,
+	(?[U,P]: 
+		(
+			p__tenant(P,U)
+		)
+	)
+).
+

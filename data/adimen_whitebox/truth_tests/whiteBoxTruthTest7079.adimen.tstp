@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest7079, conjecture,
+	(?[X,BUSINESS,MANAGE]: 
+		(
+			(
+				(
+					p__d__instance(MANAGE,c__Managing)
+				)
+			 &
+				(
+					p__d__instance(BUSINESS,c__Organization)
+				)
+			 &
+				(
+					p__patient(MANAGE,BUSINESS)
+				)
+			 &
+				(
+					p__agent(MANAGE,X)
+				)
+			)
+		)
+	)
+).
+

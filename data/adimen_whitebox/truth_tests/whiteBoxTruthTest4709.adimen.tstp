@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest4709, conjecture,
+	(?[F]: 
+		(
+			p__d__instance(F,c__Farm)
+		)
+	)
+).
+

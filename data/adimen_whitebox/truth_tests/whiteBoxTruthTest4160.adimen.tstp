@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest4160, conjecture,
+	(?[PERSON1]: 
+		(
+			~ (
+				p__attribute(PERSON1,c__Sitting)
+			)
+		)
+	)
+).
+

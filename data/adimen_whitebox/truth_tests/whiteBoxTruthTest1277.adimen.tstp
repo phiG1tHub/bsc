@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest1277, conjecture,
+	(?[NUMBER]: 
+		(
+			( f__MeasureFn2(NUMBER,c__Quart) = f__MeasureFn2(f__DivisionFn2(NUMBER,c__4),c__UnitedStatesGallon) )
+		)
+	)
+).
+

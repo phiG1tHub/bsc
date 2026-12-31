@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest2722, conjecture,
+	(?[VIRUS]: 
+		(
+			~ (
+				p__d__instance(VIRUS,c__Virus)
+			)
+		)
+	)
+).
+

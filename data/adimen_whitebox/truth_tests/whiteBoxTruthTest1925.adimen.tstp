@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest1925, conjecture,
+	(?[AGENT,DEATH]: 
+		(
+			(
+				(
+					p__d__instance(DEATH,c__Death)
+				)
+			 &
+				(
+					p__experiencer(DEATH,AGENT)
+				)
+			)
+		)
+	)
+).
+

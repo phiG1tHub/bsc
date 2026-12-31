@@ -1,0 +1,14 @@
+fof( whiteBoxTruthTest0178, conjecture,
+	(?[CLASS]: 
+		(
+			(![THING]: 
+				(
+					~ (
+						p__d__instance(THING,CLASS)
+					)
+				)
+			)
+		)
+	)
+).
+

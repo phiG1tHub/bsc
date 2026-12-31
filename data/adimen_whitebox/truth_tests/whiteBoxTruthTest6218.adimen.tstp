@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest6218, conjecture,
+	(?[PROGRAM,COURSE1]: 
+		(
+			~ (
+				p__subPlan(COURSE1,PROGRAM)
+			)
+		)
+	)
+).
+

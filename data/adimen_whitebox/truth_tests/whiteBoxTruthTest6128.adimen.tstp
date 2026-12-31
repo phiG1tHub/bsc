@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest6128, conjecture,
+	(?[MEETING]: 
+		(
+			p__d__instance(MEETING,c__FormalMeeting)
+		)
+	)
+).
+

@@ -1,0 +1,14 @@
+fof( whiteBoxTruthTest3937, conjecture,
+	(?[TEL,AGENT,SPEAK]: 
+		(
+			(
+				~ (
+					p__agent(TEL,AGENT)
+				)
+			 |
+				p__agent(SPEAK,AGENT)
+			)
+		)
+	)
+).
+

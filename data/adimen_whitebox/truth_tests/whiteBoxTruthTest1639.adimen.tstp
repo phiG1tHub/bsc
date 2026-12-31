@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest1639, conjecture,
+	(?[YEAR]: 
+		(
+			( f__CardinalityFn1(f__TemporalCompositionFn2(YEAR,c__Month)) = c__12 )
+		)
+	)
+).
+

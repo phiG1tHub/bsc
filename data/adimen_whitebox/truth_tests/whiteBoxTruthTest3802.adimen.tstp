@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest3802, conjecture,
+	(?[C]: 
+		(
+			(![D]: 
+				(
+					(
+						~ (
+							p__d__instance(D,c__DirectionalAttribute)
+						)
+					 |
+						~ (
+							p__represents(C,D)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

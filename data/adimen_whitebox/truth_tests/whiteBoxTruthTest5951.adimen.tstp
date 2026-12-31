@@ -1,0 +1,26 @@
+fof( whiteBoxTruthTest5951, conjecture,
+	(?[W,A]: 
+		(
+			(
+				(
+					p__d__instance(A,c__Object)
+				)
+			 &
+				(
+					p__part(W,A)
+				)
+			 &
+				(
+					(
+						p__d__instance(A,c__Building)
+					 |
+						p__d__instance(A,c__Room)
+					 |
+						p__d__instance(A,c__Vehicle)
+					)
+				)
+			)
+		)
+	)
+).
+

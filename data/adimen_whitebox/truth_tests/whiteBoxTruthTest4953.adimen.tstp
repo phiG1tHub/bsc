@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest4953, conjecture,
+	(?[U1,U2]: 
+		(
+			p__hostileForces(U1,U2)
+		)
+	)
+).
+

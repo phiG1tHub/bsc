@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest0034, conjecture,
+	(?[CLASS2,CLASS1]: 
+		(
+			p__immediateSubclass(CLASS1,CLASS2)
+		)
+	)
+).
+

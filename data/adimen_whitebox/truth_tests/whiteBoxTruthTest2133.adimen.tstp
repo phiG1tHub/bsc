@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest2133, conjecture,
+	(?[MOTION]: 
+		(
+			p__d__instance(MOTION,c__LiquidMotion)
+		)
+	)
+).
+

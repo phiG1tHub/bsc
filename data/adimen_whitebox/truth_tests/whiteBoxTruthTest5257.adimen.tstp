@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest5257, conjecture,
+	(?[T,H]: 
+		(
+			(
+				(
+					p__d__instance(H,c__Heart)
+				)
+			 &
+				(
+					p__destination(T,H)
+				)
+			)
+		)
+	)
+).
+

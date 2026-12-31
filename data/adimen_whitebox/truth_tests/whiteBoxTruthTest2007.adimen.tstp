@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest2007, conjecture,
+	(?[POISON,SUBSTANCE]: 
+		(
+			(
+				(
+					p__d__instance(SUBSTANCE,c__BiologicallyActiveSubstance)
+				)
+			 &
+				(
+					p__instrument(POISON,SUBSTANCE)
+				)
+			)
+		)
+	)
+).
+

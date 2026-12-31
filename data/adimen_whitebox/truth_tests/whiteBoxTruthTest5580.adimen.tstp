@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest5580, conjecture,
+	(?[W,T,O1,O2]: 
+		(
+			~ (
+				( W = f__MereologicalSumFn2(T,f__MereologicalSumFn2(O1,O2)) )
+			)
+		)
+	)
+).
+

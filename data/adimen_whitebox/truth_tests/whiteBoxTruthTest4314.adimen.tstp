@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest4314, conjecture,
+	(?[C,L]: 
+		(
+			(
+				(
+					p__d__instance(C,c__Circle)
+				)
+			 &
+				(
+					p__d__instance(L,c__LengthMeasure)
+				)
+			 &
+				(
+					( f__DiameterFn1(C) = L )
+				)
+			)
+		)
+	)
+).
+

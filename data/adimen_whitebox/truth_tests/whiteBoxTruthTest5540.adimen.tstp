@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest5540, conjecture,
+	(?[AGENT,EXPRESS]: 
+		(
+			(![FACE]: 
+				(
+					(
+						~ (
+							p__part(FACE,AGENT)
+						)
+					 |
+						~ (
+							p__d__instance(FACE,c__Face)
+						)
+					 |
+						~ (
+							p__instrument(EXPRESS,FACE)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

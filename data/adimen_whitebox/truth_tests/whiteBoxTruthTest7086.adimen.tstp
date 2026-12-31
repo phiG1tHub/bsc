@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest7086, conjecture,
+	(?[X]: 
+		(
+			~ (
+				p__attribute(X,c__Musician)
+			)
+		)
+	)
+).
+

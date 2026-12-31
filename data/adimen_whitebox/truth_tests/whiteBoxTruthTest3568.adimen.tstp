@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest3568, conjecture,
+	(?[OBJECT,AGENT,DATE]: 
+		(
+			(
+				(
+					p__d__instance(AGENT,c__Agent)
+				)
+			 &
+				(
+					p__d__instance(DATE,c__TimePoint)
+				)
+			 &
+				(
+					p__d__instance(OBJECT,c__Object)
+				)
+			 &
+				(
+					p__dateUsed(OBJECT,DATE,AGENT)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest2259, conjecture,
+	(?[TRANS,AMOUNT]: 
+		(
+			p__transactionAmount(TRANS,AMOUNT)
+		)
+	)
+).
+

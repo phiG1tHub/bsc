@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest7980, conjecture,
+	(?[TC]: 
+		(
+			p__attribute(TC,c__Collectible)
+		)
+	)
+).
+

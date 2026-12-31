@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest4597, conjecture,
+	(?[H]: 
+		(
+			p__attribute(H,c__Fist)
+		)
+	)
+).
+

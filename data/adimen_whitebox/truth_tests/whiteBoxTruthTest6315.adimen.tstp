@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest6315, conjecture,
+	(?[THROW,ARM]: 
+		(
+			(
+				(
+					p__d__instance(ARM,c__Arm)
+				)
+			 &
+				(
+					p__instrument(THROW,ARM)
+				)
+			)
+		)
+	)
+).
+

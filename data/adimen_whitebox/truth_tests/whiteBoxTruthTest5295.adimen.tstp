@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest5295, conjecture,
+	(?[NOS,N,T]: 
+		(
+			(
+				(
+					p__d__instance(N,c__Nose)
+				)
+			 &
+				(
+					p__d__instance(T,c__Throat)
+				)
+			 &
+				(
+					p__connects(NOS,N,T)
+				)
+			)
+		)
+	)
+).
+

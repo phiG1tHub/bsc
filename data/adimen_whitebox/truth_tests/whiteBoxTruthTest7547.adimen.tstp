@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest7547, conjecture,
+	(?[C2,WHOLE]: 
+		(
+			~ (
+				p__telecomCode2(C2,WHOLE)
+			)
+		)
+	)
+).
+

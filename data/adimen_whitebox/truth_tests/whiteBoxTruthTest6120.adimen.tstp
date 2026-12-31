@@ -1,0 +1,70 @@
+fof( whiteBoxTruthTest6120, conjecture,
+	(?[CAST]: 
+		(
+			(![TEXT,PROP,PROC]: 
+				(
+					(
+						~ (
+							p__d__instance(PROP,c__Proposition)
+						)
+					 |
+						~ (
+							p__d__instance(PROC,c__Process)
+						)
+					 |
+						~ (
+							p__d__instance(TEXT,c__FictionalText)
+						)
+					 |
+						~ (
+							p__containsInformation(TEXT,PROP)
+						)
+					 |
+						~ (
+							p__realization(PROC,PROP)
+						)
+					 |
+						(?[MEMBER]: 
+							(
+								(
+									(
+										p__d__instance(MEMBER,c__SelfConnectedObject)
+									)
+								 &
+									(
+										p__d__instance(MEMBER,c__Agent)
+									)
+								 &
+									(
+										p__member(MEMBER,CAST)
+									)
+								 &
+									(
+										(![SUB]: 
+											(
+												(
+													~ (
+														p__d__instance(SUB,c__DramaticActing)
+													)
+												 |
+													~ (
+														p__agent(SUB,MEMBER)
+													)
+												 |
+													~ (
+														p__subProcess(SUB,PROC)
+													)
+												)
+											)
+										)
+									)
+								)
+							)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

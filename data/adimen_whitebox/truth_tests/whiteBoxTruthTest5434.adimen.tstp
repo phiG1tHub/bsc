@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest5434, conjecture,
+	(?[ARM]: 
+		(
+			(![PRIMATE]: 
+				(
+					(
+						~ (
+							p__d__instance(PRIMATE,c__Primate)
+						)
+					 |
+						~ (
+							p__part(ARM,PRIMATE)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

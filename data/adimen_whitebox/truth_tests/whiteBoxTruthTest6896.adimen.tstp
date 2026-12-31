@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest6896, conjecture,
+	(?[H]: 
+		(
+			(![T,AW]: 
+				(
+					(
+						~ (
+							p__d__subclass(T,c__Text)
+						)
+					 |
+						~ (
+							p__d__instance(AW,c__ArtWork)
+						)
+					 |
+						~ (
+							p__authors(H,T)
+						)
+					 |
+						~ (
+							p__refers(T,AW)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

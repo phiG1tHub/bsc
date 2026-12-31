@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest2057, conjecture,
+	(?[PROCESS,ORG]: 
+		(
+			(
+				~ (
+					p__d__instance(PROCESS,c__JudicialProcess)
+				)
+			 |
+				~ (
+					p__agent(PROCESS,ORG)
+				)
+			 |
+				~ (
+					p__d__instance(ORG,c__Organization)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest7208, conjecture,
+	(?[P,H,C]: 
+		(
+			(
+				(
+					p__d__instance(C,c__Organism)
+				)
+			 &
+				(
+					p__father(C,P)
+				)
+			 &
+				(
+					p__parent(H,C)
+				)
+			)
+		)
+	)
+).
+

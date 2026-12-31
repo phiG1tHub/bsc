@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest0648, conjecture,
+	(?[ARG1,PROC,ROLE,ARG2]: 
+		(
+			(
+				(
+					p__d__instance(ARG2,c__Object)
+				)
+			 &
+				(
+					p__d__instance(ROLE,c__CaseRole)
+				)
+			 &
+				(
+					p__d__holds3(ROLE,ARG1,ARG2)
+				)
+			 &
+				(
+					p__d__instance(ARG1,PROC)
+				)
+			 &
+				(
+					p__d__subclass(PROC,c__Process)
+				)
+			)
+		)
+	)
+).
+

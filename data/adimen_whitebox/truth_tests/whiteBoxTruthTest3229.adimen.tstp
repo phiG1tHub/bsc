@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest3229, conjecture,
+	(?[O2,O1,P]: 
+		(
+			(
+				~ (
+					p__d__instance(O2,c__Object)
+				)
+			 |
+				~ (
+					p__d__instance(O1,c__Object)
+				)
+			 |
+				~ (
+					p__d__instance(P,c__AntiSymmetricPositionalAttribute)
+				)
+			 |
+				~ (
+					p__orientation(O1,O2,P)
+				)
+			)
+		)
+	)
+).
+

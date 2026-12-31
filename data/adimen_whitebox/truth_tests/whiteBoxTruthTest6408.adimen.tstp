@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest6408, conjecture,
+	(?[CRAFT]: 
+		(
+			~ (
+				p__d__instance(CRAFT,c__Spacecraft)
+			)
+		)
+	)
+).
+

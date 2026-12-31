@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest2488, conjecture,
+	(?[STMT1,STMT2]: 
+		(
+			~ (
+				p__consistent(STMT1,STMT2)
+			)
+		)
+	)
+).
+

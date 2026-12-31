@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest6468, conjecture,
+	(?[Soil]: 
+		(
+			(![Humus,Mineral]: 
+				(
+					(
+						~ (
+							p__d__instance(Humus,c__Humus)
+						)
+					 |
+						~ (
+							p__d__instance(Mineral,c__Mineral)
+						)
+					 |
+						~ (
+							p__part(Humus,Soil)
+						)
+					 |
+						~ (
+							p__part(Mineral,Soil)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest3176, conjecture,
+	(?[ARGUMENT,CONCLUSION]: 
+		(
+			~ (
+				p__conclusion(CONCLUSION,ARGUMENT)
+			)
+		)
+	)
+).
+

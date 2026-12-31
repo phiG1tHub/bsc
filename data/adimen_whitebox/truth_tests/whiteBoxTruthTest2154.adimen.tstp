@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest2154, conjecture,
+	(?[T2,T]: 
+		(
+			~ (
+				p__finishes(f__WhenFn1(T2),f__WhenFn1(T))
+			)
+		)
+	)
+).
+

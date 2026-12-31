@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest0635, conjecture,
+	(?[SIT2,T2]: 
+		(
+			p__holdsDuring(T2,SIT2)
+		)
+	)
+).
+

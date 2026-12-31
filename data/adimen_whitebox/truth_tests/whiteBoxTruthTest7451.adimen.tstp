@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest7451, conjecture,
+	(?[STR,PLACE]: 
+		(
+			~ (
+				p__names(STR,PLACE)
+			)
+		)
+	)
+).
+

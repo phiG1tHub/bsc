@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest5916, conjecture,
+	(?[ACCOUNT]: 
+		(
+			(![EVENT]: 
+				(
+					(
+						~ (
+							p__d__instance(EVENT,c__Physical)
+						)
+					 |
+						~ (
+							p__represents(ACCOUNT,EVENT)
+						)
+					 |
+						~ (
+							p__earlier(f__WhenFn1(EVENT),f__WhenFn1(ACCOUNT))
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest4737, conjecture,
+	(?[S]: 
+		(
+			~ (
+				p__d__instance(S,c__FinancialService)
+			)
+		)
+	)
+).
+

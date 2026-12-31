@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest2886, conjecture,
+	(?[SENT]: 
+		(
+			(![PROP]: 
+				(
+					(
+						~ (
+							p__d__instance(PROP,c__Proposition)
+						)
+					 |
+						~ (
+							p__containsInformation(SENT,PROP)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

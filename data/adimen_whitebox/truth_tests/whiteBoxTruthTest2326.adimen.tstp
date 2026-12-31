@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest2326, conjecture,
+	(?[PROC,BIO]: 
+		(
+			(
+				(
+					p__d__instance(BIO,c__Object)
+				)
+			 &
+				(
+					p__d__instance(PROC,c__TherapeuticProcess)
+				)
+			 &
+				(
+					p__patient(PROC,BIO)
+				)
+			)
+		)
+	)
+).
+

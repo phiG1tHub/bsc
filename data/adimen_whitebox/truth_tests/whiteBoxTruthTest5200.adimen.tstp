@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest5200, conjecture,
+	(?[OBJ1]: 
+		(
+			p__d__instance(OBJ1,c__CellPart)
+		)
+	)
+).
+

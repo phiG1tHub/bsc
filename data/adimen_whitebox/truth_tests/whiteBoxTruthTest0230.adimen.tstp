@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest0230, conjecture,
+	(?[HOLE]: 
+		(
+			p__d__instance(HOLE,c__Hole)
+		)
+	)
+).
+

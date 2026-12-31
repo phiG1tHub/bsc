@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest0757, conjecture,
+	(?[INFO]: 
+		(
+			p__d__instance(INFO,c__Proposition)
+		)
+	)
+).
+

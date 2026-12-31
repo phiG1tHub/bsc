@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest6152, conjecture,
+	(?[CHARGE]: 
+		(
+			p__d__instance(CHARGE,c__LegalCharge)
+		)
+	)
+).
+

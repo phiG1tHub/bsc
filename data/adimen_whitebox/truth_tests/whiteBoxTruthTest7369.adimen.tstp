@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest7369, conjecture,
+	(?[BS]: 
+		(
+			~ (
+				p__d__instance(BS,c__BodySubstance)
+			)
+		)
+	)
+).
+

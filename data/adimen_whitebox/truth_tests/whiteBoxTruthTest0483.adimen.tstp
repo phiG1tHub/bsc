@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest0483, conjecture,
+	(?[FORMULA2,NUMBER1]: 
+		(
+			( f__ProbabilityFn1(FORMULA2) = NUMBER1 )
+		)
+	)
+).
+

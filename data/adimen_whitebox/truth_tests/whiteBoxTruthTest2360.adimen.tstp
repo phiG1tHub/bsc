@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest2360, conjecture,
+	(?[OBJ,KILL]: 
+		(
+			(![DEATH]: 
+				(
+					(
+						~ (
+							p__d__instance(DEATH,c__Death)
+						)
+					 |
+						~ (
+							p__experiencer(DEATH,OBJ)
+						)
+					 |
+						~ (
+							p__causes(KILL,DEATH)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

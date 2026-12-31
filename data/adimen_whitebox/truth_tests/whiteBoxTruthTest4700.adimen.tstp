@@ -1,0 +1,22 @@
+fof( whiteBoxTruthTest4700, conjecture,
+	(?[UNIT,ORG,OTHER]: 
+		(
+			(
+				(
+					p__d__instance(OTHER,c__Organization)
+				)
+			 &
+				(
+					p__located(OTHER,UNIT)
+				)
+			 &
+				(
+					~ (
+						( OTHER = ORG )
+					)
+				)
+			)
+		)
+	)
+).
+

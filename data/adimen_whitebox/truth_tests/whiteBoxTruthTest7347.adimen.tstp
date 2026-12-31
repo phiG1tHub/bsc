@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest7347, conjecture,
+	(?[P,A]: 
+		(
+			~ (
+				p__financialAsset(P,A)
+			)
+		)
+	)
+).
+

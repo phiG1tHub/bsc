@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest0413, conjecture,
+	(?[REL]: 
+		(
+			p__d__instance(REL,c__IrreflexiveRelation)
+		)
+	)
+).
+

@@ -1,0 +1,44 @@
+fof( whiteBoxTruthTest7658, conjecture,
+	(?[X]: 
+		(
+			(
+				(
+					(![ROOF]: 
+						(
+							(
+								~ (
+									p__d__instance(ROOF,c__SelfConnectedObject)
+								)
+							 |
+								~ (
+									p__d__instance(ROOF,c__Roof)
+								)
+							 |
+								~ (
+									p__top(ROOF,X)
+								)
+							)
+						)
+					)
+				)
+			 &
+				(
+					(?[BLDG]: 
+						(
+							(
+								(
+									p__d__instance(BLDG,c__Building)
+								)
+							 &
+								(
+									p__orientation(X,BLDG,c__Surrounded)
+								)
+							)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

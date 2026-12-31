@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest0707, conjecture,
+	(?[END2,MID,END1]: 
+		(
+			p__between(END2,MID,END1)
+		)
+	)
+).
+

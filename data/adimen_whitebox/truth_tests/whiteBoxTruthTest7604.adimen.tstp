@@ -1,0 +1,32 @@
+fof( whiteBoxTruthTest7604, conjecture,
+	(?[FE,PERSON,CARRYING,CARRY]: 
+		(
+			(
+				(
+					p__d__instance(CARRY,c__Process)
+				)
+			 &
+				(
+					p__d__instance(PERSON,c__Human)
+				)
+			 &
+				(
+					p__d__subclass(CARRYING,c__Carrying)
+				)
+			 &
+				(
+					p__d__instance(CARRY,CARRYING)
+				)
+			 &
+				(
+					p__patient(CARRY,FE)
+				)
+			 &
+				(
+					p__capability(CARRYING,c__instrument,PERSON)
+				)
+			)
+		)
+	)
+).
+

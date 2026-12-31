@@ -1,0 +1,26 @@
+fof( whiteBoxTruthTest3439, conjecture,
+	(?[ORG]: 
+		(
+			(
+				~ (
+					p__d__instance(ORG,c__Object)
+				)
+			 |
+				(![ATTR]: 
+					(
+						(
+							~ (
+								p__d__instance(ATTR,c__AnimacyAttribute)
+							)
+						 |
+							~ (
+								p__attribute(ORG,ATTR)
+							)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

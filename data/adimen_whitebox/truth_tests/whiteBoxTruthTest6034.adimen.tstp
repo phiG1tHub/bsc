@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest6034, conjecture,
+	(?[PORCH]: 
+		(
+			p__d__instance(PORCH,c__Porch)
+		)
+	)
+).
+

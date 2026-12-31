@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest6746, conjecture,
+	(?[SHRUG]: 
+		(
+			~ (
+				p__d__instance(SHRUG,c__Shrugging)
+			)
+		)
+	)
+).
+

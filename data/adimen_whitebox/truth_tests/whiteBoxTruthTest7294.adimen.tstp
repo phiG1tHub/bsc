@@ -1,0 +1,12 @@
+fof( whiteBoxTruthTest7294, conjecture,
+	(?[OBJ]: 
+		(
+			(
+				p__d__instance(OBJ,c__Human)
+			 |
+				p__d__instance(OBJ,c__GroupOfPeople)
+			)
+		)
+	)
+).
+

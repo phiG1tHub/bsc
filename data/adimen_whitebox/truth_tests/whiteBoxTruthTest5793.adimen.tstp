@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest5793, conjecture,
+	(?[DS]: 
+		(
+			p__d__instance(DS,c__DataStorageDevice)
+		)
+	)
+).
+

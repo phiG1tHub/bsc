@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest3639, conjecture,
+	(?[P]: 
+		(
+			p__capability(c__Explosion,c__instrument,P)
+		)
+	)
+).
+

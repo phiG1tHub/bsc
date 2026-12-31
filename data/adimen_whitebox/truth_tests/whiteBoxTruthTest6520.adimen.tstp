@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest6520, conjecture,
+	(?[CONDUCT,GRP]: 
+		(
+			(
+				(
+					p__d__instance(CONDUCT,c__OrchestralConducting)
+				)
+			 &
+				(
+					p__patient(CONDUCT,GRP)
+				)
+			)
+		)
+	)
+).
+

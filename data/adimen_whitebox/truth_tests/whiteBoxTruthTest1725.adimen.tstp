@@ -1,0 +1,30 @@
+fof( whiteBoxTruthTest1725, conjecture,
+	(?[OBJECT,SIDE,PART]: 
+		(
+			(
+				~ (
+					p__d__instance(OBJECT,c__SelfConnectedObject)
+				)
+			 |
+				~ (
+					p__d__instance(SIDE,c__SelfConnectedObject)
+				)
+			 |
+				~ (
+					p__d__instance(PART,c__Object)
+				)
+			 |
+				~ (
+					p__side(SIDE,OBJECT)
+				)
+			 |
+				~ (
+					p__part(PART,OBJECT)
+				)
+			 |
+				p__connected(PART,SIDE)
+			)
+		)
+	)
+).
+

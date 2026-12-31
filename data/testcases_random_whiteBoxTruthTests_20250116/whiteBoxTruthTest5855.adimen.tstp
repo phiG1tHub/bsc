@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest5855, conjecture,
+	(?[PROGRAM,BROADCAST]: 
+		(
+			(
+				(
+					p__d__instance(BROADCAST,c__Broadcasting)
+				)
+			 &
+				(
+					p__patient(BROADCAST,PROGRAM)
+				)
+			)
+		)
+	)
+).
+

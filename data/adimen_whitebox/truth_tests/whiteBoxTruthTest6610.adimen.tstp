@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest6610, conjecture,
+	(?[AUTUMN]: 
+		(
+			~ (
+				p__d__instance(AUTUMN,c__FallSeason)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest2260, conjecture,
+	(?[AMOUNT,OBJ]: 
+		(
+			~ (
+				p__monetaryValue(OBJ,AMOUNT)
+			)
+		)
+	)
+).
+

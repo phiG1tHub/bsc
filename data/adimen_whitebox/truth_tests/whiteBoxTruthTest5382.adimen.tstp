@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest5382, conjecture,
+	(?[H]: 
+		(
+			p__d__instance(H,c__FacialHair)
+		)
+	)
+).
+

@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest2424, conjecture,
+	(?[WET]: 
+		(
+			(![OBJ]: 
+				(
+					(
+						~ (
+							p__d__instance(OBJ,c__Object)
+						)
+					 |
+						~ (
+							p__attribute(OBJ,c__Liquid)
+						)
+					 |
+						~ (
+							p__patient(WET,OBJ)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

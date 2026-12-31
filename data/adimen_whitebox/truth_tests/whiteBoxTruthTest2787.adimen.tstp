@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest2787, conjecture,
+	(?[STRUCTURE]: 
+		(
+			~ (
+				p__d__instance(STRUCTURE,c__AbnormalAnatomicalStructure)
+			)
+		)
+	)
+).
+

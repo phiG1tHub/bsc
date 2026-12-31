@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest6336, conjecture,
+	(?[FLY]: 
+		(
+			(![REGION]: 
+				(
+					(
+						~ (
+							p__d__instance(REGION,c__AtmosphericRegion)
+						)
+					 |
+						~ (
+							p__eventLocated(FLY,REGION)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

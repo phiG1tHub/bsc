@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest4063, conjecture,
+	(?[SKETCH]: 
+		(
+			p__d__instance(SKETCH,c__Sketch)
+		)
+	)
+).
+

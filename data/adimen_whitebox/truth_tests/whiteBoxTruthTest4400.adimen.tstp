@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest4400, conjecture,
+	(?[SS]: 
+		(
+			(
+				(
+					p__d__instance(SS,c__SelfConnectedObject)
+				)
+			 &
+				(
+					p__d__instance(SS,c__ShoeSole)
+				)
+			)
+		)
+	)
+).
+

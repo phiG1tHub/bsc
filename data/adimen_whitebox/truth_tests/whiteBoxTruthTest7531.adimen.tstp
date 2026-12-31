@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest7531, conjecture,
+	(?[CN,WHOLE]: 
+		(
+			~ (
+				p__telecomCoreNumber(CN,WHOLE)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest5143, conjecture,
+	(?[PART]: 
+		(
+			p__d__subclass(PART,c__Tissue)
+		)
+	)
+).
+

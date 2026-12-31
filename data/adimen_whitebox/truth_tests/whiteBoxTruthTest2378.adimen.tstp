@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest2378, conjecture,
+	(?[PROC,STUFF]: 
+		(
+			(
+				(
+					~ (
+						p__resource(PROC,STUFF)
+					)
+				)
+			 &
+				(
+					~ (
+						p__result(PROC,STUFF)
+					)
+				)
+			)
+		)
+	)
+).
+

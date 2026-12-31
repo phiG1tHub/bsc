@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest4265, conjecture,
+	(?[V]: 
+		(
+			~ (
+				p__d__instance(V,c__Veneer)
+			)
+		)
+	)
+).
+

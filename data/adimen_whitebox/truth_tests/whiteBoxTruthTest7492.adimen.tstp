@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest7492, conjecture,
+	(?[PLACE,COUNTRY]: 
+		(
+			p__postCountry(PLACE,COUNTRY)
+		)
+	)
+).
+

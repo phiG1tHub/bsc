@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest3952, conjecture,
+	(?[CANDLE]: 
+		(
+			~ (
+				p__d__instance(CANDLE,c__Candle)
+			)
+		)
+	)
+).
+

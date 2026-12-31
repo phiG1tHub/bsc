@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest5238, conjecture,
+	(?[VESSEL]: 
+		(
+			p__d__instance(VESSEL,c__BloodVessel)
+		)
+	)
+).
+

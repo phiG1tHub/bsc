@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest1007, conjecture,
+	(?[NODE2,NODE1,PATH]: 
+		(
+			(
+				(
+					(
+						( f__BeginNodeFn1(PATH) = NODE1 )
+					)
+				 &
+					(
+						( f__EndNodeFn1(PATH) = NODE2 )
+					)
+				)
+			 |
+				(
+					(
+						( f__BeginNodeFn1(PATH) = NODE2 )
+					)
+				 &
+					(
+						( f__EndNodeFn1(PATH) = NODE1 )
+					)
+				)
+			)
+		)
+	)
+).
+

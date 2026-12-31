@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest6197, conjecture,
+	(?[DEGREE,AGENT]: 
+		(
+			(
+				~ (
+					p__d__instance(AGENT,c__Agent)
+				)
+			 |
+				~ (
+					p__d__instance(DEGREE,c__AcademicDegree)
+				)
+			 |
+				~ (
+					p__possesses(AGENT,DEGREE)
+				)
+			)
+		)
+	)
+).
+

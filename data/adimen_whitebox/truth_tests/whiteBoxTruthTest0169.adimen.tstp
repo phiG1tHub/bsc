@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest0169, conjecture,
+	(?[ATTR1,ATTR2]: 
+		(
+			p__successorAttribute(ATTR1,ATTR2)
+		)
+	)
+).
+

@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest3052, conjecture,
+	(?[MEMB1,MEMB2]: 
+		(
+			~ (
+				p__familyRelation(MEMB1,MEMB2)
+			)
+		)
+	)
+).
+

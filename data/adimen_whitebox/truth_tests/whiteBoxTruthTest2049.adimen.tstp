@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest2049, conjecture,
+	(?[POL]: 
+		(
+			(
+				p__d__instance(POL,c__Government)
+			 |
+				(?[GOV]: 
+					(
+						(
+							(
+								p__d__instance(GOV,c__Government)
+							)
+						 &
+							(
+								p__member(POL,GOV)
+							)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

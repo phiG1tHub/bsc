@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest3907, conjecture,
+	(?[M]: 
+		(
+			p__d__instance(M,c__Measuring)
+		)
+	)
+).
+

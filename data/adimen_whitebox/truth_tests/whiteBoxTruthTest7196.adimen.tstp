@@ -1,0 +1,32 @@
+fof( whiteBoxTruthTest7196, conjecture,
+	(?[P1,P2,G1,G2]: 
+		(
+			(
+				(
+					p__d__instance(G1,c__Woman)
+				)
+			 &
+				(
+					p__d__instance(G2,c__Man)
+				)
+			 &
+				(
+					p__grandmother(P1,G1)
+				)
+			 &
+				(
+					p__grandfather(P1,G2)
+				)
+			 &
+				(
+					p__grandmother(P2,G1)
+				)
+			 &
+				(
+					p__grandfather(P2,G2)
+				)
+			)
+		)
+	)
+).
+

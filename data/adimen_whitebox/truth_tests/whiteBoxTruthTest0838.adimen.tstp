@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest0838, conjecture,
+	(?[N2,N1]: 
+		(
+			(
+				~ (
+					p__d__instance(N2,c__Integer)
+				)
+			 |
+				~ (
+					p__d__instance(N1,c__Integer)
+				)
+			 |
+				~ (
+					p__multiplicativeFactor(N1,N2)
+				)
+			)
+		)
+	)
+).
+

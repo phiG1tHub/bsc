@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest5418, conjecture,
+	(?[NOSE]: 
+		(
+			~ (
+				p__capability(c__Smelling,c__instrument,NOSE)
+			)
+		)
+	)
+).
+

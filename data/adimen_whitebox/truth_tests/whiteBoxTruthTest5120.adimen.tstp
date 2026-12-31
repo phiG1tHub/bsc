@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest5120, conjecture,
+	(?[W]: 
+		(
+			~ (
+				p__material(c__Wood,W)
+			)
+		)
+	)
+).
+

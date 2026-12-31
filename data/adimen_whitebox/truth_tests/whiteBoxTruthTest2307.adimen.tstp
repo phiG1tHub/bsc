@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest2307, conjecture,
+	(?[VOTE,ELECT]: 
+		(
+			(
+				(
+					p__d__instance(ELECT,c__Election)
+				)
+			 &
+				(
+					p__subProcess(VOTE,ELECT)
+				)
+			)
+		)
+	)
+).
+

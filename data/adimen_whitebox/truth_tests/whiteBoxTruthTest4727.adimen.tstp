@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest4727, conjecture,
+	(?[ORG,PROP]: 
+		(
+			p__insured(PROP,ORG)
+		)
+	)
+).
+

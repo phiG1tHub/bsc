@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest4466, conjecture,
+	(?[F]: 
+		(
+			(![M,C]: 
+				(
+					(
+						~ (
+							p__d__instance(M,c__Making)
+						)
+					 |
+						~ (
+							p__resource(M,C)
+						)
+					 |
+						~ (
+							p__d__instance(C,c__Cotton)
+						)
+					 |
+						~ (
+							p__result(M,F)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

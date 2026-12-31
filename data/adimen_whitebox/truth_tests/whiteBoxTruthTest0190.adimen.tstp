@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest0190, conjecture,
+	(?[PHYS,TIME]: 
+		(
+			p__time(PHYS,TIME)
+		)
+	)
+).
+

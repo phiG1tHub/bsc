@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest0916, conjecture,
+	(?[INT2,INT1]: 
+		(
+			(
+				~ (
+					p__d__instance(INT1,c__Integer)
+				)
+			 |
+				~ (
+					p__d__instance(INT2,c__Integer)
+				)
+			)
+		)
+	)
+).
+

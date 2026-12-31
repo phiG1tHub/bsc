@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest3743, conjecture,
+	(?[SHOWER]: 
+		(
+			~ (
+				p__d__instance(SHOWER,c__Shower)
+			)
+		)
+	)
+).
+

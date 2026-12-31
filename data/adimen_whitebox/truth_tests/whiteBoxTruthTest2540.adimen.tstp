@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest2540, conjecture,
+	(?[AGENT]: 
+		(
+			~ (
+				p__d__instance(AGENT,c__GeopoliticalArea)
+			)
+		)
+	)
+).
+

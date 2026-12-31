@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest3957, conjecture,
+	(?[L,C]: 
+		(
+			(
+				(
+					p__d__instance(C,c__Cloud)
+				)
+			 &
+				(
+					p__eventLocated(L,C)
+				)
+			)
+		)
+	)
+).
+

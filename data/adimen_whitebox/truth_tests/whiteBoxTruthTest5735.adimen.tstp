@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest5735, conjecture,
+	(?[C]: 
+		(
+			(
+				~ (
+					p__d__instance(C,c__Agreement)
+				)
+			 |
+				~ (
+					p__property(C,c__ServiceContract)
+				)
+			)
+		)
+	)
+).
+

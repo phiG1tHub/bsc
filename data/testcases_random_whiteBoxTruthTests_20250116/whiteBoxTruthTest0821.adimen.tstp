@@ -1,0 +1,40 @@
+fof( whiteBoxTruthTest0821, conjecture,
+	(?[NUMBER2,NUMBER1]: 
+		(
+			(
+				(
+					p__d__instance(NUMBER1,c__RealNumber)
+				)
+			 &
+				(
+					p__d__instance(NUMBER2,c__NonnegativeRealNumber)
+				)
+			 &
+				(
+					(
+						(
+							(
+								p__d__instance(NUMBER1,c__NonnegativeRealNumber)
+							)
+						 &
+							(
+								( NUMBER1 = NUMBER2 )
+							)
+						)
+					 |
+						(
+							(
+								p__d__instance(NUMBER1,c__NegativeRealNumber)
+							)
+						 &
+							(
+								( NUMBER2 = f__SubtractionFn2(c__0,NUMBER1) )
+							)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest2751, conjecture,
+	(?[CLOUD]: 
+		(
+			~ (
+				p__d__instance(CLOUD,c__Cloud)
+			)
+		)
+	)
+).
+

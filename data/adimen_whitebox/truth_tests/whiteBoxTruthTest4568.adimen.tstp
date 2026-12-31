@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest4568, conjecture,
+	(?[COMPOUND1,NUMBER1]: 
+		(
+			~ (
+				p__protonNumber(COMPOUND1,NUMBER1)
+			)
+		)
+	)
+).
+

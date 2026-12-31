@@ -1,0 +1,12 @@
+{
+  "extends": "baseline.json",
+  "runner": {
+    "experiment_label": "fifo",
+    "interactive_prover_flags": ["--sup_passive_queue_type", "external_agent"]
+  },
+  "agent": {
+    "options": {
+      "clause_heuristic": "fifo"
+    }
+  }
+}

@@ -1,0 +1,40 @@
+fof( whiteBoxTruthTest6375, conjecture,
+	(?[OBJ,AXIS,R]: 
+		(
+			(
+				(
+					p__d__instance(R,c__Rotating)
+				)
+			 &
+				(
+					p__part(AXIS,OBJ)
+				)
+			 &
+				(
+					p__experiencer(R,OBJ)
+				)
+			 &
+				(
+					(![R2]: 
+						(
+							(
+								~ (
+									p__d__instance(R2,c__Rotating)
+								)
+							 |
+								~ (
+									p__subProcess(R2,R)
+								)
+							 |
+								~ (
+									p__experiencer(R2,AXIS)
+								)
+							)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

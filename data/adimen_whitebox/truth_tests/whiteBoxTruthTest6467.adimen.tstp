@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest6467, conjecture,
+	(?[Soil]: 
+		(
+			~ (
+				p__d__instance(Soil,c__Soil)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest3474, conjecture,
+	(?[AGENT]: 
+		(
+			~ (
+				p__attribute(AGENT,c__Asleep)
+			)
+		)
+	)
+).
+

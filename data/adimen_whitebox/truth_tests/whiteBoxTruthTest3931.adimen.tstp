@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest3931, conjecture,
+	(?[TEL,AGENT]: 
+		(
+			(
+				~ (
+					p__d__instance(AGENT,c__Agent)
+				)
+			 |
+				~ (
+					p__d__instance(TEL,c__Telephoning)
+				)
+			)
+		)
+	)
+).
+

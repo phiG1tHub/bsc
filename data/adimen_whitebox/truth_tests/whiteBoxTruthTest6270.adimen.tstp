@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest6270, conjecture,
+	(?[ORG,AGENT]: 
+		(
+			~ (
+				p__teacher(AGENT,ORG)
+			)
+		)
+	)
+).
+

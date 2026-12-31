@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest5975, conjecture,
+	(?[WAY]: 
+		(
+			p__d__instance(WAY,c__Doorway)
+		)
+	)
+).
+

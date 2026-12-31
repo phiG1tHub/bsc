@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest3401, conjecture,
+	(?[LINE1,LINE2]: 
+		(
+			(![POINT]: 
+				(
+					(
+						~ (
+							p__d__instance(POINT,c__GeometricPoint)
+						)
+					 |
+						~ (
+							p__pointOfIntersection(LINE1,LINE2,POINT)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

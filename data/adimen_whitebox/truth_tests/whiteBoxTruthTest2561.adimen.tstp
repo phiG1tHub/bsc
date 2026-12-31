@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest2561, conjecture,
+	(?[DEFENSE]: 
+		(
+			~ (
+				p__d__instance(DEFENSE,c__DefensiveManeuver)
+			)
+		)
+	)
+).
+

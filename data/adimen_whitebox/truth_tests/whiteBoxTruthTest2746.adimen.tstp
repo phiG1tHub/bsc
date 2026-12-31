@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest2746, conjecture,
+	(?[MIX]: 
+		(
+			p__d__instance(MIX,c__GasMixture)
+		)
+	)
+).
+

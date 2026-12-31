@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest7360, conjecture,
+	(?[SR,C]: 
+		(
+			(
+				(
+					p__d__instance(C,c__BiologicalConception)
+				)
+			 &
+				(
+					p__subProcess(C,SR)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,30 @@
+fof( whiteBoxTruthTest4744, conjecture,
+	(?[C]: 
+		(
+			(![H1,H2]: 
+				(
+					(
+						~ (
+							p__d__instance(H1,c__Human)
+						)
+					 |
+						~ (
+							p__d__instance(H2,c__Human)
+						)
+					 |
+						( H1 = H2 )
+					 |
+						~ (
+							p__possesses(H1,C)
+						)
+					 |
+						~ (
+							p__possesses(H2,C)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,36 @@
+fof( whiteBoxTruthTest5012, conjecture,
+	(?[SALT]: 
+		(
+			(![SYNTHESIS,SODIUM,CHLORINE]: 
+				(
+					(
+						~ (
+							p__d__instance(SYNTHESIS,c__ChemicalSynthesis)
+						)
+					 |
+						~ (
+							p__resource(SYNTHESIS,SODIUM)
+						)
+					 |
+						~ (
+							p__d__instance(SODIUM,c__Sodium)
+						)
+					 |
+						~ (
+							p__resource(SYNTHESIS,CHLORINE)
+						)
+					 |
+						~ (
+							p__d__instance(CHLORINE,c__Chlorine)
+						)
+					 |
+						~ (
+							p__result(SYNTHESIS,SALT)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest4505, conjecture,
+	(?[PATIENT,DOCTOR]: 
+		(
+			(
+				~ (
+					p__d__instance(DOCTOR,c__CognitiveAgent)
+				)
+			 |
+				~ (
+					p__d__instance(PATIENT,c__Human)
+				)
+			 |
+				~ (
+					p__patientMedical(PATIENT,DOCTOR)
+				)
+			)
+		)
+	)
+).
+

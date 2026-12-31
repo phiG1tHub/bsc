@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest3409, conjecture,
+	(?[OBJ]: 
+		(
+			p__attribute(OBJ,c__Dry)
+		)
+	)
+).
+

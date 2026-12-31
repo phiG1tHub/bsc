@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest4947, conjecture,
+	(?[U1]: 
+		(
+			p__d__instance(U1,c__MilitaryUnit)
+		)
+	)
+).
+

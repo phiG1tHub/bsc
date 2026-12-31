@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest2919, conjecture,
+	(?[MOLE]: 
+		(
+			~ (
+				p__d__instance(MOLE,c__Molecule)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest7460, conjecture,
+	(?[PLACE,UNITSTR]: 
+		(
+			p__unitNumber(UNITSTR,PLACE)
+		)
+	)
+).
+

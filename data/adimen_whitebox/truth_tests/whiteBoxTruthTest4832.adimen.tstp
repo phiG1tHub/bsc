@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest4832, conjecture,
+	(?[AT]: 
+		(
+			p__d__instance(AT,c__AnimalTeam)
+		)
+	)
+).
+

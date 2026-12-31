@@ -1,0 +1,40 @@
+fof( whiteBoxTruthTest6532, conjecture,
+	(?[SHARE,OBJ,AGENT1,AGENT2]: 
+		(
+			(![GIVE,PART]: 
+				(
+					(
+						~ (
+							p__d__instance(PART,c__Object)
+						)
+					 |
+						~ (
+							p__d__instance(GIVE,c__Giving)
+						)
+					 |
+						~ (
+							p__subProcess(GIVE,SHARE)
+						)
+					 |
+						~ (
+							p__patient(GIVE,PART)
+						)
+					 |
+						~ (
+							p__properPart(PART,OBJ)
+						)
+					 |
+						~ (
+							p__agent(GIVE,AGENT1)
+						)
+					 |
+						~ (
+							p__destination(GIVE,AGENT2)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

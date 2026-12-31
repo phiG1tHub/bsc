@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest4115, conjecture,
+	(?[BILL]: 
+		(
+			~ (
+				p__d__instance(BILL,c__CurrencyBill)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest5759, conjecture,
+	(?[QUESTION,SENTENCE]: 
+		(
+			(
+				~ (
+					p__d__instance(QUESTION,c__Questioning)
+				)
+			 |
+				~ (
+					p__result(QUESTION,SENTENCE)
+				)
+			 |
+				~ (
+					p__d__instance(SENTENCE,c__Sentence)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,44 @@
+fof( whiteBoxTruthTest5730, conjecture,
+	(?[C]: 
+		(
+			(![S,SELLER,BUYER]: 
+				(
+					(
+						~ (
+							p__d__instance(SELLER,c__CognitiveAgent)
+						)
+					 |
+						~ (
+							p__d__instance(BUYER,c__CognitiveAgent)
+						)
+					 |
+						~ (
+							p__d__instance(S,c__Selling)
+						)
+					 |
+						~ (
+							p__origin(S,SELLER)
+						)
+					 |
+						~ (
+							p__destination(S,BUYER)
+						)
+					 |
+						~ (
+							p__realization(S,C)
+						)
+					 |
+						~ (
+							p__partyToAgreement(SELLER,C)
+						)
+					 |
+						~ (
+							p__partyToAgreement(BUYER,C)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest0655, conjecture,
+	(?[AGENT,OBJ,PROCESS]: 
+		(
+			(
+				(
+					p__d__instance(PROCESS,c__Process)
+				)
+			 &
+				(
+					p__agent(PROCESS,AGENT)
+				)
+			 &
+				(
+					p__resource(PROCESS,OBJ)
+				)
+			)
+		)
+	)
+).
+include('../../../../data/adimen.sumo.tstp').

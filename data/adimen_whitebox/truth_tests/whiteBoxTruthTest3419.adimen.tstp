@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest3419, conjecture,
+	(?[ATT]: 
+		(
+			p__d__instance(ATT,c__BiologicalAttribute)
+		)
+	)
+).
+

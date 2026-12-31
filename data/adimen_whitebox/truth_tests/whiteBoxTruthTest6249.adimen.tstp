@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest6249, conjecture,
+	(?[P,M,ART]: 
+		(
+			(
+				(
+					p__d__instance(M,c__Making)
+				)
+			 &
+				(
+					p__patient(M,ART)
+				)
+			 &
+				(
+					p__d__instance(ART,c__ArtWork)
+				)
+			 &
+				(
+					p__refers(P,M)
+				)
+			)
+		)
+	)
+).
+

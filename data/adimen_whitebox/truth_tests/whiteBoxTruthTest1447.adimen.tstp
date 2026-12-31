@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest1447, conjecture,
+	(?[INTERVAL2,INTERVAL1]: 
+		(
+			(
+				~ (
+					p__d__instance(INTERVAL2,c__TimeInterval)
+				)
+			 |
+				~ (
+					p__d__instance(INTERVAL1,c__TimeInterval)
+				)
+			 |
+				~ (
+					p__before(f__BeginFn1(INTERVAL2),f__BeginFn1(INTERVAL1))
+				)
+			 |
+				~ (
+					( f__EndFn1(INTERVAL2) = f__EndFn1(INTERVAL1) )
+				)
+			)
+		)
+	)
+).
+

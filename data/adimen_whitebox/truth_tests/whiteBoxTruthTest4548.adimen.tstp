@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest4548, conjecture,
+	(?[O1,O2]: 
+		(
+			(![I]: 
+				(
+					(
+						~ (
+							p__d__instance(I,c__Injuring)
+						)
+					 |
+						~ (
+							p__agent(I,O1)
+						)
+					 |
+						~ (
+							p__patient(I,O2)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest5701, conjecture,
+	(?[INTERVAL,T1,PERIOD]: 
+		(
+			( INTERVAL = f__TimePeriodFn2(T1,PERIOD) )
+		)
+	)
+).
+

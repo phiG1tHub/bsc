@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest1260, conjecture,
+	(?[NUMBER,QUANTITY]: 
+		(
+			~ (
+				( QUANTITY = f__MeasureFn2(NUMBER,c__Coulomb) )
+			)
+		)
+	)
+).
+

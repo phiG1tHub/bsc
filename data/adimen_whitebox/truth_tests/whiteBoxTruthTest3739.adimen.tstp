@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest3739, conjecture,
+	(?[AERATE]: 
+		(
+			~ (
+				p__d__instance(AERATE,c__Aerating)
+			)
+		)
+	)
+).
+

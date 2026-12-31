@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest2018, conjecture,
+	(?[ACT]: 
+		(
+			~ (
+				p__d__instance(ACT,c__OrganizationalProcess)
+			)
+		)
+	)
+).
+

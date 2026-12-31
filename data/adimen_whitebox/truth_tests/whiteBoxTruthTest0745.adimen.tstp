@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest0745, conjecture,
+	(?[CLASS2]: 
+		(
+			p__d__subclass(CLASS2,c__ContentBearingPhysical)
+		)
+	)
+).
+

@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest0184, conjecture,
+	(?[PHYS,LOC,TIME]: 
+		(
+			(
+				(
+					p__d__instance(LOC,c__Object)
+				)
+			 &
+				(
+					p__d__instance(TIME,c__TimePosition)
+				)
+			 &
+				(
+					p__located(PHYS,LOC)
+				)
+			 &
+				(
+					p__time(PHYS,TIME)
+				)
+			)
+		)
+	)
+).
+include('../../symbol_meaning_proof_guidance/similarity_for_conjecture/adimen.sumo.tstp').

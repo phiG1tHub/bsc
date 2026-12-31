@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest4997, conjecture,
+	(?[S,P,L]: 
+		(
+			(
+				(
+					p__d__instance(P,c__BiologicalProcess)
+				)
+			 &
+				(
+					p__eventLocated(P,L)
+				)
+			 &
+				(
+					p__d__instance(L,c__Liver)
+				)
+			 &
+				(
+					p__result(P,S)
+				)
+			)
+		)
+	)
+).
+

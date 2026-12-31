@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest7301, conjecture,
+	(?[PROC,SUB,LOC]: 
+		(
+			(
+				(
+					p__d__instance(LOC,c__Object)
+				)
+			 &
+				(
+					p__d__instance(SUB,c__Process)
+				)
+			 &
+				(
+					p__d__instance(PROC,c__Process)
+				)
+			 &
+				(
+					p__eventLocated(PROC,LOC)
+				)
+			 &
+				(
+					p__subProcess(SUB,PROC)
+				)
+			)
+		)
+	)
+).
+

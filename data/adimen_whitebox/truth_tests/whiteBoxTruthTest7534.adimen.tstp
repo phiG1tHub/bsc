@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest7534, conjecture,
+	(?[AC,WHOLE]: 
+		(
+			p__telecomAreaCode(AC,WHOLE)
+		)
+	)
+).
+

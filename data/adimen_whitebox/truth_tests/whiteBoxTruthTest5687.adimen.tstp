@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest5687, conjecture,
+	(?[COMPACT]: 
+		(
+			~ (
+				p__d__instance(COMPACT,c__Agreement)
+			)
+		)
+	)
+).
+

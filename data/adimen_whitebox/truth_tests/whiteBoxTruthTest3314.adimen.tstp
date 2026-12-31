@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest3314, conjecture,
+	(?[PROP]: 
+		(
+			~ (
+				p__d__instance(PROP,c__NormativeAttribute)
+			)
+		)
+	)
+).
+

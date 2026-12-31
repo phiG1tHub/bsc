@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest4715, conjecture,
+	(?[A,C]: 
+		(
+			p__customer(C,A)
+		)
+	)
+).
+

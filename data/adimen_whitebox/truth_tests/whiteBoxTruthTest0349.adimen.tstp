@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest0349, conjecture,
+	(?[PROCESS]: 
+		(
+			~ (
+				p__d__instance(PROCESS,c__DualObjectProcess)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest7358, conjecture,
+	(?[P,O]: 
+		(
+			(
+				(
+					p__d__instance(O,c__Organ)
+				)
+			 &
+				(
+					p__result(P,O)
+				)
+			)
+		)
+	)
+).
+

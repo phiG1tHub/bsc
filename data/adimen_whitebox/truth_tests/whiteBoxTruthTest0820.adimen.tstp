@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest0820, conjecture,
+	(?[NUMBER2,NUMBER1]: 
+		(
+			( NUMBER2 = f__SubtractionFn2(c__0,NUMBER1) )
+		)
+	)
+).
+

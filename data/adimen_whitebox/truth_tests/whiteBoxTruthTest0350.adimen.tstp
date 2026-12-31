@@ -1,0 +1,22 @@
+fof( whiteBoxTruthTest0350, conjecture,
+	(?[PROCESS]: 
+		(
+			(![OBJ1,OBJ2]: 
+				(
+					(
+						~ (
+							p__patient(PROCESS,OBJ1)
+						)
+					 |
+						~ (
+							p__patient(PROCESS,OBJ2)
+						)
+					 |
+						( OBJ1 = OBJ2 )
+					)
+				)
+			)
+		)
+	)
+).
+

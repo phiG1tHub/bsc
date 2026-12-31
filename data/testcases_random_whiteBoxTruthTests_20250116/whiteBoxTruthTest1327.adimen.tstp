@@ -1,0 +1,22 @@
+fof( whiteBoxTruthTest1327, conjecture,
+	(?[CIRCLE,RADIUS,POINT]: 
+		(
+			(![PART]: 
+				(
+					(
+						~ (
+							p__d__instance(PART,c__GeometricPoint)
+						)
+					 |
+						~ (
+							p__pointOfFigure(PART,CIRCLE)
+						)
+					 |
+						p__geometricDistance(PART,POINT,RADIUS)
+					)
+				)
+			)
+		)
+	)
+).
+

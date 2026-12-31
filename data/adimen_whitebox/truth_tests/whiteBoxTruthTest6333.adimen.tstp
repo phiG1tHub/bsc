@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest6333, conjecture,
+	(?[D]: 
+		(
+			p__d__instance(D,c__Decelerating)
+		)
+	)
+).
+

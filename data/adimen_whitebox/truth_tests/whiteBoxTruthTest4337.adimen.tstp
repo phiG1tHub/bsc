@@ -1,0 +1,30 @@
+fof( whiteBoxTruthTest4337, conjecture,
+	(?[B]: 
+		(
+			(![X,S]: 
+				(
+					(
+						~ (
+							p__d__instance(S,c__Attribute)
+						)
+					 |
+						~ (
+							p__d__instance(X,c__Object)
+						)
+					 |
+						~ (
+							p__attribute(X,S)
+						)
+					 |
+						( X = c__Gas )
+					 |
+						~ (
+							p__meetsSpatially(X,B)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

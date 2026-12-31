@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest2724, conjecture,
+	(?[VIRUS,PROC]: 
+		(
+			(
+				(
+					p__d__instance(VIRUS,c__Virus)
+				)
+			 &
+				(
+					p__d__instance(PROC,c__Replication)
+				)
+			 &
+				(
+					p__agent(PROC,VIRUS)
+				)
+			)
+		)
+	)
+).
+

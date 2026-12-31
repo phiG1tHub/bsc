@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest3919, conjecture,
+	(?[THERMOMETER]: 
+		(
+			p__d__instance(THERMOMETER,c__Thermometer)
+		)
+	)
+).
+

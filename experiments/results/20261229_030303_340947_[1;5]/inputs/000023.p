@@ -1,0 +1,32 @@
+fof( whiteBoxTruthTest0138, conjecture,
+	(?[ATTR,ROW1,ROW2,OBJ]: 
+		(
+			(
+				(
+					p__d__instance(ROW2,c__Attribute)
+				)
+			 &
+				(
+					p__d__instance(ROW1,c__Attribute)
+				)
+			 &
+				(
+					p__d__instance(ATTR,c__Attribute)
+				)
+			 &
+				(
+					p__exhaustiveAttribute3(ATTR,ROW1,ROW2)
+				)
+			 &
+				(
+					p__d__instance(OBJ,c__Object)
+				)
+			 &
+				(
+					p__attribute(OBJ,ATTR)
+				)
+			)
+		)
+	)
+).
+include('../../../../data/adimen.sumo.tstp').

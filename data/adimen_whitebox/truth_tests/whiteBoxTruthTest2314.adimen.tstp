@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest2314, conjecture,
+	(?[KEEP]: 
+		(
+			~ (
+				p__d__instance(KEEP,c__Keeping)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest6454, conjecture,
+	(?[D]: 
+		(
+			(![S]: 
+				(
+					(
+						~ (
+							p__d__instance(S,c__ExplosiveSubstance)
+						)
+					 |
+						~ (
+							p__part(S,D)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

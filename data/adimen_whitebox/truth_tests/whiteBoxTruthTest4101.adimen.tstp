@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest4101, conjecture,
+	(?[FLEET,NUM]: 
+		(
+			p__memberCount(FLEET,NUM)
+		)
+	)
+).
+

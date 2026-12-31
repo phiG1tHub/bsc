@@ -1,0 +1,22 @@
+fof( whiteBoxTruthTest2544, conjecture,
+	(?[AGENT,MEMBER]: 
+		(
+			(
+				(
+					p__d__instance(MEMBER,c__SelfConnectedObject)
+				)
+			 &
+				(
+					p__member(MEMBER,AGENT)
+				)
+			 &
+				(
+					~ (
+						p__d__instance(MEMBER,c__GeopoliticalArea)
+					)
+				)
+			)
+		)
+	)
+).
+

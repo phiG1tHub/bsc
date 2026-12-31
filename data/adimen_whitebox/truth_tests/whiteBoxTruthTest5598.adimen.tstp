@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest5598, conjecture,
+	(?[CHART]: 
+		(
+			(![QUANTITY]: 
+				(
+					(
+						~ (
+							p__d__instance(QUANTITY,c__PhysicalQuantity)
+						)
+					 |
+						~ (
+							p__refers(CHART,QUANTITY)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

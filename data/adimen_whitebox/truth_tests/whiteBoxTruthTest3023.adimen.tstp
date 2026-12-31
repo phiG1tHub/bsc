@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest3023, conjecture,
+	(?[COMP2,COMP1]: 
+		(
+			~ (
+				p__engineeringSubcomponent(COMP1,COMP2)
+			)
+		)
+	)
+).
+

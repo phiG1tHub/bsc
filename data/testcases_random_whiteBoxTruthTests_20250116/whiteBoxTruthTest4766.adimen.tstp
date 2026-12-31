@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest4766, conjecture,
+	(?[R]: 
+		(
+			(![D]: 
+				(
+					(
+						~ (
+							p__possesses(R,D)
+						)
+					 |
+						~ (
+							p__d__instance(D,c__DiningArea)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

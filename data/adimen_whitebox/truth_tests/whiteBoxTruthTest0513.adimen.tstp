@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest0513, conjecture,
+	(?[AGENT,OBJECT,PROCESS]: 
+		(
+			(
+				(
+					p__d__instance(PROCESS,c__IntentionalProcess)
+				)
+			 &
+				(
+					p__agent(PROCESS,AGENT)
+				)
+			 &
+				(
+					p__patient(PROCESS,OBJECT)
+				)
+			)
+		)
+	)
+).
+

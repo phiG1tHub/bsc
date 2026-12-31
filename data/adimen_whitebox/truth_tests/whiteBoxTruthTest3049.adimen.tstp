@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest3049, conjecture,
+	(?[MEMB1,AGE1]: 
+		(
+			p__age(MEMB1,AGE1)
+		)
+	)
+).
+

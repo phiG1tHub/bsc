@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest0142, conjecture,
+	(?[ATTR,ROW1,ROW2]: 
+		(
+			~ (
+				p__exhaustiveAttribute3(ATTR,ROW1,ROW2)
+			)
+		)
+	)
+).
+

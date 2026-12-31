@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest0383, conjecture,
+	(?[NUMBER]: 
+		(
+			~ (
+				p__d__instance(NUMBER,c__NonnegativeRealNumber)
+			)
+		)
+	)
+).
+

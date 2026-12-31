@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest5727, conjecture,
+	(?[P1,P2]: 
+		(
+			p__spouse(P1,P2)
+		)
+	)
+).
+

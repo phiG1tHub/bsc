@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest5884, conjecture,
+	(?[NUMBER,PERIODICAL,ISSUE]: 
+		(
+			~ (
+				( f__PeriodicalIssueFn2(PERIODICAL,NUMBER) = ISSUE )
+			)
+		)
+	)
+).
+

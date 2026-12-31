@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest1763, conjecture,
+	(?[OBJ3,OBJ1,OBJ2,PART]: 
+		(
+			(
+				(
+					(
+						~ (
+							p__overlapsSpatially(PART,OBJ1)
+						)
+					)
+				 &
+					(
+						~ (
+							p__overlapsSpatially(PART,OBJ2)
+						)
+					)
+				)
+			 |
+				p__overlapsSpatially(PART,OBJ3)
+			)
+		)
+	)
+).
+

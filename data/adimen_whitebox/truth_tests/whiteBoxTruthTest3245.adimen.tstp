@@ -1,0 +1,12 @@
+fof( whiteBoxTruthTest3245, conjecture,
+	(?[OBJ1,OBJ2]: 
+		(
+			(
+				p__orientation(OBJ1,OBJ2,c__Near)
+			 |
+				p__connected(OBJ1,OBJ2)
+			)
+		)
+	)
+).
+

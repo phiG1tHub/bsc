@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest5107, conjecture,
+	(?[OUTDOORS]: 
+		(
+			(![BUILDING]: 
+				(
+					(
+						~ (
+							p__d__instance(BUILDING,c__Building)
+						)
+					 |
+						~ (
+							p__orientation(OUTDOORS,BUILDING,c__Inside)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

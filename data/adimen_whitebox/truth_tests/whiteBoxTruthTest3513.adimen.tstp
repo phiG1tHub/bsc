@@ -1,0 +1,32 @@
+fof( whiteBoxTruthTest3513, conjecture,
+	(?[W,T,C,S]: 
+		(
+			(
+				(
+					p__result(W,T)
+				)
+			 &
+				(
+					p__d__instance(T,c__Text)
+				)
+			 &
+				(
+					p__part(C,T)
+				)
+			 &
+				(
+					p__d__instance(C,c__Character)
+				)
+			 &
+				(
+					p__d__instance(S,c__Script)
+				)
+			 &
+				(
+					p__member(C,S)
+				)
+			)
+		)
+	)
+).
+

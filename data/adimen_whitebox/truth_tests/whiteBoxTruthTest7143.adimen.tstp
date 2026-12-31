@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest7143, conjecture,
+	(?[C,O]: 
+		(
+			~ (
+				p__inventory(O,C)
+			)
+		)
+	)
+).
+

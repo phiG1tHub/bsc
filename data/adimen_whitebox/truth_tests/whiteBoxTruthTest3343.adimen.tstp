@@ -1,0 +1,14 @@
+fof( whiteBoxTruthTest3343, conjecture,
+	(?[FORMULA]: 
+		(
+			(
+				~ (
+					p__d__instance(FORMULA,c__Formula)
+				)
+			 |
+				p__modalAttribute(FORMULA,c__Permission)
+			)
+		)
+	)
+).
+

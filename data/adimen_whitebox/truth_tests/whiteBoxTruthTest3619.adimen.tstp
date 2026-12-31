@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest3619, conjecture,
+	(?[CARTRIDGE]: 
+		(
+			p__d__instance(CARTRIDGE,c__BulletCartridge)
+		)
+	)
+).
+

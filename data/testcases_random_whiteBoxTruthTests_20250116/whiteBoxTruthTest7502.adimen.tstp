@@ -1,0 +1,42 @@
+fof( whiteBoxTruthTest7502, conjecture,
+	(?[CITY,PLACE,AREA]: 
+		(
+			(
+				~ (
+					p__d__instance(CITY,c__City)
+				)
+			 |
+				~ (
+					p__d__instance(PLACE,c__PostalPlace)
+				)
+			 |
+				~ (
+					p__d__instance(AREA,c__GeopoliticalArea)
+				)
+			 |
+				~ (
+					p__postCity(PLACE,CITY)
+				)
+			 |
+				~ (
+					p__geographicSubregion(CITY,AREA)
+				)
+			 |
+				(
+					(
+						~ (
+							p__d__instance(AREA,c__Nation)
+						)
+					)
+				 &
+					(
+						~ (
+							p__d__instance(AREA,c__DependencyOrSpecialSovereigntyArea)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

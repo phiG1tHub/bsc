@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest6581, conjecture,
+	(?[NUMBER]: 
+		(
+			( f__MeasureFn2(NUMBER,c__YardLength) = f__MeasureFn2(f__MultiplicationFn2(c__3,NUMBER),c__FootLength) )
+		)
+	)
+).
+

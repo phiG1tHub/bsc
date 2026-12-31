@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest7402, conjecture,
+	(?[P,L]: 
+		(
+			(
+				~ (
+					p__d__instance(L,c__Object)
+				)
+			 |
+				~ (
+					p__d__instance(P,c__Animal)
+				)
+			 |
+				~ (
+					p__deathplace(P,L)
+				)
+			)
+		)
+	)
+).
+

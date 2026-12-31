@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest1077, conjecture,
+	(?[SUM,SUBPATH,NUMBER1]: 
+		(
+			( SUM = f__AdditionFn2(f__PathWeightFn1(SUBPATH),NUMBER1) )
+		)
+	)
+).
+

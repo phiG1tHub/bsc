@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest4810, conjecture,
+	(?[DESCENDANTS,PERSON]: 
+		(
+			~ (
+				( f__DescendantsFn1(PERSON) = DESCENDANTS )
+			)
+		)
+	)
+).
+

@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest5151, conjecture,
+	(?[SWEAT]: 
+		(
+			~ (
+				p__d__instance(SWEAT,c__Sweat)
+			)
+		)
+	)
+).
+

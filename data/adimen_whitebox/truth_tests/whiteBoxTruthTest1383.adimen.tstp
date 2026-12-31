@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest1383, conjecture,
+	(?[POINT]: 
+		(
+			p__before(POINT,c__PositiveInfinity)
+		)
+	)
+).
+

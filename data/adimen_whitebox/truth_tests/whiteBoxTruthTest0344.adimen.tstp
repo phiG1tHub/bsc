@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest0344, conjecture,
+	(?[PLAN]: 
+		(
+			~ (
+				p__d__instance(PLAN,c__Planning)
+			)
+		)
+	)
+).
+

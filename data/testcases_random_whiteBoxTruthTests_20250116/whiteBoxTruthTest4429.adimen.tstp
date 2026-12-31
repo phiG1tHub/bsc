@@ -1,0 +1,12 @@
+fof( whiteBoxTruthTest4429, conjecture,
+	(?[C]: 
+		(
+			(
+				p__d__instance(C,c__Shirt)
+			 |
+				p__d__instance(C,c__Coat)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest6265, conjecture,
+	(?[ORG,AGENT,PROCESS]: 
+		(
+			(
+				(
+					p__d__instance(PROCESS,c__EducationalProcess)
+				)
+			 &
+				(
+					p__eventLocated(PROCESS,ORG)
+				)
+			 &
+				(
+					p__destination(PROCESS,AGENT)
+				)
+			)
+		)
+	)
+).
+

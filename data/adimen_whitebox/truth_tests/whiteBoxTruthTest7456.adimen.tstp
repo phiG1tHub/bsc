@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest7456, conjecture,
+	(?[PLACE,UNITSTR,FLRCODE]: 
+		(
+			(
+				~ (
+					p__d__instance(PLACE,c__PostalPlace)
+				)
+			 |
+				~ (
+					p__d__instance(UNITSTR,c__SymbolicString)
+				)
+			 |
+				~ (
+					p__d__instance(FLRCODE,c__SymbolicString)
+				)
+			 |
+				~ (
+					p__unitNumber(UNITSTR,PLACE)
+				)
+			 |
+				~ (
+					p__floorCode(FLRCODE,PLACE)
+				)
+			)
+		)
+	)
+).
+

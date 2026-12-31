@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest1121, conjecture,
+	(?[SUB,PART,SYSTEM]: 
+		(
+			(
+				~ (
+					p__d__instance(SYSTEM,c__PhysicalSystem)
+				)
+			 |
+				~ (
+					p__d__instance(SUB,c__PhysicalSystem)
+				)
+			 |
+				~ (
+					p__d__instance(PART,c__Physical)
+				)
+			 |
+				~ (
+					p__subSystem(SUB,SYSTEM)
+				)
+			 |
+				~ (
+					p__systemPart(PART,SUB)
+				)
+			)
+		)
+	)
+).
+

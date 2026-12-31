@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest4524, conjecture,
+	(?[A]: 
+		(
+			(![P,O]: 
+				(
+					(
+						~ (
+							p__d__instance(P,c__PathologicProcess)
+						)
+					 |
+						~ (
+							p__agent(P,O)
+						)
+					 |
+						~ (
+							p__d__instance(O,c__Microorganism)
+						)
+					 |
+						~ (
+							p__experiencer(P,A)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

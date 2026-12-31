@@ -1,0 +1,42 @@
+fof( whiteBoxTruthTest6125, conjecture,
+	(?[CAST,PROC]: 
+		(
+			(![MEMBER]: 
+				(
+					(
+						~ (
+							p__d__instance(MEMBER,c__SelfConnectedObject)
+						)
+					 |
+						~ (
+							p__d__instance(MEMBER,c__Agent)
+						)
+					 |
+						~ (
+							p__member(MEMBER,CAST)
+						)
+					 |
+						(?[SUB]: 
+							(
+								(
+									(
+										p__d__instance(SUB,c__DramaticActing)
+									)
+								 &
+									(
+										p__agent(SUB,MEMBER)
+									)
+								 &
+									(
+										p__subProcess(SUB,PROC)
+									)
+								)
+							)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

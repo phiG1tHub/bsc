@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest3306, conjecture,
+	(?[ORG,AGENT,POSITION]: 
+		(
+			~ (
+				p__occupiesPosition(AGENT,POSITION,ORG)
+			)
+		)
+	)
+).
+

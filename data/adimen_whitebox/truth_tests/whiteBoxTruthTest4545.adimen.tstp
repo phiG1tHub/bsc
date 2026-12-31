@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest4545, conjecture,
+	(?[O1,O2]: 
+		(
+			(
+				~ (
+					p__d__instance(O2,c__Organism)
+				)
+			 |
+				~ (
+					p__d__instance(O1,c__Organism)
+				)
+			 |
+				~ (
+					p__parasite(O1,O2)
+				)
+			)
+		)
+	)
+).
+

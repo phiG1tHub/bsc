@@ -1,0 +1,17 @@
+{
+  "runner": {
+    "experiment_label": "baseline",
+    "timeout": 30,
+    "limit": 20,
+    "jobs": 1,
+    "prover_flags": [
+      "--schedule", "none",
+      "--preprocessing_flag", "false",
+      "--resolution_flag", "false",
+      "--instantiation_flag", "false",
+      "--superposition_flag", "true",
+      "--sup_iter_deepening", "0",
+      "--comb_sup_deep_mult", "0"
+    ]
+  }
+}

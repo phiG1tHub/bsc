@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest0647, conjecture,
+	(?[SITUATION1,SITUATION2]: 
+		(
+			p__entails(SITUATION1,SITUATION2)
+		)
+	)
+).
+

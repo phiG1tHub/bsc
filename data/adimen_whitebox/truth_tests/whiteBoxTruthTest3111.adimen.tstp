@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest3111, conjecture,
+	(?[ORGANISM1,ORGANISM2]: 
+		(
+			p__sibling(ORGANISM1,ORGANISM2)
+		)
+	)
+).
+

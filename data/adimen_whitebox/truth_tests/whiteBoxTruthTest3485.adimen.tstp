@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest3485, conjecture,
+	(?[AMBULATE,DURATION]: 
+		(
+			(
+				~ (
+					p__d__instance(DURATION,c__TimeInterval)
+				)
+			 |
+				~ (
+					p__d__instance(AMBULATE,c__Ambulating)
+				)
+			 |
+				~ (
+					( DURATION = f__WhenFn1(AMBULATE) )
+				)
+			)
+		)
+	)
+).
+

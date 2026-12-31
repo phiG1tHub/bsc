@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest3763, conjecture,
+	(?[INT]: 
+		(
+			p__d__instance(INT,c__Intestine)
+		)
+	)
+).
+

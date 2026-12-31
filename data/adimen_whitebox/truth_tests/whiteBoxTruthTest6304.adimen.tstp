@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest6304, conjecture,
+	(?[SHOT]: 
+		(
+			(![GAME]: 
+				(
+					(
+						~ (
+							p__d__instance(GAME,c__Game)
+						)
+					 |
+						~ (
+							p__subProcess(SHOT,GAME)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

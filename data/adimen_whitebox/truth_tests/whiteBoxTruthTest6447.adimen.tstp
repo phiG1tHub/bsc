@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest6447, conjecture,
+	(?[FLY,FLIGHT]: 
+		(
+			(
+				(
+					p__d__instance(FLIGHT,c__AirTransportation)
+				)
+			 &
+				(
+					p__subProcess(FLY,FLIGHT)
+				)
+			)
+		)
+	)
+).
+

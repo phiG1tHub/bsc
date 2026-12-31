@@ -1,0 +1,30 @@
+fof( whiteBoxTruthTest5690, conjecture,
+	(?[AGREEMENT]: 
+		(
+			(![AGENT1,AGENT2]: 
+				(
+					(
+						~ (
+							p__d__instance(AGENT1,c__CognitiveAgent)
+						)
+					 |
+						~ (
+							p__d__instance(AGENT2,c__CognitiveAgent)
+						)
+					 |
+						~ (
+							p__partyToAgreement(AGENT1,AGREEMENT)
+						)
+					 |
+						~ (
+							p__partyToAgreement(AGENT2,AGREEMENT)
+						)
+					 |
+						( AGENT1 = AGENT2 )
+					)
+				)
+			)
+		)
+	)
+).
+

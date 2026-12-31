@@ -1,0 +1,12 @@
+fof( whiteBoxTruthTest1087, conjecture,
+	(?[ARC1,SUBPATH,ARC2]: 
+		(
+			(
+				p__graphPart(ARC2,SUBPATH)
+			 |
+				( ARC2 = ARC1 )
+			)
+		)
+	)
+).
+

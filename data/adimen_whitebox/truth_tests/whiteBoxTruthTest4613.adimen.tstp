@@ -1,0 +1,34 @@
+fof( whiteBoxTruthTest4613, conjecture,
+	(?[PERSON1,PERSON2,HOME1,HOME2]: 
+		(
+			(
+				(
+					p__d__instance(HOME1,c__PermanentResidence)
+				)
+			 &
+				(
+					p__d__instance(HOME2,c__PermanentResidence)
+				)
+			 &
+				(
+					p__home(PERSON1,HOME1)
+				)
+			 &
+				(
+					p__home(PERSON2,HOME2)
+				)
+			 &
+				(
+					~ (
+						( HOME1 = HOME2 )
+					)
+				)
+			 &
+				(
+					p__orientation(HOME1,HOME2,c__Near)
+				)
+			)
+		)
+	)
+).
+

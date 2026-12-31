@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest5235, conjecture,
+	(?[DUCT]: 
+		(
+			~ (
+				p__d__instance(DUCT,c__BronchialDuct)
+			)
+		)
+	)
+).
+

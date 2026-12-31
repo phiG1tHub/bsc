@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest1268, conjecture,
+	(?[NUMBER]: 
+		(
+			~ (
+				( f__MeasureFn2(NUMBER,c__HourDuration) = f__MeasureFn2(f__MultiplicationFn2(NUMBER,c__60),c__MinuteDuration) )
+			)
+		)
+	)
+).
+

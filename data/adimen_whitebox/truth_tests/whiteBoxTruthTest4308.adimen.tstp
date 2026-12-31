@@ -1,0 +1,22 @@
+fof( whiteBoxTruthTest4308, conjecture,
+	(?[SQUARE,LENGTH,SIDE]: 
+		(
+			(
+				(
+					p__d__instance(SIDE,c__OneDimensionalFigure)
+				)
+			 &
+				(
+					p__sideOfFigure(SIDE,SQUARE)
+				)
+			 &
+				(
+					~ (
+						p__lineMeasure(SIDE,LENGTH)
+					)
+				)
+			)
+		)
+	)
+).
+

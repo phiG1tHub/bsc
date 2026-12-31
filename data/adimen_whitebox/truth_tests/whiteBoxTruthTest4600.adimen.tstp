@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest4600, conjecture,
+	(?[ANIMAL,KICK]: 
+		(
+			(![FOOT]: 
+				(
+					(
+						~ (
+							p__d__instance(FOOT,c__Foot)
+						)
+					 |
+						~ (
+							p__part(FOOT,ANIMAL)
+						)
+					 |
+						~ (
+							p__instrument(KICK,FOOT)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

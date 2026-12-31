@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest6974, conjecture,
+	(?[B]: 
+		(
+			(![D,BAKE]: 
+				(
+					(
+						~ (
+							p__d__instance(D,c__Dough)
+						)
+					 |
+						~ (
+							p__d__instance(BAKE,c__Baking)
+						)
+					 |
+						~ (
+							p__resource(BAKE,D)
+						)
+					 |
+						~ (
+							p__result(BAKE,B)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

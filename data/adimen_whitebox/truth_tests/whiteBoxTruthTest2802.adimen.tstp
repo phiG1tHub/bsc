@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest2802, conjecture,
+	(?[COVER]: 
+		(
+			p__d__instance(COVER,c__BodyCovering)
+		)
+	)
+).
+

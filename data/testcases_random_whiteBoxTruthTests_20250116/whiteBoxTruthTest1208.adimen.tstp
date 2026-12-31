@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest1208, conjecture,
+	(?[KILOUNIT,UNIT]: 
+		(
+			~ (
+				( KILOUNIT = f__KiloFn1(UNIT) )
+			)
+		)
+	)
+).
+

@@ -1,0 +1,38 @@
+fof( whiteBoxTruthTest2389, conjecture,
+	(?[COMPOUND,ELEMENT1,ELEMENT2,PROCESS]: 
+		(
+			(
+				(
+					p__d__instance(ELEMENT1,c__ElementalSubstance)
+				)
+			 &
+				(
+					p__d__instance(ELEMENT2,c__ElementalSubstance)
+				)
+			 &
+				(
+					~ (
+						( ELEMENT1 = ELEMENT2 )
+					)
+				)
+			 &
+				(
+					p__d__instance(PROCESS,c__ChemicalSynthesis)
+				)
+			 &
+				(
+					p__resource(PROCESS,ELEMENT1)
+				)
+			 &
+				(
+					p__resource(PROCESS,ELEMENT2)
+				)
+			 &
+				(
+					p__result(PROCESS,COMPOUND)
+				)
+			)
+		)
+	)
+).
+

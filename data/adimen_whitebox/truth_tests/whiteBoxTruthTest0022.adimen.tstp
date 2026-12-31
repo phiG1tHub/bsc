@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest0022, conjecture,
+	(?[REL1,REL2]: 
+		(
+			p__inverse(REL1,REL2)
+		)
+	)
+).
+

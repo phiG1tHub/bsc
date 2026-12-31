@@ -1,0 +1,32 @@
+fof( whiteBoxTruthTest4215, conjecture,
+	(?[O1,O2,W]: 
+		(
+			(
+				~ (
+					p__d__instance(W,c__SelfConnectedObject)
+				)
+			 |
+				~ (
+					p__d__instance(W,c__Washer)
+				)
+			 |
+				~ (
+					p__d__instance(O1,c__CorpuscularObject)
+				)
+			 |
+				~ (
+					p__d__instance(O2,c__AttachingDevice)
+				)
+			 |
+				~ (
+					p__meetsSpatially(O1,W)
+				)
+			 |
+				~ (
+					p__contains(W,O2)
+				)
+			)
+		)
+	)
+).
+

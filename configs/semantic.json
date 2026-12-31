@@ -1,0 +1,26 @@
+{
+  "extends": "reduced_baseline_adimen_1000.json",
+  "runner": {
+    "experiment_label": "semantic with miniLM",
+    "interactive": true,
+    "jobs": 1,
+    "limit": 100,
+    "timeout": 60,
+    "interactive_prover_flags": [
+      "--sup_passive_queue_type", "priority_queues",
+      "--sup_passive_queues", "[[+age];[-num_symb];[+external_score]]",
+      "--sup_passive_queues_freq", "[1;5;5]"
+    ]
+  },
+  "agent": {
+    "options": {
+      "clause_heuristic": "semantic",
+      "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+      "embedding_device": "cuda",
+      "embedding_batch_size": 64,
+      "semantic_submit_batch_size": 64,
+      "semantic_picks": 5,
+      "age_picks": 1
+    }
+  }
+}

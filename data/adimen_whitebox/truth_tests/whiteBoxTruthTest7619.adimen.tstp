@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest7619, conjecture,
+	(?[OBJ]: 
+		(
+			~ (
+				p__structure(OBJ,c__Flat)
+			)
+		)
+	)
+).
+

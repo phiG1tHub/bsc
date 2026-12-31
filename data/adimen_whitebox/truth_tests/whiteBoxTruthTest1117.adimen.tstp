@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest1117, conjecture,
+	(?[PATHCLASS,PATH]: 
+		(
+			(
+				~ (
+					p__d__instance(PATH,c__GraphPath)
+				)
+			 |
+				~ (
+					p__d__instance(PATH,PATHCLASS)
+				)
+			)
+		)
+	)
+).
+

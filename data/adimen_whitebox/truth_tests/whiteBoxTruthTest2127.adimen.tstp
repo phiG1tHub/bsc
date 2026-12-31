@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest2127, conjecture,
+	(?[PROCESS,STUFF]: 
+		(
+			(
+				(
+					p__d__instance(STUFF,c__Water)
+				)
+			 &
+				(
+					p__patient(PROCESS,STUFF)
+				)
+			)
+		)
+	)
+).
+

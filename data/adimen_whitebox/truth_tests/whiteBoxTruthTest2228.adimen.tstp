@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest2228, conjecture,
+	(?[AGENT2,AGENT1,OBJECT]: 
+		(
+			(![BORROW]: 
+				(
+					(
+						~ (
+							p__d__instance(BORROW,c__Borrowing)
+						)
+					 |
+						~ (
+							p__agent(BORROW,AGENT1)
+						)
+					 |
+						~ (
+							p__origin(BORROW,AGENT2)
+						)
+					 |
+						~ (
+							p__patient(BORROW,OBJECT)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

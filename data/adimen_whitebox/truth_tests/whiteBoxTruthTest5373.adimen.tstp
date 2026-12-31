@@ -1,0 +1,36 @@
+fof( whiteBoxTruthTest5373, conjecture,
+	(?[X,A]: 
+		(
+			(
+				(
+					p__d__instance(A,c__Animal)
+				)
+			 &
+				(
+					p__part(X,A)
+				)
+			 &
+				(
+					(![PART]: 
+						(
+							(
+								~ (
+									p__d__instance(PART,c__Object)
+								)
+							 |
+								~ (
+									p__properPart(PART,A)
+								)
+							 |
+								~ (
+									p__orientation(PART,X,c__Outside)
+								)
+							)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

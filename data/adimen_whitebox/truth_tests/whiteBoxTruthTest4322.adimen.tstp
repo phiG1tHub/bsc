@@ -1,0 +1,36 @@
+fof( whiteBoxTruthTest4322, conjecture,
+	(?[P2,P,C,R]: 
+		(
+			(
+				(
+					p__d__instance(C,c__Circle)
+				)
+			 &
+				(
+					p__d__instance(P,c__GeometricPoint)
+				)
+			 &
+				(
+					p__d__instance(P2,c__GeometricPoint)
+				)
+			 &
+				(
+					p__d__instance(R,c__LengthMeasure)
+				)
+			 &
+				(
+					( f__CenterOfCircleFn1(C) = P )
+				)
+			 &
+				(
+					p__pointOfFigure(P2,C)
+				)
+			 &
+				(
+					p__geometricDistance(P2,P,R)
+				)
+			)
+		)
+	)
+).
+

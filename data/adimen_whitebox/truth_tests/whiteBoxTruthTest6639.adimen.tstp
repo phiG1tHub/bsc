@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest6639, conjecture,
+	(?[PERSON]: 
+		(
+			(
+				~ (
+					p__d__instance(PERSON,c__CognitiveAgent)
+				)
+			 |
+				~ (
+					p__attribute(PERSON,c__Happiness)
+				)
+			)
+		)
+	)
+).
+

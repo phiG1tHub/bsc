@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest7615, conjecture,
+	(?[OBJ]: 
+		(
+			p__d__instance(OBJ,c__Whiteboard)
+		)
+	)
+).
+

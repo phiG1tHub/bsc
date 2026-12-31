@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest7489, conjecture,
+	(?[COUNTRY]: 
+		(
+			(
+				(
+					~ (
+						p__d__instance(COUNTRY,c__Nation)
+					)
+				)
+			 &
+				(
+					~ (
+						p__d__instance(COUNTRY,c__DependencyOrSpecialSovereigntyArea)
+					)
+				)
+			)
+		)
+	)
+).
+

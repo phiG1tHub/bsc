@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest6062, conjecture,
+	(?[RADIO]: 
+		(
+			~ (
+				p__capability(c__RadioBroadcasting,c__patient,RADIO)
+			)
+		)
+	)
+).
+

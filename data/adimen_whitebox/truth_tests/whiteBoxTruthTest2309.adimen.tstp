@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest2309, conjecture,
+	(?[ELECT]: 
+		(
+			p__d__instance(ELECT,c__Election)
+		)
+	)
+).
+

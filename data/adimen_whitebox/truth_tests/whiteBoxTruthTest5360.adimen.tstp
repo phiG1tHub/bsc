@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest5360, conjecture,
+	(?[S]: 
+		(
+			(![A]: 
+				(
+					(
+						~ (
+							p__d__instance(A,c__Animal)
+						)
+					 |
+						~ (
+							p__interiorPart(S,A)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

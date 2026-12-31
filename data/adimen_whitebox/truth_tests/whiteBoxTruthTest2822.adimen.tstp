@@ -1,0 +1,26 @@
+fof( whiteBoxTruthTest2822, conjecture,
+	(?[MORPH,OTHERMORPH]: 
+		(
+			(
+				(
+					p__d__instance(OTHERMORPH,c__Object)
+				)
+			 &
+				(
+					p__d__instance(OTHERMORPH,c__Morpheme)
+				)
+			 &
+				(
+					p__part(OTHERMORPH,MORPH)
+				)
+			 &
+				(
+					~ (
+						( OTHERMORPH = MORPH )
+					)
+				)
+			)
+		)
+	)
+).
+

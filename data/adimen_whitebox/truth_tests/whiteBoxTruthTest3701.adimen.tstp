@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest3701, conjecture,
+	(?[O]: 
+		(
+			p__d__instance(O,c__SelfPoweredDevice)
+		)
+	)
+).
+

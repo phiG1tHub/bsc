@@ -1,0 +1,14 @@
+fof( whiteBoxTruthTest0782, conjecture,
+	(?[EXPRESS,LANGUAGE]: 
+		(
+			(![PROP]: 
+				(
+					~ (
+						p__representsInLanguage(EXPRESS,PROP,LANGUAGE)
+					)
+				)
+			)
+		)
+	)
+).
+

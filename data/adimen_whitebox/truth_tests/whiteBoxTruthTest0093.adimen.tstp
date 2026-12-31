@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest0093, conjecture,
+	(?[CLASS1,CLASS2]: 
+		(
+			(![INST]: 
+				(
+					(
+						~ (
+							p__instance(INST,CLASS1)
+						)
+					 |
+						~ (
+							p__instance(INST,CLASS2)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest4037, conjecture,
+	(?[PAINT]: 
+		(
+			p__d__subclass(PAINT,c__Painting)
+		)
+	)
+).
+

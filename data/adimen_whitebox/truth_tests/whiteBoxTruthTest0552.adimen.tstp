@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest0552, conjecture,
+	(?[FUNCTION]: 
+		(
+			p__d__instance(FUNCTION,c__TernaryFunction)
+		)
+	)
+).
+

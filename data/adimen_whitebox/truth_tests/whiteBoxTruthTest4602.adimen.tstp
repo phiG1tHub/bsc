@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest4602, conjecture,
+	(?[KICK]: 
+		(
+			~ (
+				p__d__instance(KICK,c__Kicking)
+			)
+		)
+	)
+).
+

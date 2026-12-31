@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest1204, conjecture,
+	(?[KILOUNIT,UNIT]: 
+		(
+			(
+				(
+					p__d__instance(KILOUNIT,c__UnitOfMeasure)
+				)
+			 &
+				(
+					p__d__instance(UNIT,c__UnitOfMeasure)
+				)
+			 &
+				(
+					( KILOUNIT = f__KiloFn1(UNIT) )
+				)
+			)
+		)
+	)
+).
+

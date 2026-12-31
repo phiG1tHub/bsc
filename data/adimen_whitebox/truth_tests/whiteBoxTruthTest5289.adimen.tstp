@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest5289, conjecture,
+	(?[NOSE]: 
+		(
+			~ (
+				p__d__instance(NOSE,c__Nose)
+			)
+		)
+	)
+).
+

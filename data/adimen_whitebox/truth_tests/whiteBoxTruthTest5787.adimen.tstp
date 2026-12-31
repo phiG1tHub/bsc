@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest5787, conjecture,
+	(?[REC,PHYS]: 
+		(
+			p__record(REC,PHYS)
+		)
+	)
+).
+

@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest7798, conjecture,
+	(?[POLICY,ORG]: 
+		(
+			(
+				(
+					p__d__instance(ORG,c__Organization)
+				)
+			 &
+				(
+					p__policyOwner(ORG,POLICY)
+				)
+			)
+		)
+	)
+).
+

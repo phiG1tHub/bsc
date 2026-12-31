@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest2813, conjecture,
+	(?[ORGAN,PURP]: 
+		(
+			(
+				(
+					p__d__instance(PURP,c__Formula)
+				)
+			 &
+				(
+					p__hasPurpose(ORGAN,PURP)
+				)
+			)
+		)
+	)
+).
+

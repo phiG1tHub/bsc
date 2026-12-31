@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest0295, conjecture,
+	(?[COLL1,COLL2]: 
+		(
+			~ (
+				p__subCollection(COLL1,COLL2)
+			)
+		)
+	)
+).
+

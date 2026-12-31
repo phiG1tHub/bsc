@@ -1,0 +1,32 @@
+fof( whiteBoxTruthTest7626, conjecture,
+	(?[CLASS,X,Y]: 
+		(
+			(
+				~ (
+					p__d__instance(X,c__Object)
+				)
+			 |
+				~ (
+					p__d__instance(Y,c__Object)
+				)
+			 |
+				~ (
+					p__d__instance(X,CLASS)
+				)
+			 |
+				~ (
+					p__d__instance(Y,CLASS)
+				)
+			 |
+				~ (
+					p__attribute(X,c__ColdTemperature)
+				)
+			 |
+				~ (
+					p__attribute(Y,c__HotTemperature)
+				)
+			)
+		)
+	)
+).
+

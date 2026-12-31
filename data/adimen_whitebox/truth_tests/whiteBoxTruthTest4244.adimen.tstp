@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest4244, conjecture,
+	(?[BOTTLE]: 
+		(
+			~ (
+				p__d__instance(BOTTLE,c__Bottle)
+			)
+		)
+	)
+).
+

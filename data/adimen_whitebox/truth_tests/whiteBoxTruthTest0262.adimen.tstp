@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest0262, conjecture,
+	(?[PARTICLE,ATOM]: 
+		(
+			(
+				(
+					p__d__instance(ATOM,c__Atom)
+				)
+			 &
+				(
+					p__part(PARTICLE,ATOM)
+				)
+			)
+		)
+	)
+).
+

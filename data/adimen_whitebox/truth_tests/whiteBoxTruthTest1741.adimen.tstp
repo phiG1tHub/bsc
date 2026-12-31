@@ -1,0 +1,36 @@
+fof( whiteBoxTruthTest1741, conjecture,
+	(?[OBJECT,TOP,BOTTOM,HEIGHT]: 
+		(
+			(
+				~ (
+					p__d__instance(HEIGHT,c__LengthMeasure)
+				)
+			 |
+				~ (
+					p__d__instance(OBJECT,c__SelfConnectedObject)
+				)
+			 |
+				~ (
+					p__d__instance(TOP,c__SelfConnectedObject)
+				)
+			 |
+				~ (
+					p__d__instance(BOTTOM,c__SelfConnectedObject)
+				)
+			 |
+				~ (
+					p__height(OBJECT,HEIGHT)
+				)
+			 |
+				~ (
+					p__top(TOP,OBJECT)
+				)
+			 |
+				~ (
+					p__bottom(BOTTOM,OBJECT)
+				)
+			)
+		)
+	)
+).
+

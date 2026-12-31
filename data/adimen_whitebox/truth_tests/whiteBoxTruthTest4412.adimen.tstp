@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest4412, conjecture,
+	(?[P,S]: 
+		(
+			(![F]: 
+				(
+					(
+						~ (
+							p__d__instance(F,c__Foot)
+						)
+					 |
+						~ (
+							p__part(F,P)
+						)
+					 |
+						~ (
+							p__contains(S,F)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

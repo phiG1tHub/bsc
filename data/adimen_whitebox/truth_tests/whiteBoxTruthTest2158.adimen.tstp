@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest2158, conjecture,
+	(?[CARRY]: 
+		(
+			(![ANIMAL]: 
+				(
+					(
+						~ (
+							p__d__instance(ANIMAL,c__Animal)
+						)
+					 |
+						~ (
+							p__instrument(CARRY,ANIMAL)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

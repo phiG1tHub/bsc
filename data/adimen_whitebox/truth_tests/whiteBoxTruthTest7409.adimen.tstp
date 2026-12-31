@@ -1,0 +1,34 @@
+fof( whiteBoxTruthTest7409, conjecture,
+	(?[T,O]: 
+		(
+			(![D]: 
+				(
+					(
+						~ (
+							p__d__instance(D,c__Object)
+						)
+					 |
+						~ (
+							p__d__instance(D,T)
+						)
+					 |
+						(
+							(
+								~ (
+									p__part(D,O)
+								)
+							)
+						 &
+							(
+								~ (
+									p__connected(D,O)
+								)
+							)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

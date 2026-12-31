@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest0728, conjecture,
+	(?[REP,ENTITY]: 
+		(
+			~ (
+				p__represents(REP,ENTITY)
+			)
+		)
+	)
+).
+

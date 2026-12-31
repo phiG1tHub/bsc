@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest7986, conjecture,
+	(?[A,B]: 
+		(
+			p__suffers(A,B)
+		)
+	)
+).
+

@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest6205, conjecture,
+	(?[L]: 
+		(
+			~ (
+				p__d__instance(L,c__License)
+			)
+		)
+	)
+).
+

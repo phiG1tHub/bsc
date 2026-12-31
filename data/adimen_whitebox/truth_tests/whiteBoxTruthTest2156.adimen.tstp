@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest2156, conjecture,
+	(?[CARRY]: 
+		(
+			p__d__instance(CARRY,c__Carrying)
+		)
+	)
+).
+

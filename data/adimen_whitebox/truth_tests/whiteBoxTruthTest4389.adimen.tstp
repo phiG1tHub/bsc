@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest4389, conjecture,
+	(?[T]: 
+		(
+			p__d__instance(T,c__Trousers)
+		)
+	)
+).
+

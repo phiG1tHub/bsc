@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest0251, conjecture,
+	(?[PROTON]: 
+		(
+			~ (
+				p__d__instance(PROTON,c__Proton)
+			)
+		)
+	)
+).
+

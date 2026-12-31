@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest5502, conjecture,
+	(?[TORSO]: 
+		(
+			~ (
+				p__d__instance(TORSO,c__Torso)
+			)
+		)
+	)
+).
+

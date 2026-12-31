@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest3807, conjecture,
+	(?[R]: 
+		(
+			p__capability(c__MotionUpward,c__path,R)
+		)
+	)
+).
+

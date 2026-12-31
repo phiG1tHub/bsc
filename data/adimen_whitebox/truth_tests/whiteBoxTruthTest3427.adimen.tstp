@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest3427, conjecture,
+	(?[ATTR]: 
+		(
+			p__d__instance(ATTR,c__BodyPosition)
+		)
+	)
+).
+

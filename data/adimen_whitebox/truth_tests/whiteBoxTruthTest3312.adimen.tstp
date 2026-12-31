@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest3312, conjecture,
+	(?[FORMULA1,FORMULA2,PROP]: 
+		(
+			(
+				(
+					p__d__instance(PROP,c__NormativeAttribute)
+				)
+			 &
+				(
+					p__d__instance(FORMULA1,c__Formula)
+				)
+			 &
+				(
+					p__d__instance(FORMULA2,c__Formula)
+				)
+			 &
+				(
+					p__modalAttribute(FORMULA1,PROP)
+				)
+			 &
+				(
+					p__entails(FORMULA1,FORMULA2)
+				)
+			)
+		)
+	)
+).
+

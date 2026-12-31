@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest3537, conjecture,
+	(?[ACTION,REGISTER]: 
+		(
+			(
+				(
+					p__d__instance(REGISTER,c__Registering)
+				)
+			 &
+				(
+					p__subProcess(REGISTER,ACTION)
+				)
+			)
+		)
+	)
+).
+

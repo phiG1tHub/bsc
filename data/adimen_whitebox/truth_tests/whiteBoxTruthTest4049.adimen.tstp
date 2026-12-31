@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest4049, conjecture,
+	(?[T,P]: 
+		(
+			(
+				(
+					p__d__instance(P,c__Blueprint)
+				)
+			 &
+				(
+					p__result(T,P)
+				)
+			)
+		)
+	)
+).
+

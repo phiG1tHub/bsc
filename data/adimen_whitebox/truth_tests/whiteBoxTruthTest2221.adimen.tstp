@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest2221, conjecture,
+	(?[GIVE]: 
+		(
+			(![TRANS]: 
+				(
+					(
+						~ (
+							p__d__instance(TRANS,c__Transaction)
+						)
+					 |
+						~ (
+							p__subProcess(GIVE,TRANS)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

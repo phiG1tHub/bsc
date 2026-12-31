@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest5450, conjecture,
+	(?[FINGER]: 
+		(
+			p__d__instance(FINGER,c__Finger)
+		)
+	)
+).
+

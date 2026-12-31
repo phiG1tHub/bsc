@@ -1,0 +1,36 @@
+fof( whiteBoxTruthTest6148, conjecture,
+	(?[SMOKING]: 
+		(
+			(![BURN,BREATHE,SMOKE]: 
+				(
+					(
+						~ (
+							p__subProcess(BURN,SMOKING)
+						)
+					 |
+						~ (
+							p__d__instance(BURN,c__Combustion)
+						)
+					 |
+						~ (
+							p__result(BURN,SMOKE)
+						)
+					 |
+						~ (
+							p__patient(BREATHE,SMOKE)
+						)
+					 |
+						~ (
+							p__d__instance(BREATHE,c__Breathing)
+						)
+					 |
+						~ (
+							p__subProcess(BREATHE,SMOKING)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest3037, conjecture,
+	(?[GROUP,MEMB]: 
+		(
+			(
+				~ (
+					p__d__instance(MEMB,c__SelfConnectedObject)
+				)
+			 |
+				~ (
+					p__d__instance(GROUP,c__Group)
+				)
+			 |
+				~ (
+					p__member(MEMB,GROUP)
+				)
+			)
+		)
+	)
+).
+

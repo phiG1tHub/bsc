@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest0835, conjecture,
+	(?[NUMBER,INT]: 
+		(
+			~ (
+				( f__FloorFn1(NUMBER) = INT )
+			)
+		)
+	)
+).
+

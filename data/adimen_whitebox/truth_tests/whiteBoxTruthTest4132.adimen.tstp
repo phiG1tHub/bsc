@@ -1,0 +1,54 @@
+fof( whiteBoxTruthTest4132, conjecture,
+	(?[TL]: 
+		(
+			(![T1,T2]: 
+				(
+					(
+						~ (
+							p__d__instance(T1,c__SelfConnectedObject)
+						)
+					 |
+						~ (
+							p__d__instance(T2,c__SelfConnectedObject)
+						)
+					 |
+						(
+							(
+								~ (
+									p__d__instance(T1,c__Telephone)
+								)
+							)
+						 &
+							(
+								~ (
+									p__d__instance(T1,c__Telegraph)
+								)
+							)
+						)
+					 |
+						(
+							(
+								~ (
+									p__d__instance(T2,c__Telephone)
+								)
+							)
+						 &
+							(
+								~ (
+									p__d__instance(T2,c__Telegraph)
+								)
+							)
+						)
+					 |
+						( T1 = T2 )
+					 |
+						~ (
+							p__connects(TL,T1,T2)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

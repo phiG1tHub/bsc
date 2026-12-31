@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest2171, conjecture,
+	(?[REMOVE]: 
+		(
+			p__d__instance(REMOVE,c__Removing)
+		)
+	)
+).
+

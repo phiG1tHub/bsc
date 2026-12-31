@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest3425, conjecture,
+	(?[ANIMAL,ATTR]: 
+		(
+			(
+				(
+					p__d__instance(ATTR,c__BodyPosition)
+				)
+			 &
+				(
+					p__attribute(ANIMAL,ATTR)
+				)
+			)
+		)
+	)
+).
+

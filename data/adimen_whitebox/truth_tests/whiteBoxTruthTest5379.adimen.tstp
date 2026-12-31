@@ -1,0 +1,36 @@
+fof( whiteBoxTruthTest5379, conjecture,
+	(?[J,S,P1,P2]: 
+		(
+			(
+				(
+					p__d__instance(P1,c__CorpuscularObject)
+				)
+			 &
+				(
+					p__d__instance(P2,c__CorpuscularObject)
+				)
+			 &
+				(
+					p__d__instance(S,c__Skeleton)
+				)
+			 &
+				(
+					p__component(P1,S)
+				)
+			 &
+				(
+					p__component(P2,S)
+				)
+			 &
+				(
+					p__component(J,S)
+				)
+			 &
+				(
+					p__connects(J,P1,P2)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest7334, conjecture,
+	(?[WHOLE,PART]: 
+		(
+			(
+				~ (
+					p__d__subclass(WHOLE,c__Object)
+				)
+			 |
+				~ (
+					p__d__subclass(PART,c__Object)
+				)
+			 |
+				~ (
+					p__typicalPart(PART,WHOLE)
+				)
+			)
+		)
+	)
+).
+

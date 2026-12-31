@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest7137, conjecture,
+	(?[OBJ,TIME,PLACE]: 
+		(
+			~ (
+				p__locatedAtTime(OBJ,TIME,PLACE)
+			)
+		)
+	)
+).
+

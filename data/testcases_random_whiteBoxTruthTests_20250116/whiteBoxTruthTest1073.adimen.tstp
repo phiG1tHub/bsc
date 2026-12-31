@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest1073, conjecture,
+	(?[GRAPH1,ELEMENT,GRAPH2]: 
+		(
+			(
+				~ (
+					p__d__instance(GRAPH2,c__Graph)
+				)
+			 |
+				~ (
+					p__d__instance(GRAPH1,c__Graph)
+				)
+			 |
+				~ (
+					p__d__instance(ELEMENT,c__GraphElement)
+				)
+			 |
+				~ (
+					p__subGraph(GRAPH1,GRAPH2)
+				)
+			 |
+				~ (
+					p__graphPart(ELEMENT,GRAPH1)
+				)
+			)
+		)
+	)
+).
+

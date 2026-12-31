@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest4045, conjecture,
+	(?[N]: 
+		(
+			p__lessThanOrEqualTo(N,c__14)
+		)
+	)
+).
+

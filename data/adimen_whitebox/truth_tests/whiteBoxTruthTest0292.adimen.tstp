@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest0292, conjecture,
+	(?[COLL,OBJ]: 
+		(
+			p__member(OBJ,COLL)
+		)
+	)
+).
+

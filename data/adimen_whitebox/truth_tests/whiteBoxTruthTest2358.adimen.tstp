@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest2358, conjecture,
+	(?[OBJ,KILL]: 
+		(
+			(
+				(
+					p__d__instance(OBJ,c__Agent)
+				)
+			 &
+				(
+					p__d__instance(KILL,c__Killing)
+				)
+			 &
+				(
+					p__patient(KILL,OBJ)
+				)
+			)
+		)
+	)
+).
+

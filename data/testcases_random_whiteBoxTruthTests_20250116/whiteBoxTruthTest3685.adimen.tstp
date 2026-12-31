@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest3685, conjecture,
+	(?[C]: 
+		(
+			p__attribute(C,c__ContainerFull)
+		)
+	)
+).
+

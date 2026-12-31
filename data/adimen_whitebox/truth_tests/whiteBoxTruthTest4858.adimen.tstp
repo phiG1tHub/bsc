@@ -1,0 +1,32 @@
+fof( whiteBoxTruthTest4858, conjecture,
+	(?[COMPANY]: 
+		(
+			(![SERVICE,BEVERAGE]: 
+				(
+					(
+						~ (
+							p__d__instance(SERVICE,c__CommercialService)
+						)
+					 |
+						~ (
+							p__agent(SERVICE,COMPANY)
+						)
+					 |
+						~ (
+							p__d__instance(SERVICE,c__Selling)
+						)
+					 |
+						~ (
+							p__patient(SERVICE,BEVERAGE)
+						)
+					 |
+						~ (
+							p__d__instance(BEVERAGE,c__AlcoholicBeverage)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest5202, conjecture,
+	(?[OBJ1]: 
+		(
+			(![CELL]: 
+				(
+					(
+						~ (
+							p__d__instance(CELL,c__Cell)
+						)
+					 |
+						~ (
+							p__properPart(OBJ1,CELL)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

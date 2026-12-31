@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest5104, conjecture,
+	(?[OUTDOORS]: 
+		(
+			p__d__instance(OUTDOORS,c__Outdoors)
+		)
+	)
+).
+

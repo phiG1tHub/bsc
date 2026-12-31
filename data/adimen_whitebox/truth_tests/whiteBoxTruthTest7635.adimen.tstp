@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest7635, conjecture,
+	(?[X]: 
+		(
+			~ (
+				p__attribute(X,c__Multilingual)
+			)
+		)
+	)
+).
+

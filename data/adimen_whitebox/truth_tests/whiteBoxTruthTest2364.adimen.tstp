@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest2364, conjecture,
+	(?[ATTACH]: 
+		(
+			(![OBJ]: 
+				(
+					(
+						~ (
+							p__d__instance(OBJ,c__CorpuscularObject)
+						)
+					 |
+						~ (
+							p__patient(ATTACH,OBJ)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest7439, conjecture,
+	(?[S3,S1,S2]: 
+		(
+			(
+				(
+					p__d__instance(S2,c__SymbolicString)
+				)
+			 &
+				(
+					p__d__instance(S1,c__SymbolicString)
+				)
+			 &
+				(
+					p__d__instance(S3,c__SymbolicString)
+				)
+			 &
+				(
+					( S3 = f__StringConcatenateFn2(S1,S2) )
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest1641, conjecture,
+	(?[WEEK]: 
+		(
+			( f__CardinalityFn1(f__TemporalCompositionFn2(WEEK,c__Day)) = c__7 )
+		)
+	)
+).
+

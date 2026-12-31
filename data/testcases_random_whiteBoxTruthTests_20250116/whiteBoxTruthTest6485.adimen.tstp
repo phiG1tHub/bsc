@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest6485, conjecture,
+	(?[TILL]: 
+		(
+			p__d__instance(TILL,c__Tilling)
+		)
+	)
+).
+

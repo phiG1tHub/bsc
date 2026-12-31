@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest5815, conjecture,
+	(?[SM]: 
+		(
+			~ (
+				p__d__instance(SM,c__SheetMusic)
+			)
+		)
+	)
+).
+

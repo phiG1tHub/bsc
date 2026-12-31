@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest3405, conjecture,
+	(?[POINT2,POINT1,LENGTH]: 
+		(
+			(
+				~ (
+					p__d__instance(LENGTH,c__LengthMeasure)
+				)
+			 |
+				~ (
+					p__d__instance(POINT2,c__GeometricPoint)
+				)
+			 |
+				~ (
+					p__d__instance(POINT1,c__GeometricPoint)
+				)
+			 |
+				~ (
+					p__geometricDistance(POINT1,POINT2,LENGTH)
+				)
+			)
+		)
+	)
+).
+

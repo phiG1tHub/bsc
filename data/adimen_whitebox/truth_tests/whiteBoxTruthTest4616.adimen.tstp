@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest4616, conjecture,
+	(?[OBJ1,OBJ2,MEAS]: 
+		(
+			(
+				(
+					p__d__instance(MEAS,c__ConstantQuantity)
+				)
+			 &
+				(
+					p__d__instance(OBJ1,c__Object)
+				)
+			 &
+				(
+					p__d__instance(OBJ2,c__SelfConnectedObject)
+				)
+			 &
+				(
+					p__measure(OBJ1,MEAS)
+				)
+			 &
+				(
+					p__contains(OBJ2,OBJ1)
+				)
+			)
+		)
+	)
+).
+

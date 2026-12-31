@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest2070, conjecture,
+	(?[DECISION]: 
+		(
+			(![DECIDE]: 
+				(
+					(
+						~ (
+							p__d__instance(DECIDE,c__Deciding)
+						)
+					 |
+						~ (
+							p__earlier(f__WhenFn1(DECIDE),f__WhenFn1(DECISION))
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

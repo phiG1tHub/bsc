@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest6918, conjecture,
+	(?[WORK,PERSON]: 
+		(
+			(
+				(
+					p__d__subclass(WORK,c__IntentionalProcess)
+				)
+			 &
+				(
+					p__d__instance(PERSON,c__Human)
+				)
+			 &
+				(
+					p__hasOccupation(PERSON,WORK)
+				)
+			)
+		)
+	)
+).
+

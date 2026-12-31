@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest5881, conjecture,
+	(?[BOOK1]: 
+		(
+			p__d__instance(BOOK1,c__Book)
+		)
+	)
+).
+

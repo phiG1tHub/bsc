@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest2376, conjecture,
+	(?[PROC]: 
+		(
+			~ (
+				p__d__instance(PROC,c__ChemicalProcess)
+			)
+		)
+	)
+).
+

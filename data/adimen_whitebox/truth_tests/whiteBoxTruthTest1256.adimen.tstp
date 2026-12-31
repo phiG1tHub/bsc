@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest1256, conjecture,
+	(?[NUMBER,QUANTITY]: 
+		(
+			(
+				(
+					p__d__instance(NUMBER,c__RealNumber)
+				)
+			 &
+				(
+					p__d__instance(QUANTITY,c__PhysicalQuantity)
+				)
+			 &
+				(
+					( QUANTITY = f__MeasureFn2(NUMBER,c__Coulomb) )
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest2058, conjecture,
+	(?[ORG]: 
+		(
+			~ (
+				p__d__instance(ORG,c__JudicialOrganization)
+			)
+		)
+	)
+).
+

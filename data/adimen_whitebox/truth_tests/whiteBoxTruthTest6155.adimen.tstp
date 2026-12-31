@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest6155, conjecture,
+	(?[CHARGE,GOV]: 
+		(
+			(
+				(
+					p__d__instance(GOV,c__Government)
+				)
+			 &
+				(
+					p__agent(CHARGE,GOV)
+				)
+			)
+		)
+	)
+).
+

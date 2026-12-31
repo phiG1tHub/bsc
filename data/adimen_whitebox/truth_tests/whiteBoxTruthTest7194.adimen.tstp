@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest7194, conjecture,
+	(?[P1,P2]: 
+		(
+			p__cousin(P1,P2)
+		)
+	)
+).
+

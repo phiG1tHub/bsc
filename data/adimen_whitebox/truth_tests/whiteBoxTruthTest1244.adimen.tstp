@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest1244, conjecture,
+	(?[NUMBER]: 
+		(
+			(
+				(
+					p__d__instance(NUMBER,c__RealNumber)
+				)
+			 &
+				(
+					( NUMBER = f__MultiplicationFn2(c__1,NUMBER) )
+				)
+			)
+		)
+	)
+).
+

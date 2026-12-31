@@ -1,0 +1,18 @@
+fof( whiteBoxTruthTest3783, conjecture,
+	(?[D,ANI]: 
+		(
+			(
+				~ (
+					p__d__instance(ANI,c__Animal)
+				)
+			 |
+				~ (
+					p__d__instance(D,c__DiseaseOrSyndrome)
+				)
+			 |
+				p__attribute(ANI,D)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest0983, conjecture,
+	(?[CLASS]: 
+		(
+			p__d__instance(CLASS,c__MutuallyDisjointClass)
+		)
+	)
+).
+

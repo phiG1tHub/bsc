@@ -1,0 +1,30 @@
+fof( whiteBoxTruthTest5355, conjecture,
+	(?[E,P1,P2]: 
+		(
+			(
+				(
+					p__d__instance(P1,c__Human)
+				)
+			 &
+				(
+					p__d__instance(P2,c__Human)
+				)
+			 &
+				(
+					~ (
+						( P1 = P2 )
+					)
+				)
+			 &
+				(
+					p__agent(E,P1)
+				)
+			 &
+				(
+					p__agent(E,P2)
+				)
+			)
+		)
+	)
+).
+

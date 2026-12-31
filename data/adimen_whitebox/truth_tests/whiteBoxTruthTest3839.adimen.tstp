@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest3839, conjecture,
+	(?[RADAR]: 
+		(
+			~ (
+				p__d__instance(RADAR,c__Radar)
+			)
+		)
+	)
+).
+

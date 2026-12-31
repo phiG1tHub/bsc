@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest1123, conjecture,
+	(?[PART,SYSTEM]: 
+		(
+			p__systemPart(PART,SYSTEM)
+		)
+	)
+).
+

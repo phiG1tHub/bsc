@@ -1,0 +1,22 @@
+fof( whiteBoxTruthTest5227, conjecture,
+	(?[T,V]: 
+		(
+			(
+				(
+					p__d__instance(V,c__Vertebrate)
+				)
+			 &
+				(
+					p__part(T,V)
+				)
+			 &
+				(
+					~ (
+						p__d__instance(V,c__Human)
+					)
+				)
+			)
+		)
+	)
+).
+

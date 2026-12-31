@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest0525, conjecture,
+	(?[OBJ,AGENT,PURP]: 
+		(
+			(
+				(
+					p__d__instance(PURP,c__Formula)
+				)
+			 &
+				(
+					p__hasPurposeForAgent(OBJ,PURP,AGENT)
+				)
+			)
+		)
+	)
+).
+

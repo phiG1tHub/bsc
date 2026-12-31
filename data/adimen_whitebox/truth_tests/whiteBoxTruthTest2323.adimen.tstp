@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest2323, conjecture,
+	(?[OBJ,REPAIR,DAMAGE]: 
+		(
+			(
+				(
+					p__d__instance(DAMAGE,c__Damaging)
+				)
+			 &
+				(
+					p__patient(DAMAGE,OBJ)
+				)
+			 &
+				(
+					p__earlier(f__WhenFn1(DAMAGE),f__WhenFn1(REPAIR))
+				)
+			)
+		)
+	)
+).
+

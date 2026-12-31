@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest6098, conjecture,
+	(?[AGENT,PROCESS]: 
+		(
+			~ (
+				p__commentator(AGENT,PROCESS)
+			)
+		)
+	)
+).
+

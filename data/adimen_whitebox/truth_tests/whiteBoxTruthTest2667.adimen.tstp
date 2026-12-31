@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest2667, conjecture,
+	(?[LAND1,LAND2]: 
+		(
+			(
+				(
+					p__d__instance(LAND2,c__Object)
+				)
+			 &
+				(
+					p__part(LAND1,LAND2)
+				)
+			 &
+				(
+					(
+						p__d__instance(LAND2,c__Continent)
+					 |
+						p__d__instance(LAND2,c__Island)
+					)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest0590, conjecture,
+	(?[RELATION,CLASS]: 
+		(
+			(
+				~ (
+					p__partialOrderingOn(RELATION,CLASS)
+				)
+			 |
+				~ (
+					p__trichotomizingOn(RELATION,CLASS)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest5414, conjecture,
+	(?[E]: 
+		(
+			p__d__instance(E,c__Eyelid)
+		)
+	)
+).
+

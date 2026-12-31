@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest0282, conjecture,
+	(?[OBJ,SUBSTANCE1]: 
+		(
+			p__material(SUBSTANCE1,OBJ)
+		)
+	)
+).
+

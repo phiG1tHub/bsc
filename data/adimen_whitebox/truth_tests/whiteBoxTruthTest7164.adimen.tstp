@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest7164, conjecture,
+	(?[EVENT,PROVIDER]: 
+		(
+			(
+				(
+					p__d__instance(PROVIDER,c__CognitiveAgent)
+				)
+			 &
+				(
+					p__serviceProvider(EVENT,PROVIDER)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest0405, conjecture,
+	(?[X]: 
+		(
+			p__greaterThan(c__0,X)
+		)
+	)
+).
+

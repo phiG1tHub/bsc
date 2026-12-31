@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest2553, conjecture,
+	(?[MOVE]: 
+		(
+			~ (
+				p__d__instance(MOVE,c__Maneuver)
+			)
+		)
+	)
+).
+

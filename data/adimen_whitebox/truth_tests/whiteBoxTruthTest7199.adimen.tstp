@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest7199, conjecture,
+	(?[P1,G2]: 
+		(
+			~ (
+				p__grandfather(P1,G2)
+			)
+		)
+	)
+).
+

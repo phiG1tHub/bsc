@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest4593, conjecture,
+	(?[A,P,H]: 
+		(
+			(
+				(
+					p__d__instance(H,c__Hand)
+				)
+			 &
+				(
+					p__attribute(H,c__Fist)
+				)
+			 &
+				(
+					p__part(H,A)
+				)
+			 &
+				(
+					p__instrument(P,H)
+				)
+			)
+		)
+	)
+).
+

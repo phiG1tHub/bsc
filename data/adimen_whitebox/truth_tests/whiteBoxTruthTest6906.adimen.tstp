@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest6906, conjecture,
+	(?[H]: 
+		(
+			(
+				(
+					p__d__instance(H,c__Human)
+				)
+			 &
+				(
+					p__hasExpertise(H,c__Architecture)
+				)
+			)
+		)
+	)
+).
+

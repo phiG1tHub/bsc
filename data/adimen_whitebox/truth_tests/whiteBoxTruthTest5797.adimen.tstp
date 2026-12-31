@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest5797, conjecture,
+	(?[D,O]: 
+		(
+			(
+				~ (
+					p__d__instance(D,c__DataStorageDevice)
+				)
+			 |
+				~ (
+					p__d__instance(O,c__ContentBearingObject)
+				)
+			 |
+				~ (
+					p__stored(O,D)
+				)
+			)
+		)
+	)
+).
+

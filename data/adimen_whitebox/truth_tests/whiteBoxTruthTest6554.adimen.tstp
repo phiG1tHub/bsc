@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest6554, conjecture,
+	(?[P]: 
+		(
+			(![D,T]: 
+				(
+					(
+						~ (
+							p__d__instance(D,c__DiagnosticProcess)
+						)
+					 |
+						~ (
+							p__agent(D,P)
+						)
+					 |
+						~ (
+							p__d__instance(T,c__Tooth)
+						)
+					 |
+						~ (
+							p__patient(D,T)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

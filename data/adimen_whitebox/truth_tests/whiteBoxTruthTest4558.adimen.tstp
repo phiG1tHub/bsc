@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest4558, conjecture,
+	(?[CS]: 
+		(
+			p__d__instance(CS,c__ConjugatedSubstance)
+		)
+	)
+).
+

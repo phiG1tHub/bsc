@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest0522, conjecture,
+	(?[OBJ,AGENT]: 
+		(
+			(
+				(
+					p__d__instance(OBJ,c__Physical)
+				)
+			 &
+				(
+					p__d__instance(AGENT,c__CognitiveAgent)
+				)
+			 &
+				(
+					p__wants(AGENT,OBJ)
+				)
+			)
+		)
+	)
+).
+include('../../symbol_meaning_proof_guidance/similarity_for_conjecture/adimen.sumo.tstp').

@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest4303, conjecture,
+	(?[RECTANGLE]: 
+		(
+			p__d__instance(RECTANGLE,c__Rectangle)
+		)
+	)
+).
+

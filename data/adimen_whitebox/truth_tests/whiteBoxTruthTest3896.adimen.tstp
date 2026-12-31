@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest3896, conjecture,
+	(?[T]: 
+		(
+			(![C1,C2]: 
+				(
+					(
+						~ (
+							p__d__instance(C2,c__Object)
+						)
+					 |
+						~ (
+							p__d__instance(C1,c__Object)
+						)
+					 |
+						~ (
+							p__copy(C1,C2)
+						)
+					 |
+						~ (
+							( T = f__MereologicalSumFn2(C1,C2) )
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

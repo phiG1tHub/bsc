@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest4834, conjecture,
+	(?[AT]: 
+		(
+			(![P]: 
+				(
+					(
+						~ (
+							p__d__instance(P,c__Pulling)
+						)
+					 |
+						~ (
+							p__agent(P,AT)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

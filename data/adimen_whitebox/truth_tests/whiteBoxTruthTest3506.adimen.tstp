@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest3506, conjecture,
+	(?[R]: 
+		(
+			~ (
+				p__d__instance(R,c__RadiatingVisibleLight)
+			)
+		)
+	)
+).
+

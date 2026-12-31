@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest7085, conjecture,
+	(?[X]: 
+		(
+			p__hasSkill(c__MusicalPerformance,X)
+		)
+	)
+).
+

@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest5421, conjecture,
+	(?[O,S,I1]: 
+		(
+			(
+				~ (
+					p__d__subclass(S,c__NaturalSubstance)
+				)
+			 |
+				~ (
+					p__d__subclass(O,c__OrganicObject)
+				)
+			 |
+				~ (
+					p__d__instance(I1,c__Object)
+				)
+			 |
+				~ (
+					p__secretesSubstance(O,S)
+				)
+			 |
+				~ (
+					p__d__instance(I1,O)
+				)
+			)
+		)
+	)
+).
+

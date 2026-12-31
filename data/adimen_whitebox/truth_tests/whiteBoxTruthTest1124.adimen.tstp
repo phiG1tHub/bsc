@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest1124, conjecture,
+	(?[SYSTEM]: 
+		(
+			~ (
+				p__d__instance(SYSTEM,c__PhysicalSystem)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest1309, conjecture,
+	(?[O,M]: 
+		(
+			(![M2]: 
+				(
+					(
+						~ (
+							p__d__instance(M2,c__LengthMeasure)
+						)
+					 |
+						~ (
+							p__linearExtent(O,M2)
+						)
+					 |
+						~ (
+							p__greaterThan(M2,M)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

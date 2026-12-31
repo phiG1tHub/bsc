@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest3330, conjecture,
+	(?[AGENT1,FORMULA,AGENT2]: 
+		(
+			~ (
+				p__confersRight(FORMULA,AGENT1,AGENT2)
+			)
+		)
+	)
+).
+

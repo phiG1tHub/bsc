@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest7722, conjecture,
+	(?[NUM]: 
+		(
+			p__greaterThanOrEqualTo(NUM,c__10)
+		)
+	)
+).
+

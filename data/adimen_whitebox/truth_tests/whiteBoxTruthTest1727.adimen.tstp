@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest1727, conjecture,
+	(?[SIDE,PART,DIRECT]: 
+		(
+			(
+				(
+					p__d__instance(DIRECT,c__PositionalAttribute)
+				)
+			 &
+				(
+					p__orientation(SIDE,PART,DIRECT)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest3539, conjecture,
+	(?[REGISTER]: 
+		(
+			p__d__instance(REGISTER,c__Registering)
+		)
+	)
+).
+

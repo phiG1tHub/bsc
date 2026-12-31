@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest0118, conjecture,
+	(?[ROW1,ROW2]: 
+		(
+			~ (
+				p__contraryAttribute2(ROW1,ROW2)
+			)
+		)
+	)
+).
+

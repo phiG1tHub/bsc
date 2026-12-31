@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest0175, conjecture,
+	(?[E2,E1,ATT]: 
+		(
+			(
+				~ (
+					p__d__instance(ATT,c__Attribute)
+				)
+			 |
+				~ (
+					p__greaterThanByQuality(E1,E2,ATT)
+				)
+			)
+		)
+	)
+).
+

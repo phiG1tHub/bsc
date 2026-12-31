@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest2145, conjecture,
+	(?[TRANSFER,AGENT,PATIENT]: 
+		(
+			(
+				~ (
+					p__d__instance(AGENT,c__Agent)
+				)
+			 |
+				~ (
+					p__d__instance(TRANSFER,c__Transfer)
+				)
+			 |
+				~ (
+					p__agent(TRANSFER,AGENT)
+				)
+			 |
+				~ (
+					p__patient(TRANSFER,PATIENT)
+				)
+			)
+		)
+	)
+).
+

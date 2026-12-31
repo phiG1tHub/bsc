@@ -1,0 +1,32 @@
+fof( whiteBoxTruthTest3570, conjecture,
+	(?[OBJECT,AGENT,DATE]: 
+		(
+			(![PROCESS]: 
+				(
+					(
+						~ (
+							p__d__instance(PROCESS,c__Process)
+						)
+					 |
+						~ (
+							p__patient(PROCESS,OBJECT)
+						)
+					 |
+						~ (
+							p__agent(PROCESS,AGENT)
+						)
+					 |
+						~ (
+							p__uses(OBJECT,AGENT)
+						)
+					 |
+						~ (
+							p__temporalPart(DATE,f__WhenFn1(PROCESS))
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

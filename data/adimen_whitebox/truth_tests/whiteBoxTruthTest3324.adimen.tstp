@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest3324, conjecture,
+	(?[FORMULA]: 
+		(
+			~ (
+				p__modalAttribute(FORMULA,c__Necessity)
+			)
+		)
+	)
+).
+

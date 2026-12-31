@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest3804, conjecture,
+	(?[R]: 
+		(
+			p__d__instance(R,c__Ramp)
+		)
+	)
+).
+

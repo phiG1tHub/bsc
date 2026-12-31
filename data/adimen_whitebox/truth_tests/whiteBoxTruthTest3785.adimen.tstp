@@ -1,0 +1,32 @@
+fof( whiteBoxTruthTest3785, conjecture,
+	(?[ANI,P,W]: 
+		(
+			(
+				(
+					p__d__instance(P,c__BiologicalProcess)
+				)
+			 &
+				(
+					p__d__instance(P,c__Removing)
+				)
+			 &
+				(
+					p__origin(P,ANI)
+				)
+			 &
+				(
+					p__d__instance(W,c__Sewage)
+				)
+			 &
+				(
+					p__agent(P,ANI)
+				)
+			 &
+				(
+					p__patient(P,W)
+				)
+			)
+		)
+	)
+).
+

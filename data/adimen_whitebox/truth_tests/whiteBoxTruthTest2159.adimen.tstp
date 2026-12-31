@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest2159, conjecture,
+	(?[CARRY,ANIMAL]: 
+		(
+			(
+				(
+					p__d__instance(ANIMAL,c__Animal)
+				)
+			 &
+				(
+					p__instrument(CARRY,ANIMAL)
+				)
+			)
+		)
+	)
+).
+

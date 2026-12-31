@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest6471, conjecture,
+	(?[Humus]: 
+		(
+			p__d__instance(Humus,c__Humus)
+		)
+	)
+).
+

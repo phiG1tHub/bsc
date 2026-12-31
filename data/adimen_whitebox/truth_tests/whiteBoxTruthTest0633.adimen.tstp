@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest0633, conjecture,
+	(?[T1,T2]: 
+		(
+			p__beforeOrEqual(f__BeginFn1(T1),f__BeginFn1(T2))
+		)
+	)
+).
+

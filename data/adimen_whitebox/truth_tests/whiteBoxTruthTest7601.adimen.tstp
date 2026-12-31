@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest7601, conjecture,
+	(?[FE]: 
+		(
+			p__d__instance(FE,c__FireExtinguisher)
+		)
+	)
+).
+

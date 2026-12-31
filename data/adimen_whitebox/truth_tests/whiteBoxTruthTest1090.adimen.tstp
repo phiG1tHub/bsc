@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest1090, conjecture,
+	(?[PATH,NUMBER1,NUMBER2]: 
+		(
+			~ (
+				( f__PathWeightFn1(PATH) = f__AdditionFn2(NUMBER1,NUMBER2) )
+			)
+		)
+	)
+).
+

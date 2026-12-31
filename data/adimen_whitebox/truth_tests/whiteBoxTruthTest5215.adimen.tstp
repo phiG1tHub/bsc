@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest5215, conjecture,
+	(?[VERT,SPINE]: 
+		(
+			(
+				(
+					p__d__instance(VERT,c__Animal)
+				)
+			 &
+				(
+					p__component(SPINE,VERT)
+				)
+			 &
+				(
+					p__d__instance(SPINE,c__SpinalColumn)
+				)
+			)
+		)
+	)
+).
+

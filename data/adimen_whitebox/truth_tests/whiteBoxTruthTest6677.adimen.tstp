@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest6677, conjecture,
+	(?[SYLLABLE]: 
+		(
+			p__attribute(SYLLABLE,c__Stressed)
+		)
+	)
+).
+

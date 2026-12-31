@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest2316, conjecture,
+	(?[CONFINE]: 
+		(
+			p__d__instance(CONFINE,c__Confining)
+		)
+	)
+).
+

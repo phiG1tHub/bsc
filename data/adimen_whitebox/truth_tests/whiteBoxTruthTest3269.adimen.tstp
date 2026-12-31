@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest3269, conjecture,
+	(?[TIME2,TIME1]: 
+		(
+			( f__RelativeTimeFn2(TIME1,c__PacificTimeZone) = TIME2 )
+		)
+	)
+).
+

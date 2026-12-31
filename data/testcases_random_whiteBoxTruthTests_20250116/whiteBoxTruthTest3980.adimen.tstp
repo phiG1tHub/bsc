@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest3980, conjecture,
+	(?[PP]: 
+		(
+			(![PAINT,PAINTING]: 
+				(
+					(
+						~ (
+							p__d__instance(PAINT,c__Paint)
+						)
+					 |
+						~ (
+							p__d__instance(PAINTING,c__Painting)
+						)
+					 |
+						~ (
+							p__resource(PAINTING,PAINT)
+						)
+					 |
+						~ (
+							p__result(PAINTING,PP)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

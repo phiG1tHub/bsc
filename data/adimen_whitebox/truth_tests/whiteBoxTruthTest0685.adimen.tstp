@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest0685, conjecture,
+	(?[PROC,OBJ]: 
+		(
+			p__eventPartlyLocated(PROC,OBJ)
+		)
+	)
+).
+

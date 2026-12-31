@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest1912, conjecture,
+	(?[PROC]: 
+		(
+			p__d__instance(PROC,c__OrganOrTissueProcess)
+		)
+	)
+).
+

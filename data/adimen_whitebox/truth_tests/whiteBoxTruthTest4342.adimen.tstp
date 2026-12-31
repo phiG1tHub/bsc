@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest4342, conjecture,
+	(?[P,B]: 
+		(
+			(![C]: 
+				(
+					(
+						~ (
+							p__d__instance(C,c__Clothing)
+						)
+					 |
+						~ (
+							p__wears(P,C)
+						)
+					 |
+						~ (
+							p__meetsSpatially(B,C)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

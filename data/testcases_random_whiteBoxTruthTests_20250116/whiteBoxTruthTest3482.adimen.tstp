@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest3482, conjecture,
+	(?[REM]: 
+		(
+			(![DEATH]: 
+				(
+					(
+						~ (
+							p__d__instance(DEATH,c__Death)
+						)
+					 |
+						~ (
+							p__result(DEATH,REM)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

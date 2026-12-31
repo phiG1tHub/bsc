@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest0554, conjecture,
+	(?[FUNCTION]: 
+		(
+			~ (
+				p__valence(FUNCTION,c__3)
+			)
+		)
+	)
+).
+

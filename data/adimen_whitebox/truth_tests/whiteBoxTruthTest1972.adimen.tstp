@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest1972, conjecture,
+	(?[ORGANISM,FATHER]: 
+		(
+			~ (
+				p__father(ORGANISM,FATHER)
+			)
+		)
+	)
+).
+

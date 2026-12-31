@@ -1,0 +1,48 @@
+fof( whiteBoxTruthTest6382, conjecture,
+	(?[CM]: 
+		(
+			(![R,A,O1,O2]: 
+				(
+					(
+						~ (
+							p__d__instance(O1,c__Agent)
+						)
+					 |
+						~ (
+							p__d__instance(A,c__Object)
+						)
+					 |
+						~ (
+							p__d__instance(O2,c__Agent)
+						)
+					 |
+						~ (
+							p__d__instance(R,c__Rotating)
+						)
+					 |
+						~ (
+							p__axis(A,O1)
+						)
+					 |
+						~ (
+							p__origin(CM,A)
+						)
+					 |
+						~ (
+							p__experiencer(R,O1)
+						)
+					 |
+						~ (
+							p__experiencer(CM,O2)
+						)
+					 |
+						~ (
+							p__causes(R,CM)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

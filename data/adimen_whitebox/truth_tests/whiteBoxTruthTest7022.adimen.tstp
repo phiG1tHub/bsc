@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest7022, conjecture,
+	(?[X]: 
+		(
+			(![N]: 
+				(
+					(
+						~ (
+							p__d__instance(N,c__RealNumber)
+						)
+					 |
+						~ (
+							p__measure(X,f__MeasureFn2(N,c__PoundMass))
+						)
+					 |
+						~ (
+							p__lessThan(N,c__10)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

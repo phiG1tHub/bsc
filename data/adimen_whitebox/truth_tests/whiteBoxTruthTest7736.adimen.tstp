@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest7736, conjecture,
+	(?[X]: 
+		(
+			~ (
+				p__d__subclass(X,c__UniformClothing)
+			)
+		)
+	)
+).
+

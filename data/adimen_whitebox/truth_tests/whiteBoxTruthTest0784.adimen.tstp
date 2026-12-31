@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest0784, conjecture,
+	(?[EXPRESS,LANGUAGE]: 
+		(
+			p__expressedInLanguage(EXPRESS,LANGUAGE)
+		)
+	)
+).
+

@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest1812, conjecture,
+	(?[OBJ]: 
+		(
+			~ (
+				( OBJ = f__MereologicalComplementFn1(f__MereologicalComplementFn1(OBJ)) )
+			)
+		)
+	)
+).
+

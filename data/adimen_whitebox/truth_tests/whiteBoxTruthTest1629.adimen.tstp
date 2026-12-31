@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest1629, conjecture,
+	(?[CLASS,TIME1,TIME2]: 
+		(
+			(
+				(
+					p__d__instance(TIME2,c__TimeInterval)
+				)
+			 &
+				(
+					p__d__instance(TIME2,CLASS)
+				)
+			 &
+				(
+					p__meetsTemporally(TIME1,TIME2)
+				)
+			)
+		)
+	)
+).
+

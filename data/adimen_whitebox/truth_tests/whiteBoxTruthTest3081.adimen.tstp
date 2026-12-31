@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest3081, conjecture,
+	(?[ORGANISM1,ORGANISM3]: 
+		(
+			p__ancestor(ORGANISM3,ORGANISM1)
+		)
+	)
+).
+

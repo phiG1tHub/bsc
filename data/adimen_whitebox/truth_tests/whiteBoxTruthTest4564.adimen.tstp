@@ -1,0 +1,32 @@
+fof( whiteBoxTruthTest4564, conjecture,
+	(?[COMPOUND1,COMPOUND2]: 
+		(
+			(![NUMBER1,NUMBER2]: 
+				(
+					(
+						~ (
+							p__d__instance(NUMBER1,c__PositiveInteger)
+						)
+					 |
+						~ (
+							p__d__instance(NUMBER2,c__PositiveInteger)
+						)
+					 |
+						~ (
+							p__protonNumber(COMPOUND1,NUMBER1)
+						)
+					 |
+						~ (
+							p__protonNumber(COMPOUND2,NUMBER2)
+						)
+					 |
+						~ (
+							( NUMBER1 = f__AdditionFn2(NUMBER2,c__1) )
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

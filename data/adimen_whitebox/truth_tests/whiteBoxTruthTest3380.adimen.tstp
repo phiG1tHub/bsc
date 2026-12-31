@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest3380, conjecture,
+	(?[OBJ]: 
+		(
+			(![CHANGE]: 
+				(
+					(
+						~ (
+							p__d__instance(CHANGE,c__ShapeChange)
+						)
+					 |
+						~ (
+							p__patient(CHANGE,OBJ)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

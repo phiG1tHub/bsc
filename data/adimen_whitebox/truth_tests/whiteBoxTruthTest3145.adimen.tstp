@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest3145, conjecture,
+	(?[ORG]: 
+		(
+			~ (
+				p__d__instance(ORG,c__MilitaryForce)
+			)
+		)
+	)
+).
+

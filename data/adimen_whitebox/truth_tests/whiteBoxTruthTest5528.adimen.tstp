@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest5528, conjecture,
+	(?[AGENT,THING]: 
+		(
+			~ (
+				p__disapproves(AGENT,THING)
+			)
+		)
+	)
+).
+

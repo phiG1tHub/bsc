@@ -1,0 +1,62 @@
+fof( whiteBoxTruthTest2097, conjecture,
+	(?[PROCESS,MEASURE1,DISTANCE,PATH1,SOURCE,DEST,OBJ]: 
+		(
+			(
+				~ (
+					p__d__instance(PATH1,c__Object)
+				)
+			 |
+				~ (
+					p__d__instance(PROCESS,c__Motion)
+				)
+			 |
+				~ (
+					p__d__instance(SOURCE,c__Object)
+				)
+			 |
+				~ (
+					p__d__instance(DEST,c__Object)
+				)
+			 |
+				~ (
+					p__d__instance(MEASURE1,c__LengthMeasure)
+				)
+			 |
+				~ (
+					p__d__instance(DISTANCE,c__LengthMeasure)
+				)
+			 |
+				~ (
+					p__d__instance(OBJ,c__Object)
+				)
+			 |
+				~ (
+					p__path(PROCESS,PATH1)
+				)
+			 |
+				~ (
+					p__origin(PROCESS,SOURCE)
+				)
+			 |
+				~ (
+					p__destination(PROCESS,DEST)
+				)
+			 |
+				~ (
+					p__length(PATH1,MEASURE1)
+				)
+			 |
+				~ (
+					p__distance(SOURCE,DEST,DISTANCE)
+				)
+			 |
+				p__greaterThan(MEASURE1,DISTANCE)
+			 |
+				~ (
+					p__part(OBJ,PATH1)
+				)
+			)
+		)
+	)
+).
+

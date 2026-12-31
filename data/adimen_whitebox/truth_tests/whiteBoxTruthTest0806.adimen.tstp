@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest0806, conjecture,
+	(?[NUMBER,INT1,INT2]: 
+		(
+			(
+				(
+					p__d__instance(INT1,c__Integer)
+				)
+			 &
+				(
+					p__d__instance(INT2,c__Integer)
+				)
+			 &
+				(
+					( NUMBER = f__DivisionFn2(INT1,INT2) )
+				)
+			)
+		)
+	)
+).
+

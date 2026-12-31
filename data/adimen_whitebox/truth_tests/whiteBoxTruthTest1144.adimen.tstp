@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest1144, conjecture,
+	(?[AA,N,M]: 
+		(
+			~ (
+				p__arcWeight(AA,f__MeasureFn2(N,M))
+			)
+		)
+	)
+).
+

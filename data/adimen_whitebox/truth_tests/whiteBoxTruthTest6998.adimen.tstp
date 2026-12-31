@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest6998, conjecture,
+	(?[A,M]: 
+		(
+			(
+				(
+					p__d__instance(M,c__Molecule)
+				)
+			 &
+				(
+					p__part(A,M)
+				)
+			)
+		)
+	)
+).
+

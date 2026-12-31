@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest2174, conjecture,
+	(?[OBJ,IMPACT]: 
+		(
+			(![IMPEL]: 
+				(
+					(
+						~ (
+							p__d__instance(IMPEL,c__Impelling)
+						)
+					 |
+						~ (
+							p__patient(IMPEL,OBJ)
+						)
+					 |
+						~ (
+							p__earlier(f__WhenFn1(IMPEL),f__WhenFn1(IMPACT))
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

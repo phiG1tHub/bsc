@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest2654, conjecture,
+	(?[AREA,PERSON]: 
+		(
+			~ (
+				p__leader(f__GovernmentFn1(AREA),PERSON)
+			)
+		)
+	)
+).
+

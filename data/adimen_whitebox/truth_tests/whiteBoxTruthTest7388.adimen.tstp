@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest7388, conjecture,
+	(?[INDIV,PLACE]: 
+		(
+			p__birthplace(INDIV,PLACE)
+		)
+	)
+).
+

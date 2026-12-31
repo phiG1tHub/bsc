@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest2915, conjecture,
+	(?[DOC]: 
+		(
+			~ (
+				p__d__instance(DOC,c__Certificate)
+			)
+		)
+	)
+).
+

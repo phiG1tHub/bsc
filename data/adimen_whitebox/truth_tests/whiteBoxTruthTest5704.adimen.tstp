@@ -1,0 +1,26 @@
+fof( whiteBoxTruthTest5704, conjecture,
+	(?[PROP,AGENT,AGREEMENT]: 
+		(
+			(
+				(![CLAUSE]: 
+					(
+						(
+							~ (
+								p__d__instance(CLAUSE,c__ContentBearingPhysical)
+							)
+						 |
+							~ (
+								p__containsInformation(CLAUSE,PROP)
+							)
+						)
+					)
+				)
+			 |
+				~ (
+					p__partyToAgreement(AGENT,AGREEMENT)
+				)
+			)
+		)
+	)
+).
+

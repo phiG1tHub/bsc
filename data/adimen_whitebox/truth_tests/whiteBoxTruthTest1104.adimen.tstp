@@ -1,0 +1,18 @@
+fof( whiteBoxTruthTest1104, conjecture,
+	(?[NODE2,NODE1,PATH]: 
+		(
+			(
+				(
+					( f__GraphPathFn2(NODE1,NODE2) = PATH )
+				)
+			 &
+				(
+					~ (
+						( f__GraphPathFn2(NODE2,NODE1) = PATH )
+					)
+				)
+			)
+		)
+	)
+).
+

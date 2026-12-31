@@ -1,0 +1,50 @@
+[project]
+name = "clause-selection"
+version = "0.1.0"
+description = "Compare clause selection heuristics for iProver"
+readme = "README.md"
+requires-python = ">=3.14,<3.15"
+dependencies = [
+    "numpy==2.4.6",
+    "python-dotenv==1.2.4",
+    "requests==2.34.2",
+]
+
+[project.optional-dependencies]
+semantic = ["sentence-transformers[onnx]==5.6.0", "torch==2.13.0"]
+model2vec = ["model2vec[distill]==0.8.2"]
+evaluation = ["matplotlib==3.11.0", "pandas==3.0.3", "plotly==6.8.0"]
+
+[project.scripts]
+agent = "clause_selection.agent.server:main"
+experiment = "clause_selection.experiments.run_config:main"
+compare = "clause_selection.experiments.run_experiments:main"
+plot = "clause_selection.evaluation.cli:main"
+
+[dependency-groups]
+dev = ["pytest==9.1.1", "ruff==0.17.7", "clause-selection[evaluation]"]
+benchmark = [
+    "clause-selection[semantic,model2vec,evaluation]",
+    "scikit-learn==1.9.0",
+    "embeddings-bench",
+]
+
+[tool.uv.sources]
+embeddings-bench = { path = "embeddings_bench", editable = true }
+
+[build-system]
+requires = ["uv_build>=0.13,<0.14"]
+build-backend = "uv_build"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+pythonpath = ["."]
+addopts = ["--import-mode=importlib"]
+
+[tool.ruff]
+include = ["src/clause_selection/**/*.py", "tests/**/*.py", "scripts/*.py"]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E9", "F", "I"]

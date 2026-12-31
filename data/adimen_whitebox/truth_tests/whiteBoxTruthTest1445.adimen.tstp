@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest1445, conjecture,
+	(?[INTERVAL2,INTERVAL1]: 
+		(
+			( f__EndFn1(INTERVAL2) = f__EndFn1(INTERVAL1) )
+		)
+	)
+).
+

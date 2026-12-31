@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest7981, conjecture,
+	(?[TC]: 
+		(
+			~ (
+				p__d__instance(TC,c__TradingCard)
+			)
+		)
+	)
+).
+

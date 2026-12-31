@@ -1,0 +1,36 @@
+fof( whiteBoxTruthTest4658, conjecture,
+	(?[L,U]: 
+		(
+			(![R,P]: 
+				(
+					(
+						~ (
+							p__d__instance(P,c__Agent)
+						)
+					 |
+						~ (
+							p__possesses(L,U)
+						)
+					 |
+						~ (
+							p__tenant(P,U)
+						)
+					 |
+						~ (
+							p__agent(R,P)
+						)
+					 |
+						~ (
+							p__d__instance(R,c__Renting)
+						)
+					 |
+						~ (
+							p__patient(R,U)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

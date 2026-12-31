@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest4450, conjecture,
+	(?[I]: 
+		(
+			~ (
+				p__attribute(I,c__Larval)
+			)
+		)
+	)
+).
+

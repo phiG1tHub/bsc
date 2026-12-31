@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest4956, conjecture,
+	(?[ORG]: 
+		(
+			(![PROC,GOV]: 
+				(
+					(
+						~ (
+							p__d__instance(PROC,c__RegulatoryProcess)
+						)
+					 |
+						~ (
+							p__patient(PROC,ORG)
+						)
+					 |
+						~ (
+							p__agent(PROC,GOV)
+						)
+					 |
+						~ (
+							p__d__instance(GOV,c__Government)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

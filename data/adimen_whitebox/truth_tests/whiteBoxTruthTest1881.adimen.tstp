@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest1881, conjecture,
+	(?[HOLE1,OBJ,HOLE2]: 
+		(
+			(
+				~ (
+					p__d__instance(HOLE1,c__Hole)
+				)
+			 |
+				~ (
+					p__d__instance(OBJ,c__Object)
+				)
+			 |
+				~ (
+					p__d__instance(HOLE2,c__Hole)
+				)
+			 |
+				~ (
+					p__fills(OBJ,HOLE1)
+				)
+			 |
+				~ (
+					p__properPart(HOLE2,HOLE1)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest7338, conjecture,
+	(?[WHOLE]: 
+		(
+			p__d__subclass(WHOLE,c__Object)
+		)
+	)
+).
+

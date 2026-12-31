@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest0522, conjecture,
+	(?[OBJ,AGENT]: 
+		(
+			(
+				(
+					p__d__instance(OBJ,c__Physical)
+				)
+			 &
+				(
+					p__d__instance(AGENT,c__CognitiveAgent)
+				)
+			 &
+				(
+					p__wants(AGENT,OBJ)
+				)
+			)
+		)
+	)
+).
+include('../../../../data/adimen.sumo.tstp').

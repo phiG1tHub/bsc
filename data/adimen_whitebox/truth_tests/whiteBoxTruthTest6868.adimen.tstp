@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest6868, conjecture,
+	(?[P]: 
+		(
+			~ (
+				p__hasSkill(c__PlacingUnderArrest,P)
+			)
+		)
+	)
+).
+

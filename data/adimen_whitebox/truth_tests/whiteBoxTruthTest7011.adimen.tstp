@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest7011, conjecture,
+	(?[X,BOMB]: 
+		(
+			(
+				(
+					p__d__instance(BOMB,c__Bomb)
+				)
+			 &
+				(
+					p__instrument(X,BOMB)
+				)
+			)
+		)
+	)
+).
+

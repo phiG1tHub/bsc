@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest5403, conjecture,
+	(?[HYPO,BRAIN]: 
+		(
+			(
+				(
+					p__d__instance(BRAIN,c__Brain)
+				)
+			 &
+				(
+					p__part(HYPO,BRAIN)
+				)
+			)
+		)
+	)
+).
+

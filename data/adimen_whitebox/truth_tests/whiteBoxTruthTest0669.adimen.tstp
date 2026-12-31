@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest0669, conjecture,
+	(?[PROC,AGENT]: 
+		(
+			p__capability(PROC,c__agent,AGENT)
+		)
+	)
+).
+

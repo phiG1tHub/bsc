@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest2866, conjecture,
+	(?[PREP]: 
+		(
+			~ (
+				p__d__instance(PREP,c__ParticleWord)
+			)
+		)
+	)
+).
+

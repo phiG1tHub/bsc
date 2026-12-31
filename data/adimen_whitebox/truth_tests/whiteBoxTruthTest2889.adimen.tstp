@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest2889, conjecture,
+	(?[AGENT,TEXTCLASS]: 
+		(
+			(
+				~ (
+					p__d__subclass(TEXTCLASS,c__Text)
+				)
+			 |
+				~ (
+					p__d__instance(AGENT,c__Agent)
+				)
+			 |
+				~ (
+					p__authors(AGENT,TEXTCLASS)
+				)
+			)
+		)
+	)
+).
+

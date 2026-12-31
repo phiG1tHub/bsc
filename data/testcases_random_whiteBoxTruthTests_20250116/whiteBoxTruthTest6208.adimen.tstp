@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest6208, conjecture,
+	(?[T]: 
+		(
+			p__d__instance(T,c__Testament)
+		)
+	)
+).
+

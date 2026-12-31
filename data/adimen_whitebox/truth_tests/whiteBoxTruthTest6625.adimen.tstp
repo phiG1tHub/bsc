@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest6625, conjecture,
+	(?[AUTUMN,WINTER]: 
+		(
+			(
+				(
+					p__d__instance(WINTER,c__WinterSeason)
+				)
+			 &
+				(
+					p__meetsTemporally(AUTUMN,WINTER)
+				)
+			)
+		)
+	)
+).
+

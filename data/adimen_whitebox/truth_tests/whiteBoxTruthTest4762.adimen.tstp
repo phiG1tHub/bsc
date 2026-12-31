@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest4762, conjecture,
+	(?[PLACE]: 
+		(
+			~ (
+				p__capability(c__Cooking,c__eventLocated,PLACE)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest3847, conjecture,
+	(?[AGENT,OBJECT]: 
+		(
+			p__discovers(AGENT,OBJECT)
+		)
+	)
+).
+

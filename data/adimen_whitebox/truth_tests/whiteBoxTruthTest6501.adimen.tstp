@@ -1,0 +1,12 @@
+fof( whiteBoxTruthTest6501, conjecture,
+	(?[C]: 
+		(
+			(
+				p__d__instance(C,c__PlantAnatomicalStructure)
+			 |
+				p__d__instance(C,c__PlantSubstance)
+			)
+		)
+	)
+).
+

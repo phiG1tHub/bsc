@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest2706, conjecture,
+	(?[BACTERIUM]: 
+		(
+			p__d__instance(BACTERIUM,c__Bacterium)
+		)
+	)
+).
+

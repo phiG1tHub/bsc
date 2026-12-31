@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest2909, conjecture,
+	(?[NUMBER,TEXT1,TEXT2]: 
+		(
+			(
+				~ (
+					p__d__instance(NUMBER,c__PositiveInteger)
+				)
+			 |
+				~ (
+					p__d__subclass(TEXT1,c__ContentBearingObject)
+				)
+			 |
+				~ (
+					p__d__subclass(TEXT2,c__ContentBearingObject)
+				)
+			 |
+				~ (
+					( f__EditionFn2(TEXT1,NUMBER) = TEXT2 )
+				)
+			)
+		)
+	)
+).
+

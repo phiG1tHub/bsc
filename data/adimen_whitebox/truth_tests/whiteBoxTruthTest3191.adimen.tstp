@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest3191, conjecture,
+	(?[VALUE,ITEM]: 
+		(
+			(
+				~ (
+					p__property(ITEM,VALUE)
+				)
+			 |
+				~ (
+					p__d__instance(VALUE,c__TruthValue)
+				)
+			)
+		)
+	)
+).
+

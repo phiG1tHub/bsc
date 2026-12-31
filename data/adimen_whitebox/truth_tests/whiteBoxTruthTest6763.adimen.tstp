@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest6763, conjecture,
+	(?[MULE,DONKEY,HORSE]: 
+		(
+			(
+				(
+					p__father(MULE,DONKEY)
+				)
+			 &
+				(
+					p__d__instance(DONKEY,c__Donkey)
+				)
+			 &
+				(
+					p__mother(MULE,HORSE)
+				)
+			 &
+				(
+					p__d__instance(HORSE,c__Horse)
+				)
+			)
+		)
+	)
+).
+

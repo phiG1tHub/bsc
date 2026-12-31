@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest0759, conjecture,
+	(?[OBJ2,INFO]: 
+		(
+			p__containsInformation(OBJ2,INFO)
+		)
+	)
+).
+

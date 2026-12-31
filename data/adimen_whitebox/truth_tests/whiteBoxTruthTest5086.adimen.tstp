@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest5086, conjecture,
+	(?[FR]: 
+		(
+			~ (
+				p__d__instance(FR,c__FlowRegion)
+			)
+		)
+	)
+).
+

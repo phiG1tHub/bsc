@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest7155, conjecture,
+	(?[ONT]: 
+		(
+			p__d__instance(ONT,c__Ontology)
+		)
+	)
+).
+

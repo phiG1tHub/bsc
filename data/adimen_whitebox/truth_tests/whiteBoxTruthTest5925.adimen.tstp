@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest5925, conjecture,
+	(?[S,C]: 
+		(
+			(
+				(
+					p__d__instance(C,c__CriminalAction)
+				)
+			 &
+				(
+					p__refers(S,C)
+				)
+			)
+		)
+	)
+).
+

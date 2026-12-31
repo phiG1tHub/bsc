@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest6179, conjecture,
+	(?[P,S,C]: 
+		(
+			(
+				(
+					p__causes(C,S)
+				)
+			 &
+				(
+					p__d__instance(C,c__LegalConviction)
+				)
+			 &
+				(
+					p__patient(C,P)
+				)
+			 &
+				(
+					p__earlier(f__WhenFn1(C),f__WhenFn1(S))
+				)
+			)
+		)
+	)
+).
+

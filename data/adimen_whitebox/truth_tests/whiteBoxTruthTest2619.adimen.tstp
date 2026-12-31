@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest2619, conjecture,
+	(?[M,I]: 
+		(
+			(
+				(
+					p__d__instance(I,c__MusicalInstrument)
+				)
+			 &
+				(
+					p__instrument(M,I)
+				)
+			)
+		)
+	)
+).
+

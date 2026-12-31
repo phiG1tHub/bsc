@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest3629, conjecture,
+	(?[S,B,SUB]: 
+		(
+			(
+				(
+					p__d__instance(SUB,c__Motion)
+				)
+			 &
+				(
+					p__subProcess(SUB,S)
+				)
+			 &
+				(
+					p__path(SUB,B)
+				)
+			)
+		)
+	)
+).
+

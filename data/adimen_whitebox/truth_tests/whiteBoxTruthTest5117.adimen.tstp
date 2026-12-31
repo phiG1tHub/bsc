@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest5117, conjecture,
+	(?[CELL]: 
+		(
+			p__d__instance(CELL,c__Cellulose)
+		)
+	)
+).
+

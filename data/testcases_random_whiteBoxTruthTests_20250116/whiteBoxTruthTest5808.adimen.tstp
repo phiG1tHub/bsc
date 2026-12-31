@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest5808, conjecture,
+	(?[R]: 
+		(
+			(![P]: 
+				(
+					(
+						~ (
+							p__d__instance(P,c__Process)
+						)
+					 |
+						~ (
+							p__record(R,P)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

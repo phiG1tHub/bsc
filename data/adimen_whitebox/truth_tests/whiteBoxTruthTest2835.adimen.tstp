@@ -1,0 +1,38 @@
+fof( whiteBoxTruthTest2835, conjecture,
+	(?[PHRASE,PART1,PART2]: 
+		(
+			(
+				(
+					p__d__instance(PART1,c__Object)
+				)
+			 &
+				(
+					p__d__instance(PART2,c__Object)
+				)
+			 &
+				(
+					p__part(PART1,PHRASE)
+				)
+			 &
+				(
+					p__part(PART2,PHRASE)
+				)
+			 &
+				(
+					p__d__instance(PART1,c__Word)
+				)
+			 &
+				(
+					p__d__instance(PART2,c__Word)
+				)
+			 &
+				(
+					~ (
+						( PART1 = PART2 )
+					)
+				)
+			)
+		)
+	)
+).
+

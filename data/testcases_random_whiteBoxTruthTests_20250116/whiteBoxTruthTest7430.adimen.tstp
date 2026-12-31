@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest7430, conjecture,
+	(?[INT,STRING]: 
+		(
+			p__stringLength(INT,STRING)
+		)
+	)
+).
+

@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest3492, conjecture,
+	(?[S1START,S1]: 
+		(
+			~ (
+				( S1START = f__BeginFn1(f__WhenFn1(S1)) )
+			)
+		)
+	)
+).
+

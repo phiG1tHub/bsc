@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "embeddings-bench"
+version = "0.1.0"
+description = "Compare raw and translated clause embeddings"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy>=2.0,<3", "python-dotenv>=1,<2", "sentence-transformers==5.6.0"]
+
+[project.scripts]
+embeddings-bench = "embeddings_bench.cli:main"
+
+[tool.setuptools]
+packages = ["embeddings_bench", "embeddings_bench.translation", "embeddings_bench.data"]
+package-dir = { embeddings_bench = "." }
+
+[tool.setuptools.package-data]
+"embeddings_bench.data" = ["*.json"]

@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest2112, conjecture,
+	(?[VOCAL]: 
+		(
+			(![CORD,ORGANISM]: 
+				(
+					(
+						~ (
+							p__d__instance(CORD,c__VocalCords)
+						)
+					 |
+						~ (
+							p__instrument(VOCAL,CORD)
+						)
+					 |
+						~ (
+							p__part(CORD,ORGANISM)
+						)
+					 |
+						~ (
+							p__d__instance(ORGANISM,c__Organism)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

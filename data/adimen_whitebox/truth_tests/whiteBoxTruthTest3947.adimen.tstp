@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest3947, conjecture,
+	(?[F]: 
+		(
+			p__capability(c__RadiatingLight,c__instrument,F)
+		)
+	)
+).
+

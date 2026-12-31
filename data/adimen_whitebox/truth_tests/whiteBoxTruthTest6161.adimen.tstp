@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest6161, conjecture,
+	(?[FORMULA,OBJECT]: 
+		(
+			(
+				~ (
+					p__d__instance(OBJECT,c__Object)
+				)
+			 |
+				~ (
+					p__d__instance(FORMULA,c__Formula)
+				)
+			 |
+				~ (
+					p__describes(FORMULA,OBJECT)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest5938, conjecture,
+	(?[STEPS]: 
+		(
+			p__d__instance(STEPS,c__Steps)
+		)
+	)
+).
+

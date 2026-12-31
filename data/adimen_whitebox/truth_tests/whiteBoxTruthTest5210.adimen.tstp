@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest5210, conjecture,
+	(?[BEVERAGE]: 
+		(
+			p__d__instance(BEVERAGE,c__DistilledAlcoholicBeverage)
+		)
+	)
+).
+

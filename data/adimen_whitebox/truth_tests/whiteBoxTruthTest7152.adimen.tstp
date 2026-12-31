@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest7152, conjecture,
+	(?[ROLE2,ORG,PERSON1,PERSON2]: 
+		(
+			(
+				(
+					p__d__instance(PERSON2,c__Human)
+				)
+			 &
+				(
+					p__occupiesPosition(PERSON2,ROLE2,ORG)
+				)
+			 &
+				(
+					p__subordinateInOrganization(ORG,PERSON1,PERSON2)
+				)
+			)
+		)
+	)
+).
+

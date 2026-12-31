@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest5110, conjecture,
+	(?[SPECIES]: 
+		(
+			p__d__instance(SPECIES,c__BiologicalSpecies)
+		)
+	)
+).
+

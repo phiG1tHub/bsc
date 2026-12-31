@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest6228, conjecture,
+	(?[COLLEGE,STUDENT,ENTER]: 
+		(
+			(
+				(
+					p__d__instance(ENTER,c__Matriculation)
+				)
+			 &
+				(
+					p__agent(ENTER,COLLEGE)
+				)
+			 &
+				(
+					p__patient(ENTER,STUDENT)
+				)
+			 &
+				(
+					p__d__instance(COLLEGE,c__College)
+				)
+			)
+		)
+	)
+).
+

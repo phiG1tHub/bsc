@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest2777, conjecture,
+	(?[SUBSTANCE]: 
+		(
+			p__d__instance(SUBSTANCE,c__PlantSubstance)
+		)
+	)
+).
+

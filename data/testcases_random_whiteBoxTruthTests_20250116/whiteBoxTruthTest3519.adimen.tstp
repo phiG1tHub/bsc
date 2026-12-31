@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest3519, conjecture,
+	(?[T,S]: 
+		(
+			(
+				(
+					p__d__instance(S,c__Object)
+				)
+			 &
+				(
+					p__d__instance(S,c__Sentence)
+				)
+			 &
+				(
+					p__part(S,T)
+				)
+			)
+		)
+	)
+).
+

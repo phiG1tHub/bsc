@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest2073, conjecture,
+	(?[DECIDE]: 
+		(
+			p__d__instance(DECIDE,c__Deciding)
+		)
+	)
+).
+

@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest4734, conjecture,
+	(?[C]: 
+		(
+			(![S]: 
+				(
+					(
+						~ (
+							p__d__instance(S,c__CommercialService)
+						)
+					 |
+						~ (
+							p__agent(S,C)
+						)
+					 |
+						~ (
+							p__d__instance(S,c__Transportation)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest6036, conjecture,
+	(?[PORCH]: 
+		(
+			(![BUILDING]: 
+				(
+					(
+						~ (
+							p__d__instance(BUILDING,c__Building)
+						)
+					 |
+						~ (
+							p__connected(PORCH,BUILDING)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

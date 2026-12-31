@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest1227, conjecture,
+	(?[TERAUNIT,UNIT]: 
+		(
+			( TERAUNIT = f__TeraFn1(UNIT) )
+		)
+	)
+).
+

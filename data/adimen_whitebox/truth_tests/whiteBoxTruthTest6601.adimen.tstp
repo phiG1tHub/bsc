@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest6601, conjecture,
+	(?[WEEKEND,SATURDAY,SUNDAY]: 
+		(
+			(
+				(
+					p__d__instance(SATURDAY,c__Saturday)
+				)
+			 &
+				(
+					p__d__instance(SUNDAY,c__Sunday)
+				)
+			 &
+				(
+					p__starts(SATURDAY,WEEKEND)
+				)
+			 &
+				(
+					p__finishes(SUNDAY,WEEKEND)
+				)
+			 &
+				(
+					p__meetsTemporally(SATURDAY,SUNDAY)
+				)
+			)
+		)
+	)
+).
+

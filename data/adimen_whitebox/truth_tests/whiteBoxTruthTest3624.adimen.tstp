@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest3624, conjecture,
+	(?[B]: 
+		(
+			(![G]: 
+				(
+					(
+						~ (
+							p__d__instance(G,c__Gun)
+						)
+					 |
+						~ (
+							p__part(B,G)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

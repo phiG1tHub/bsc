@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest2063, conjecture,
+	(?[DECISION]: 
+		(
+			~ (
+				p__d__instance(DECISION,c__LegalDecision)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest3768, conjecture,
+	(?[KIDNEY]: 
+		(
+			~ (
+				p__d__instance(KIDNEY,c__Kidney)
+			)
+		)
+	)
+).
+

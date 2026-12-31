@@ -1,0 +1,36 @@
+fof( whiteBoxTruthTest3714, conjecture,
+	(?[DEVICE]: 
+		(
+			(![PROC1,PROC2,ELECTRIC]: 
+				(
+					(
+						~ (
+							p__d__instance(PROC1,c__Process)
+						)
+					 |
+						~ (
+							p__d__instance(PROC2,c__Process)
+						)
+					 |
+						~ (
+							p__instrument(PROC1,DEVICE)
+						)
+					 |
+						~ (
+							p__causes(PROC1,PROC2)
+						)
+					 |
+						~ (
+							p__instrument(PROC2,ELECTRIC)
+						)
+					 |
+						~ (
+							p__d__instance(ELECTRIC,c__ElectricDevice)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest6276, conjecture,
+	(?[REL]: 
+		(
+			~ (
+				p__d__instance(REL,c__EconomicRelation)
+			)
+		)
+	)
+).
+

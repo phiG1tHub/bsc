@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest2180, conjecture,
+	(?[PLACE1,MOVEMENT]: 
+		(
+			(
+				(
+					p__d__instance(PLACE1,c__Object)
+				)
+			 &
+				(
+					p__d__instance(MOVEMENT,c__Translocation)
+				)
+			 &
+				(
+					p__origin(MOVEMENT,PLACE1)
+				)
+			)
+		)
+	)
+).
+

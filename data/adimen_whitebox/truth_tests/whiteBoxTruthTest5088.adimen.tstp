@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest5088, conjecture,
+	(?[FRONT]: 
+		(
+			p__d__instance(FRONT,c__StormFront)
+		)
+	)
+).
+

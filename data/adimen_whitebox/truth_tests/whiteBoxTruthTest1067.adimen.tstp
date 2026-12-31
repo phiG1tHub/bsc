@@ -1,0 +1,26 @@
+fof( whiteBoxTruthTest1067, conjecture,
+	(?[LOOP]: 
+		(
+			(
+				~ (
+					p__d__instance(LOOP,c__GraphArc)
+				)
+			 |
+				(![NODE]: 
+					(
+						(
+							~ (
+								p__d__instance(NODE,c__GraphNode)
+							)
+						 |
+							~ (
+								p__links(NODE,NODE,LOOP)
+							)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

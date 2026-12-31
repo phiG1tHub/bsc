@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest5942, conjecture,
+	(?[LEVEL1,LEVEL2]: 
+		(
+			(![STEPS]: 
+				(
+					(
+						~ (
+							p__d__instance(STEPS,c__SelfConnectedObject)
+						)
+					 |
+						~ (
+							p__d__instance(STEPS,c__Steps)
+						)
+					 |
+						~ (
+							p__connects(STEPS,LEVEL1,LEVEL2)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

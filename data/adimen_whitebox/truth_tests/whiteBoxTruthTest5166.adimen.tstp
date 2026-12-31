@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest5166, conjecture,
+	(?[B]: 
+		(
+			(![A]: 
+				(
+					(
+						~ (
+							p__d__instance(A,c__AntigenA)
+						)
+					 |
+						~ (
+							p__part(A,B)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

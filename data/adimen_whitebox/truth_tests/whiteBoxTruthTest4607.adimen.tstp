@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest4607, conjecture,
+	(?[MESSAGING,M]: 
+		(
+			(
+				(
+					p__d__instance(M,c__Message)
+				)
+			 &
+				(
+					p__patient(MESSAGING,M)
+				)
+			)
+		)
+	)
+).
+

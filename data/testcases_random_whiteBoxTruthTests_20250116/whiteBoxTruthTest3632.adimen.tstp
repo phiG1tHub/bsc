@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest3632, conjecture,
+	(?[L]: 
+		(
+			(![A]: 
+				(
+					(
+						~ (
+							p__d__instance(A,c__Object)
+						)
+					 |
+						~ (
+							p__axis(A,L)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

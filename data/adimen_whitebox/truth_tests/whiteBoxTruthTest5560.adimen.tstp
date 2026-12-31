@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest5560, conjecture,
+	(?[WAVE]: 
+		(
+			~ (
+				p__d__instance(WAVE,c__Waving)
+			)
+		)
+	)
+).
+

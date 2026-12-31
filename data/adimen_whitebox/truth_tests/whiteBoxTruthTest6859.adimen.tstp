@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest6859, conjecture,
+	(?[H,M,P]: 
+		(
+			(
+				(
+					p__d__instance(P,c__Pottery)
+				)
+			 &
+				(
+					p__d__instance(M,c__Making)
+				)
+			 &
+				(
+					p__agent(M,H)
+				)
+			 &
+				(
+					p__result(M,P)
+				)
+			)
+		)
+	)
+).
+

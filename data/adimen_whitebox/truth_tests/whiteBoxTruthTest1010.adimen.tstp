@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest1010, conjecture,
+	(?[NODE1,PATH]: 
+		(
+			~ (
+				( f__BeginNodeFn1(PATH) = NODE1 )
+			)
+		)
+	)
+).
+

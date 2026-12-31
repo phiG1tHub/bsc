@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest4043, conjecture,
+	(?[S,N]: 
+		(
+			p__potentialOfHydrogen(S,N)
+		)
+	)
+).
+

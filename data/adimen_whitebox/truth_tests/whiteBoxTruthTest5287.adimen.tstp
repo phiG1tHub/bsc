@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest5287, conjecture,
+	(?[E,L]: 
+		(
+			(
+				(
+					p__d__instance(L,c__Lung)
+				)
+			 &
+				(
+					p__origin(E,L)
+				)
+			)
+		)
+	)
+).
+

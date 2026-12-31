@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest5241, conjecture,
+	(?[VESSEL,BLOOD,TRANSFER]: 
+		(
+			(
+				(
+					p__d__instance(BLOOD,c__Blood)
+				)
+			 &
+				(
+					p__d__instance(TRANSFER,c__Transfer)
+				)
+			 &
+				(
+					p__patient(TRANSFER,BLOOD)
+				)
+			 &
+				(
+					p__instrument(TRANSFER,VESSEL)
+				)
+			)
+		)
+	)
+).
+

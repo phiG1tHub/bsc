@@ -1,0 +1,32 @@
+fof( whiteBoxTruthTest0953, conjecture,
+	(?[SET1,SET2,ELEMENT]: 
+		(
+			(
+				(
+					(
+						p__element(ELEMENT,SET1)
+					)
+				 &
+					(
+						~ (
+							p__element(ELEMENT,SET2)
+						)
+					)
+				)
+			 |
+				(
+					(
+						p__element(ELEMENT,SET2)
+					)
+				 &
+					(
+						~ (
+							p__element(ELEMENT,SET1)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,14 @@
+fof( whiteBoxTruthTest0417, conjecture,
+	(?[REL]: 
+		(
+			(![INST]: 
+				(
+					~ (
+						p__d__holds3(REL,INST,INST)
+					)
+				)
+			)
+		)
+	)
+).
+

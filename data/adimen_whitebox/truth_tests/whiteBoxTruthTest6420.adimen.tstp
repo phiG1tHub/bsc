@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest6420, conjecture,
+	(?[TRANSPORT]: 
+		(
+			p__d__instance(TRANSPORT,c__WaterTransportation)
+		)
+	)
+).
+

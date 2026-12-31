@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest3057, conjecture,
+	(?[UNIT,MEMBER]: 
+		(
+			(
+				~ (
+					p__d__instance(MEMBER,c__Human)
+				)
+			 |
+				~ (
+					p__d__instance(UNIT,c__SocialUnit)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest6879, conjecture,
+	(?[DOCTOR]: 
+		(
+			(
+				~ (
+					p__d__instance(DOCTOR,c__Object)
+				)
+			 |
+				~ (
+					p__attribute(DOCTOR,c__MedicalDoctor)
+				)
+			)
+		)
+	)
+).
+

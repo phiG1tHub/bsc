@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest5972, conjecture,
+	(?[DOOR]: 
+		(
+			(![WAY]: 
+				(
+					(
+						~ (
+							p__part(DOOR,WAY)
+						)
+					 |
+						~ (
+							p__d__instance(WAY,c__Doorway)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

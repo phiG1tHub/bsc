@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest6949, conjecture,
+	(?[X,ING]: 
+		(
+			(
+				(
+					p__d__instance(ING,c__Object)
+				)
+			 &
+				(
+					p__part(ING,X)
+				)
+			 &
+				(
+					p__attribute(ING,c__Solid)
+				)
+			)
+		)
+	)
+).
+

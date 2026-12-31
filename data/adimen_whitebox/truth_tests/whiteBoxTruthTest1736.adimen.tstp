@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest1736, conjecture,
+	(?[OBJECT,WIDTH]: 
+		(
+			~ (
+				p__width(OBJECT,WIDTH)
+			)
+		)
+	)
+).
+

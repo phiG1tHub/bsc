@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest4581, conjecture,
+	(?[S,T]: 
+		(
+			(
+				(
+					p__patient(S,T)
+				)
+			 &
+				(
+					p__d__instance(T,c__Throat)
+				)
+			)
+		)
+	)
+).
+

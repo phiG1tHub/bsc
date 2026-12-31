@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest7578, conjecture,
+	(?[ROOM]: 
+		(
+			~ (
+				p__d__instance(ROOM,c__SelfServiceLaundry)
+			)
+		)
+	)
+).
+

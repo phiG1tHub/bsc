@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest0201, conjecture,
+	(?[OBJ1,OBJ2]: 
+		(
+			~ (
+				p__part(OBJ1,OBJ2)
+			)
+		)
+	)
+).
+

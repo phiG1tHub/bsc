@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest4503, conjecture,
+	(?[S,M]: 
+		(
+			(
+				(
+					p__d__instance(M,c__Melting)
+				)
+			 &
+				(
+					p__subProcess(M,S)
+				)
+			)
+		)
+	)
+).
+

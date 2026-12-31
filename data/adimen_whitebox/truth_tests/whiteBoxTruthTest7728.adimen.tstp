@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest7728, conjecture,
+	(?[HEMI]: 
+		(
+			p__d__instance(HEMI,c__HemisphereFigure)
+		)
+	)
+).
+

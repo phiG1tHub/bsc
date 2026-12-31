@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest0814, conjecture,
+	(?[NUMBER2,NUMBER1]: 
+		(
+			( f__AbsoluteValueFn1(NUMBER1) = NUMBER2 )
+		)
+	)
+).
+

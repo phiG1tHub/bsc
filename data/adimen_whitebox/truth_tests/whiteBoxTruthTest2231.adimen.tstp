@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest2231, conjecture,
+	(?[BORROW]: 
+		(
+			p__d__instance(BORROW,c__Borrowing)
+		)
+	)
+).
+

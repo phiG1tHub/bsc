@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest2898, conjecture,
+	(?[TEXTCLASS,ORG]: 
+		(
+			~ (
+				p__publishes(ORG,TEXTCLASS)
+			)
+		)
+	)
+).
+

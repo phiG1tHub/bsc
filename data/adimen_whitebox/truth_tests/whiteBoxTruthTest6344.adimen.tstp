@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest6344, conjecture,
+	(?[ESCAPE]: 
+		(
+			~ (
+				p__d__instance(ESCAPE,c__Escaping)
+			)
+		)
+	)
+).
+

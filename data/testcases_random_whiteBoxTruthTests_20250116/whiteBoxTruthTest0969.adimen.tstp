@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest0969, conjecture,
+	(?[SET,NUMBER]: 
+		(
+			( NUMBER = f__CardinalityFn1(SET) )
+		)
+	)
+).
+

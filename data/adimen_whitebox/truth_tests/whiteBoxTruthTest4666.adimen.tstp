@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest4666, conjecture,
+	(?[P,U]: 
+		(
+			(
+				(
+					p__d__instance(U,c__PermanentResidence)
+				)
+			 &
+				(
+					p__d__instance(P,c__Agent)
+				)
+			 &
+				(
+					p__tenant(P,U)
+				)
+			)
+		)
+	)
+).
+

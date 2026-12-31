@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest1210, conjecture,
+	(?[MEGAUNIT,UNIT]: 
+		(
+			(
+				(
+					p__d__instance(MEGAUNIT,c__UnitOfMeasure)
+				)
+			 &
+				(
+					p__d__instance(UNIT,c__UnitOfMeasure)
+				)
+			 &
+				(
+					( MEGAUNIT = f__MegaFn1(UNIT) )
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,32 @@
+fof( whiteBoxTruthTest3740, conjecture,
+	(?[AERATE]: 
+		(
+			(![AIR,S]: 
+				(
+					(
+						~ (
+							p__d__instance(S,c__Object)
+						)
+					 |
+						~ (
+							p__patient(AERATE,AIR)
+						)
+					 |
+						~ (
+							p__d__instance(AIR,c__Air)
+						)
+					 |
+						~ (
+							p__patient(AERATE,S)
+						)
+					 |
+						~ (
+							p__attribute(S,c__Liquid)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

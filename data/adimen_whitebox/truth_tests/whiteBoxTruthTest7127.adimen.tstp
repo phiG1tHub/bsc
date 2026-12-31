@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest7127, conjecture,
+	(?[GROUP,NUMBER,TYPE,SUBGROUP]: 
+		(
+			(
+				(
+					p__d__instance(SUBGROUP,c__Collection)
+				)
+			 &
+				(
+					p__subCollection(SUBGROUP,GROUP)
+				)
+			 &
+				(
+					p__memberCount(SUBGROUP,NUMBER)
+				)
+			 &
+				(
+					p__memberType(SUBGROUP,TYPE)
+				)
+			)
+		)
+	)
+).
+

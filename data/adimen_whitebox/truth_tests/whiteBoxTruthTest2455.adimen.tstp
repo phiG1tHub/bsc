@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest2455, conjecture,
+	(?[INTERACTION,AGENT1]: 
+		(
+			~ (
+				p__involvedInEvent(INTERACTION,AGENT1)
+			)
+		)
+	)
+).
+

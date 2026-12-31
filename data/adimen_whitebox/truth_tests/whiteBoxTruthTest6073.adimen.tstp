@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest6073, conjecture,
+	(?[ANTENNA]: 
+		(
+			p__capability(c__RadioEmission,c__instrument,ANTENNA)
+		)
+	)
+).
+

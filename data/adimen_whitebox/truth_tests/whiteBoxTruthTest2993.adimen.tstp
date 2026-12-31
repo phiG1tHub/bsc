@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest2993, conjecture,
+	(?[INSTRUMENT]: 
+		(
+			p__capability(c__MakingMusic,c__instrument,INSTRUMENT)
+		)
+	)
+).
+

@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest2060, conjecture,
+	(?[PROCESS]: 
+		(
+			~ (
+				p__d__instance(PROCESS,c__JudicialProcess)
+			)
+		)
+	)
+).
+

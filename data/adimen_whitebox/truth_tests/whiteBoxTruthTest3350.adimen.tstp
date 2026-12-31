@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest3350, conjecture,
+	(?[OBJ]: 
+		(
+			(
+				(
+					p__d__instance(OBJ,c__Object)
+				)
+			 &
+				(
+					(?[ATTR]: 
+						(
+							(
+								(
+									p__d__instance(ATTR,c__PhysicalState)
+								)
+							 &
+								(
+									p__attribute(OBJ,ATTR)
+								)
+							)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

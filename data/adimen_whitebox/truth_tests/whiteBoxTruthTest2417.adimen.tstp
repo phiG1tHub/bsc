@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest2417, conjecture,
+	(?[TRANSLATE,EXPRESSION1,EXPRESSION2]: 
+		(
+			(
+				~ (
+					p__d__instance(EXPRESSION1,c__LinguisticExpression)
+				)
+			 |
+				~ (
+					p__d__instance(EXPRESSION2,c__LinguisticExpression)
+				)
+			 |
+				~ (
+					p__d__instance(TRANSLATE,c__Translating)
+				)
+			 |
+				~ (
+					p__patient(TRANSLATE,EXPRESSION1)
+				)
+			 |
+				~ (
+					p__result(TRANSLATE,EXPRESSION2)
+				)
+			)
+		)
+	)
+).
+

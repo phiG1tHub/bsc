@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest1359, conjecture,
+	(?[DEPTH,OBJ1,OBJ2]: 
+		(
+			(
+				~ (
+					p__d__instance(DEPTH,c__LengthMeasure)
+				)
+			 |
+				~ (
+					p__d__instance(OBJ2,c__Object)
+				)
+			 |
+				~ (
+					p__d__instance(OBJ1,c__Object)
+				)
+			 |
+				~ (
+					p__depth(OBJ1,OBJ2,DEPTH)
+				)
+			)
+		)
+	)
+).
+

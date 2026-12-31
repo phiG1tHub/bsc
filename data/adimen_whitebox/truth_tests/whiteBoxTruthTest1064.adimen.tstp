@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest1064, conjecture,
+	(?[LOOP,NODE]: 
+		(
+			~ (
+				p__links(NODE,NODE,LOOP)
+			)
+		)
+	)
+).
+

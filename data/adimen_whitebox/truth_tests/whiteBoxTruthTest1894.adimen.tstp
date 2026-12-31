@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest1894, conjecture,
+	(?[HOLE,OBJ3]: 
+		(
+			~ (
+				p__superficialPart(OBJ3,f__HoleHostFn1(HOLE))
+			)
+		)
+	)
+).
+

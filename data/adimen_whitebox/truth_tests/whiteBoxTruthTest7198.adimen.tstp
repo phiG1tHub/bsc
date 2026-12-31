@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest7198, conjecture,
+	(?[P1,G1]: 
+		(
+			p__grandmother(P1,G1)
+		)
+	)
+).
+

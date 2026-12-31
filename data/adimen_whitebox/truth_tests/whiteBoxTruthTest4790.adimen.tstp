@@ -1,0 +1,22 @@
+fof( whiteBoxTruthTest4790, conjecture,
+	(?[STAGE,SEE,INST]: 
+		(
+			(
+				(
+					p__d__instance(INST,c__Process)
+				)
+			 &
+				(
+					p__d__instance(INST,SEE)
+				)
+			 &
+				(
+					~ (
+						p__patient(INST,STAGE)
+					)
+				)
+			)
+		)
+	)
+).
+

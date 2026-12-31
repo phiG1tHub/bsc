@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest3462, conjecture,
+	(?[AGENT]: 
+		(
+			(![ATTR]: 
+				(
+					(
+						~ (
+							p__d__instance(ATTR,c__ConsciousnessAttribute)
+						)
+					 |
+						~ (
+							p__attribute(AGENT,ATTR)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

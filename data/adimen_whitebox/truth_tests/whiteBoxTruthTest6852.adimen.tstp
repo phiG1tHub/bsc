@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest6852, conjecture,
+	(?[P]: 
+		(
+			(![F]: 
+				(
+					(
+						~ (
+							p__d__instance(F,c__Agriculture)
+						)
+					 |
+						~ (
+							p__agent(F,P)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

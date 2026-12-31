@@ -1,0 +1,32 @@
+fof( whiteBoxTruthTest7335, conjecture,
+	(?[WHOLE,PART]: 
+		(
+			(![X,Y]: 
+				(
+					(
+						~ (
+							p__d__instance(X,c__Object)
+						)
+					 |
+						~ (
+							p__d__instance(Y,c__Object)
+						)
+					 |
+						~ (
+							p__d__instance(X,WHOLE)
+						)
+					 |
+						~ (
+							p__d__instance(Y,PART)
+						)
+					 |
+						~ (
+							p__part(Y,X)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest4971, conjecture,
+	(?[COMPOUND]: 
+		(
+			(
+				~ (
+					p__d__instance(COMPOUND,c__OrganicCompound)
+				)
+			 |
+				~ (
+					p__d__instance(COMPOUND,c__Molecule)
+				)
+			)
+		)
+	)
+).
+

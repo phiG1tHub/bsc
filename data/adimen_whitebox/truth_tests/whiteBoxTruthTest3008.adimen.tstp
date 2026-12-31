@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest3008, conjecture,
+	(?[COMP]: 
+		(
+			(
+				(
+					p__d__instance(COMP,c__CorpuscularObject)
+				)
+			 &
+				(
+					p__d__instance(COMP,c__EngineeringComponent)
+				)
+			)
+		)
+	)
+).
+

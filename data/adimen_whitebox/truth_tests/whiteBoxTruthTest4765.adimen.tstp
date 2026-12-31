@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest4765, conjecture,
+	(?[R]: 
+		(
+			~ (
+				p__d__instance(R,c__Restaurant)
+			)
+		)
+	)
+).
+

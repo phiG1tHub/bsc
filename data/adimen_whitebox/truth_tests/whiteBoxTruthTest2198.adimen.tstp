@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest2198, conjecture,
+	(?[DRIVE]: 
+		(
+			(![VEHICLE]: 
+				(
+					(
+						~ (
+							p__d__instance(VEHICLE,c__Vehicle)
+						)
+					 |
+						~ (
+							p__patient(DRIVE,VEHICLE)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

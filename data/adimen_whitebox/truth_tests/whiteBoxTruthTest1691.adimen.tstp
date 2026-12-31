@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest1691, conjecture,
+	(?[REL,PROCESS,OBJ]: 
+		(
+			(
+				~ (
+					p__d__instance(PROCESS,c__Physical)
+				)
+			 |
+				~ (
+					p__d__instance(REL,c__CaseRole)
+				)
+			 |
+				~ (
+					p__d__instance(OBJ,c__Object)
+				)
+			 |
+				~ (
+					p__d__holds3(REL,PROCESS,OBJ)
+				)
+			)
+		)
+	)
+).
+

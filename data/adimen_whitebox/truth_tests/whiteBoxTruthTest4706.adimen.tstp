@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest4706, conjecture,
+	(?[B]: 
+		(
+			(![F]: 
+				(
+					(
+						~ (
+							p__d__instance(F,c__Farm)
+						)
+					 |
+						~ (
+							p__located(B,F)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

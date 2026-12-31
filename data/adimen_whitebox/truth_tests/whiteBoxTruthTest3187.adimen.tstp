@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest3187, conjecture,
+	(?[ARGUMENT,PROPOSITION]: 
+		(
+			p__premise(ARGUMENT,PROPOSITION)
+		)
+	)
+).
+

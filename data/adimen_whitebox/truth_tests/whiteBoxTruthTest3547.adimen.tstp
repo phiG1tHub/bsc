@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest3547, conjecture,
+	(?[ARGUE]: 
+		(
+			~ (
+				p__d__instance(ARGUE,c__Arguing)
+			)
+		)
+	)
+).
+

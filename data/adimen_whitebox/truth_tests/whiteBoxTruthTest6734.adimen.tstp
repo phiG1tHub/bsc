@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest6734, conjecture,
+	(?[H]: 
+		(
+			~ (
+				p__attribute(H,c__Pregnant)
+			)
+		)
+	)
+).
+

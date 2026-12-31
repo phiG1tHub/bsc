@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest7720, conjecture,
+	(?[X,FLR]: 
+		(
+			(
+				~ (
+					p__d__instance(FLR,c__SelfConnectedObject)
+				)
+			 |
+				~ (
+					p__d__instance(FLR,c__BuildingLevel)
+				)
+			 |
+				~ (
+					p__part(FLR,X)
+				)
+			)
+		)
+	)
+).
+

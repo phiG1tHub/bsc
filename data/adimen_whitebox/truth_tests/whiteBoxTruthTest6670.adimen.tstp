@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest6670, conjecture,
+	(?[COLLECTION]: 
+		(
+			~ (
+				p__attribute(COLLECTION,c__LineFormation)
+			)
+		)
+	)
+).
+

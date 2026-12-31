@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest7225, conjecture,
+	(?[H,N]: 
+		(
+			~ (
+				p__niece(N,H)
+			)
+		)
+	)
+).
+

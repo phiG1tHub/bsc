@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest6169, conjecture,
+	(?[PROCESS,ROOM]: 
+		(
+			(
+				(
+					p__d__instance(ROOM,c__CourtRoom)
+				)
+			 &
+				(
+					p__eventLocated(PROCESS,ROOM)
+				)
+			)
+		)
+	)
+).
+

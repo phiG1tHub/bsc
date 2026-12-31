@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest4462, conjecture,
+	(?[POCKET]: 
+		(
+			(![CLOTHING]: 
+				(
+					(
+						~ (
+							p__d__instance(CLOTHING,c__Clothing)
+						)
+					 |
+						~ (
+							p__part(POCKET,CLOTHING)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

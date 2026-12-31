@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest6812, conjecture,
+	(?[PERSON,VACATION,WORK]: 
+		(
+			(
+				(
+					p__d__instance(VACATION,c__Vacationing)
+				)
+			 &
+				(
+					p__d__instance(WORK,c__Working)
+				)
+			 &
+				(
+					p__agent(VACATION,PERSON)
+				)
+			 &
+				(
+					p__agent(WORK,PERSON)
+				)
+			 &
+				(
+					p__d__instance(PERSON,c__Human)
+				)
+			)
+		)
+	)
+).
+

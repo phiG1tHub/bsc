@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest8004, conjecture,
+	(?[B,A]: 
+		(
+			p__covers(A,B)
+		)
+	)
+).
+

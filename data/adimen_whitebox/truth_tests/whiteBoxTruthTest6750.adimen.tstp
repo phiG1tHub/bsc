@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest6750, conjecture,
+	(?[P]: 
+		(
+			(![M]: 
+				(
+					(
+						~ (
+							p__d__instance(M,c__Muscle)
+						)
+					 |
+						~ (
+							p__patient(P,M)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest6049, conjecture,
+	(?[LAB,EXPERIMENT]: 
+		(
+			(
+				(
+					p__d__instance(EXPERIMENT,c__Experimenting)
+				)
+			 &
+				(
+					p__eventLocated(EXPERIMENT,LAB)
+				)
+			)
+		)
+	)
+).
+

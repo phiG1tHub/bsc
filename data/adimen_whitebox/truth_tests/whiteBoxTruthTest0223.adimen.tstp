@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest0223, conjecture,
+	(?[OBJ1,OBJ2]: 
+		(
+			(
+				(
+					p__d__instance(OBJ2,c__Object)
+				)
+			 &
+				(
+					p__d__instance(OBJ1,c__SelfConnectedObject)
+				)
+			 &
+				(
+					p__contains(OBJ1,OBJ2)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest3078, conjecture,
+	(?[ORGANISM1,ORGANISM2]: 
+		(
+			(![ORGANISM3]: 
+				(
+					(
+						~ (
+							p__d__instance(ORGANISM3,c__Organism)
+						)
+					 |
+						~ (
+							p__ancestor(ORGANISM3,ORGANISM1)
+						)
+					 |
+						~ (
+							p__ancestor(ORGANISM3,ORGANISM2)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest2579, conjecture,
+	(?[SMELL]: 
+		(
+			p__d__instance(SMELL,c__Smelling)
+		)
+	)
+).
+

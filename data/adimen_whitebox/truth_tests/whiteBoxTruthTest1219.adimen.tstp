@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest1219, conjecture,
+	(?[GIGAUNIT,UNIT]: 
+		(
+			( f__MeasureFn2(c__1,GIGAUNIT) = f__MeasureFn2(c__1000000000,UNIT) )
+		)
+	)
+).
+

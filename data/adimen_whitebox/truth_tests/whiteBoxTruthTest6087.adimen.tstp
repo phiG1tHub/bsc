@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest6087, conjecture,
+	(?[COMMENTING,PROCESS]: 
+		(
+			(
+				~ (
+					p__d__instance(COMMENTING,c__Commenting)
+				)
+			 |
+				~ (
+					p__d__instance(PROCESS,c__Process)
+				)
+			 |
+				~ (
+					p__patient(COMMENTING,PROCESS)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest2695, conjecture,
+	(?[ORGANISM,BIRTH]: 
+		(
+			(
+				(
+					p__d__instance(BIRTH,c__Birth)
+				)
+			 &
+				(
+					p__experiencer(BIRTH,ORGANISM)
+				)
+			)
+		)
+	)
+).
+

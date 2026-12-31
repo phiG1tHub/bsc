@@ -1,0 +1,12 @@
+fof( whiteBoxTruthTest7414, conjecture,
+	(?[O,D]: 
+		(
+			(
+				p__part(D,O)
+			 |
+				p__connected(D,O)
+			)
+		)
+	)
+).
+

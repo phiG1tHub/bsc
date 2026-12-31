@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest3481, conjecture,
+	(?[REM]: 
+		(
+			p__d__instance(REM,c__OrganismRemains)
+		)
+	)
+).
+

@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest2923, conjecture,
+	(?[ARTIFACT]: 
+		(
+			~ (
+				p__d__instance(ARTIFACT,c__Artifact)
+			)
+		)
+	)
+).
+

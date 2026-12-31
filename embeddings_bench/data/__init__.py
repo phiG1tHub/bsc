@@ -1,0 +1,1 @@
+"""Bundled default benchmark input."""

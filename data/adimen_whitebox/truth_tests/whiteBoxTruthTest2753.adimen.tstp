@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest2753, conjecture,
+	(?[CLOUD]: 
+		(
+			p__capability(c__Seeing,c__patient,CLOUD)
+		)
+	)
+).
+

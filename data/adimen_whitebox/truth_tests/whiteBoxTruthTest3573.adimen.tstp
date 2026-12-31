@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest3573, conjecture,
+	(?[OBJECT,AGENT,DATE]: 
+		(
+			p__dateUsed(OBJECT,DATE,AGENT)
+		)
+	)
+).
+

@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest5026, conjecture,
+	(?[OXYGEN]: 
+		(
+			~ (
+				p__d__instance(OXYGEN,c__Oxygen)
+			)
+		)
+	)
+).
+

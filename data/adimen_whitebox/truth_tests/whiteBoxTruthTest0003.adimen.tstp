@@ -1,0 +1,26 @@
+fof( whiteBoxTruthTest0003, conjecture,
+	(?[CLASS,ENTITY,SUBCLASS]: 
+		(
+			(
+				(
+					p__d__instance(SUBCLASS,c__SetOrClass)
+				)
+			 &
+				(
+					p__subclass(SUBCLASS,CLASS)
+				)
+			 &
+				(
+					~ (
+						( SUBCLASS = CLASS )
+					)
+				)
+			 &
+				(
+					p__instance(ENTITY,SUBCLASS)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest3073, conjecture,
+	(?[FAMILY,PERSON]: 
+		(
+			(
+				~ (
+					p__d__instance(PERSON,c__Human)
+				)
+			 |
+				~ (
+					p__d__instance(FAMILY,c__FamilyGroup)
+				)
+			 |
+				~ (
+					( f__ImmediateFamilyFn1(PERSON) = FAMILY )
+				)
+			)
+		)
+	)
+).
+

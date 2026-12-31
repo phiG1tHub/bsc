@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest4437, conjecture,
+	(?[X]: 
+		(
+			p__capability(c__Drying,c__instrument,X)
+		)
+	)
+).
+

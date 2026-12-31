@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest4497, conjecture,
+	(?[S,SI]: 
+		(
+			(
+				(
+					p__d__instance(SI,c__SolderingIron)
+				)
+			 &
+				(
+					p__instrument(S,SI)
+				)
+			)
+		)
+	)
+).
+

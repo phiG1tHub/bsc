@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest7234, conjecture,
+	(?[U,H]: 
+		(
+			p__uncle(U,H)
+		)
+	)
+).
+

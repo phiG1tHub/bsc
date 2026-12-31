@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest0665, conjecture,
+	(?[THING,PURPOSE]: 
+		(
+			p__hasPurpose(THING,PURPOSE)
+		)
+	)
+).
+

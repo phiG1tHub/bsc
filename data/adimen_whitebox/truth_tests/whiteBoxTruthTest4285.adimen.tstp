@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest4285, conjecture,
+	(?[POLYGON,PART]: 
+		(
+			p__geometricPart(PART,POLYGON)
+		)
+	)
+).
+

@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest5838, conjecture,
+	(?[PROG]: 
+		(
+			(![PERF,PROP]: 
+				(
+					(
+						~ (
+							p__d__instance(PROP,c__Proposition)
+						)
+					 |
+						~ (
+							p__containsInformation(PROG,PROP)
+						)
+					 |
+						~ (
+							p__realization(PERF,PROP)
+						)
+					 |
+						~ (
+							p__d__instance(PERF,c__Performance)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,46 @@
+fof( whiteBoxTruthTest5577, conjecture,
+	(?[W,T,O1,O2]: 
+		(
+			(
+				(
+					p__d__instance(O1,c__Object)
+				)
+			 &
+				(
+					p__d__instance(O2,c__Object)
+				)
+			 &
+				(
+					p__third(O1,W)
+				)
+			 &
+				(
+					p__third(O2,W)
+				)
+			 &
+				(
+					~ (
+						( O1 = T )
+					)
+				)
+			 &
+				(
+					~ (
+						( O2 = T )
+					)
+				)
+			 &
+				(
+					~ (
+						( O1 = O2 )
+					)
+				)
+			 &
+				(
+					( W = f__MereologicalSumFn2(T,f__MereologicalSumFn2(O1,O2)) )
+				)
+			)
+		)
+	)
+).
+

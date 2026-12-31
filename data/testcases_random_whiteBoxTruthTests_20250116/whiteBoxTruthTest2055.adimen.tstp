@@ -1,0 +1,12 @@
+fof( whiteBoxTruthTest2055, conjecture,
+	(?[PROC,POL]: 
+		(
+			(
+				p__agent(PROC,POL)
+			 |
+				p__patient(PROC,POL)
+			)
+		)
+	)
+).
+

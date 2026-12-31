@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest6595, conjecture,
+	(?[DAY,NIGHT1,NIGHT2]: 
+		(
+			(
+				(
+					p__d__instance(NIGHT1,c__NightTime)
+				)
+			 &
+				(
+					p__d__instance(NIGHT2,c__NightTime)
+				)
+			 &
+				(
+					p__meetsTemporally(DAY,NIGHT1)
+				)
+			 &
+				(
+					p__meetsTemporally(NIGHT2,DAY)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest7397, conjecture,
+	(?[P,T]: 
+		(
+			(![D]: 
+				(
+					(
+						~ (
+							p__d__instance(D,c__Death)
+						)
+					 |
+						~ (
+							p__experiencer(D,P)
+						)
+					 |
+						~ (
+							p__date(D,T)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

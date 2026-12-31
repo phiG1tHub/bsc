@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest0800, conjecture,
+	(?[NUMBER]: 
+		(
+			( f__SuccessorFn1(NUMBER) = f__AdditionFn2(NUMBER,c__1) )
+		)
+	)
+).
+

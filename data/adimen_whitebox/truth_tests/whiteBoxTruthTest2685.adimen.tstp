@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest2685, conjecture,
+	(?[STATE]: 
+		(
+			~ (
+				p__d__instance(STATE,c__StateOrProvince)
+			)
+		)
+	)
+).
+

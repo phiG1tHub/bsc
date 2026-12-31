@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest4643, conjecture,
+	(?[CAMP]: 
+		(
+			~ (
+				p__d__instance(CAMP,c__Camp)
+			)
+		)
+	)
+).
+

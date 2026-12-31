@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest2589, conjecture,
+	(?[ATTR]: 
+		(
+			p__d__instance(ATTR,c__TasteAttribute)
+		)
+	)
+).
+

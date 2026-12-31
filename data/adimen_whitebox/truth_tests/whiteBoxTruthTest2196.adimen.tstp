@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest2196, conjecture,
+	(?[DRIVE]: 
+		(
+			p__d__instance(DRIVE,c__Driving)
+		)
+	)
+).
+

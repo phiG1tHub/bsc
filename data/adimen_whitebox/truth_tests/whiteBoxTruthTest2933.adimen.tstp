@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest2933, conjecture,
+	(?[MANUFACTURE]: 
+		(
+			p__d__instance(MANUFACTURE,c__Manufacture)
+		)
+	)
+).
+

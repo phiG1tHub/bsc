@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest3702, conjecture,
+	(?[G,O]: 
+		(
+			~ (
+				p__powerPlant(G,O)
+			)
+		)
+	)
+).
+

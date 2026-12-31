@@ -1,0 +1,36 @@
+fof( whiteBoxTruthTest2943, conjecture,
+	(?[BUILDING,HUMAN]: 
+		(
+			(
+				(
+					p__d__instance(HUMAN,c__Human)
+				)
+			 &
+				(
+					(
+						p__inhabits(HUMAN,BUILDING)
+					 |
+						(?[ACT]: 
+							(
+								(
+									(
+										p__d__instance(ACT,c__Process)
+									)
+								 &
+									(
+										p__agent(ACT,HUMAN)
+									)
+								 &
+									(
+										p__located(ACT,BUILDING)
+									)
+								)
+							)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

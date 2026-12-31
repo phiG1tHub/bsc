@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest4640, conjecture,
+	(?[P]: 
+		(
+			(![V]: 
+				(
+					(
+						~ (
+							p__d__instance(V,c__Voting)
+						)
+					 |
+						~ (
+							p__eventLocated(V,P)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

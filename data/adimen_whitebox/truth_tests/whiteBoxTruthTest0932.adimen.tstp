@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest0932, conjecture,
+	(?[INT1,INT2]: 
+		(
+			(
+				~ (
+					p__lessThan(INT2,INT1)
+				)
+			 |
+				~ (
+					p__lessThan(f__PredecessorFn1(INT1),INT2)
+				)
+			)
+		)
+	)
+).
+

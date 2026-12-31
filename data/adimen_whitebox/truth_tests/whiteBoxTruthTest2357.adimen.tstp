@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest2357, conjecture,
+	(?[KILL]: 
+		(
+			p__d__instance(KILL,c__Killing)
+		)
+	)
+).
+

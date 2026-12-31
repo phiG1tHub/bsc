@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest6295, conjecture,
+	(?[ARTIFACT,GAME]: 
+		(
+			(
+				(
+					p__d__subclass(GAME,c__Game)
+				)
+			 &
+				(
+					p__capability(GAME,c__instrument,ARTIFACT)
+				)
+			)
+		)
+	)
+).
+

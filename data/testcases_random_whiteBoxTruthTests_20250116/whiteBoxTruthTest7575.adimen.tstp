@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest7575, conjecture,
+	(?[ATTR]: 
+		(
+			~ (
+				p__d__instance(ATTR,c__SizeAttribute)
+			)
+		)
+	)
+).
+

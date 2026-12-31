@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest6291, conjecture,
+	(?[TIME,MONEY,ORG,PERSON]: 
+		(
+			p__monetaryWage(ORG,PERSON,TIME,MONEY)
+		)
+	)
+).
+

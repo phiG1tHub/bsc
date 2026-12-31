@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest4439, conjecture,
+	(?[LEATHER]: 
+		(
+			~ (
+				p__d__instance(LEATHER,c__Leather)
+			)
+		)
+	)
+).
+

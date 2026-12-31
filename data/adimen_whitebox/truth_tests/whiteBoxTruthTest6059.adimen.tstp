@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest6059, conjecture,
+	(?[BROADCAST,DEVICE]: 
+		(
+			(
+				(
+					p__d__instance(DEVICE,c__CommunicationDevice)
+				)
+			 &
+				(
+					p__instrument(BROADCAST,DEVICE)
+				)
+			)
+		)
+	)
+).
+

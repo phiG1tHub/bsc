@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest2240, conjecture,
+	(?[RETURN]: 
+		(
+			~ (
+				p__d__instance(RETURN,c__GivingBack)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest4090, conjecture,
+	(?[W]: 
+		(
+			p__d__instance(W,c__Windshield)
+		)
+	)
+).
+

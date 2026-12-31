@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest3146, conjecture,
+	(?[ORG]: 
+		(
+			~ (
+				p__capability(c__ViolentContest,c__agent,ORG)
+			)
+		)
+	)
+).
+

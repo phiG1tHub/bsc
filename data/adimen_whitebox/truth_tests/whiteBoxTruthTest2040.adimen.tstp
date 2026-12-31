@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest2040, conjecture,
+	(?[MAT,ORG]: 
+		(
+			(
+				(
+					p__d__instance(ORG,c__Agent)
+				)
+			 &
+				(
+					p__d__instance(MAT,c__Matriculation)
+				)
+			 &
+				(
+					p__agent(MAT,ORG)
+				)
+			)
+		)
+	)
+).
+

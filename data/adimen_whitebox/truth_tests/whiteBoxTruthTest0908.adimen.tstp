@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest0908, conjecture,
+	(?[DEGREE]: 
+		(
+			( f__TangentFn1(DEGREE) = f__DivisionFn2(f__SineFn1(DEGREE),f__CosineFn1(DEGREE)) )
+		)
+	)
+).
+

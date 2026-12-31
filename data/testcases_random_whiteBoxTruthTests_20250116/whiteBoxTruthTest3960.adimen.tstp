@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest3960, conjecture,
+	(?[T]: 
+		(
+			(![L]: 
+				(
+					(
+						~ (
+							p__d__instance(L,c__Lightning)
+						)
+					 |
+						~ (
+							p__causes(L,T)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

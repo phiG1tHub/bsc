@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest2098, conjecture,
+	(?[PROCESS,PATH1]: 
+		(
+			~ (
+				p__path(PROCESS,PATH1)
+			)
+		)
+	)
+).
+

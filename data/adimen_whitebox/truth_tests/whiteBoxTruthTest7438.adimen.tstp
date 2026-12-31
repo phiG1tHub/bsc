@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest7438, conjecture,
+	(?[S3,S1]: 
+		(
+			p__stringConcatenation(S1,S1,S3)
+		)
+	)
+).
+

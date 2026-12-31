@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest0472, conjecture,
+	(?[R]: 
+		(
+			p__d__instance(R,c__CaseRole)
+		)
+	)
+).
+

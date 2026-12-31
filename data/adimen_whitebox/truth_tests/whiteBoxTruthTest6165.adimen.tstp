@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest6165, conjecture,
+	(?[FORMULA,OBJECT]: 
+		(
+			p__describes(FORMULA,OBJECT)
+		)
+	)
+).
+

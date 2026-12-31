@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest3395, conjecture,
+	(?[FIGURE2]: 
+		(
+			p__d__instance(FIGURE2,c__OneDimensionalFigure)
+		)
+	)
+).
+

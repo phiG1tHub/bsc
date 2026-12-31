@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest0896, conjecture,
+	(?[NUMBER]: 
+		(
+			( f__SignumFn1(NUMBER) = c__0 )
+		)
+	)
+).
+

@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest5955, conjecture,
+	(?[W]: 
+		(
+			p__attribute(W,c__Transparent)
+		)
+	)
+).
+

@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest3970, conjecture,
+	(?[L,V]: 
+		(
+			~ (
+				p__part(L,f__FrontFn1(V))
+			)
+		)
+	)
+).
+

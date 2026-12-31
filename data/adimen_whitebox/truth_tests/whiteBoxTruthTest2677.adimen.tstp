@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest2677, conjecture,
+	(?[BANK,WATER]: 
+		(
+			(
+				(
+					p__d__instance(WATER,c__WaterArea)
+				)
+			 &
+				(
+					p__meetsSpatially(BANK,WATER)
+				)
+			)
+		)
+	)
+).
+

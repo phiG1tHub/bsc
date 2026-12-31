@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest3659, conjecture,
+	(?[W]: 
+		(
+			p__d__instance(W,c__WaterVehicle)
+		)
+	)
+).
+

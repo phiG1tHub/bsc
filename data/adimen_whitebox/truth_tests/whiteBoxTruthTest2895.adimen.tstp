@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest2895, conjecture,
+	(?[TEXTCLASS,ORG,INST]: 
+		(
+			(
+				~ (
+					p__d__subclass(TEXTCLASS,c__Text)
+				)
+			 |
+				~ (
+					p__d__instance(ORG,c__Organization)
+				)
+			 |
+				~ (
+					p__publishes(ORG,TEXTCLASS)
+				)
+			 |
+				~ (
+					p__d__instance(INST,TEXTCLASS)
+				)
+			)
+		)
+	)
+).
+

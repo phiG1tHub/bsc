@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest5386, conjecture,
+	(?[REMOVE]: 
+		(
+			~ (
+				p__d__instance(REMOVE,c__HairRemoval)
+			)
+		)
+	)
+).
+

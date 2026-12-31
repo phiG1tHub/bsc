@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest5856, conjecture,
+	(?[BROADCAST]: 
+		(
+			~ (
+				p__d__instance(BROADCAST,c__Broadcasting)
+			)
+		)
+	)
+).
+

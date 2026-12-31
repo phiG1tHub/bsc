@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest3808, conjecture,
+	(?[R]: 
+		(
+			~ (
+				p__capability(c__MotionDownward,c__path,R)
+			)
+		)
+	)
+).
+

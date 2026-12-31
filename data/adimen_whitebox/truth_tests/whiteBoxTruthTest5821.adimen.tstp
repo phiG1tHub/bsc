@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest5821, conjecture,
+	(?[X]: 
+		(
+			p__capability(c__MakingMusic,c__patient,X)
+		)
+	)
+).
+

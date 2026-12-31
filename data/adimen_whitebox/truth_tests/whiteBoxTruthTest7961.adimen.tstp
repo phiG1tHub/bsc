@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest7961, conjecture,
+	(?[D]: 
+		(
+			~ (
+				p__attribute(D,c__DeviceNormal)
+			)
+		)
+	)
+).
+

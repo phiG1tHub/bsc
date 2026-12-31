@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest7471, conjecture,
+	(?[PLACE]: 
+		(
+			(![AREA]: 
+				(
+					(
+						~ (
+							p__d__instance(AREA,c__GeographicArea)
+						)
+					 |
+						~ (
+							p__geographicSubregion(PLACE,AREA)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

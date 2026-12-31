@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest2983, conjecture,
+	(?[WI,AGENT]: 
+		(
+			p__wears(AGENT,WI)
+		)
+	)
+).
+

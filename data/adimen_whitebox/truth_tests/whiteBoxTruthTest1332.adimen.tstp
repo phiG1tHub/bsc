@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest1332, conjecture,
+	(?[CIRCLE,PART]: 
+		(
+			~ (
+				p__pointOfFigure(PART,CIRCLE)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest7971, conjecture,
+	(?[VM]: 
+		(
+			~ (
+				p__d__instance(VM,c__VendingMachine)
+			)
+		)
+	)
+).
+

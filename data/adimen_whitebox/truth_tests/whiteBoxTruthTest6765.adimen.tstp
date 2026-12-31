@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest6765, conjecture,
+	(?[DONKEY]: 
+		(
+			p__d__instance(DONKEY,c__Donkey)
+		)
+	)
+).
+

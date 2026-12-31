@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest5876, conjecture,
+	(?[SERIES]: 
+		(
+			p__d__instance(SERIES,c__Series)
+		)
+	)
+).
+

@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest4015, conjecture,
+	(?[SURFACE,STUFF,OBJ]: 
+		(
+			(
+				(
+					p__d__instance(OBJ,c__SelfConnectedObject)
+				)
+			 &
+				(
+					p__surface(SURFACE,OBJ)
+				)
+			 &
+				(
+					p__d__instance(STUFF,c__Paint)
+				)
+			)
+		)
+	)
+).
+

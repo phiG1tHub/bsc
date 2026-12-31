@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest0880, conjecture,
+	(?[NUMBER]: 
+		(
+			( f__RemainderFn2(NUMBER,c__2) = c__0 )
+		)
+	)
+).
+

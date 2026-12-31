@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest2912, conjecture,
+	(?[TEXT]: 
+		(
+			(![TEXT2]: 
+				(
+					(
+						~ (
+							p__d__instance(TEXT2,c__Text)
+						)
+					 |
+						~ (
+							p__subsumesContentInstance(TEXT2,TEXT)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

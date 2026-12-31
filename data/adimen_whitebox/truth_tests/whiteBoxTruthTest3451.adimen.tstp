@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest3451, conjecture,
+	(?[ORG]: 
+		(
+			(
+				~ (
+					p__d__instance(ORG,c__Object)
+				)
+			 |
+				~ (
+					p__attribute(ORG,c__Embryonic)
+				)
+			)
+		)
+	)
+).
+

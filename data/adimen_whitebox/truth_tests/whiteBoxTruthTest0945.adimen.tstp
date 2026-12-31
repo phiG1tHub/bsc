@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest0945, conjecture,
+	(?[SET,ELEMENT]: 
+		(
+			~ (
+				p__element(ELEMENT,SET)
+			)
+		)
+	)
+).
+

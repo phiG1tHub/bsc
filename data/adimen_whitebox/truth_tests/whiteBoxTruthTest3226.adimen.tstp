@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest3226, conjecture,
+	(?[P]: 
+		(
+			~ (
+				p__d__instance(P,c__SymmetricPositionalAttribute)
+			)
+		)
+	)
+).
+

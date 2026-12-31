@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest2634, conjecture,
+	(?[TYPE,BOIL]: 
+		(
+			~ (
+				p__boilingPoint(TYPE,BOIL)
+			)
+		)
+	)
+).
+

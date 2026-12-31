@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest6688, conjecture,
+	(?[DIALYSIS]: 
+		(
+			p__d__instance(DIALYSIS,c__Dialysis)
+		)
+	)
+).
+

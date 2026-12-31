@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest4328, conjecture,
+	(?[B]: 
+		(
+			(![S]: 
+				(
+					(
+						~ (
+							p__d__instance(S,c__SelfConnectedObject)
+						)
+					 |
+						~ (
+							p__surface(S,B)
+						)
+					 |
+						~ (
+							p__attribute(S,c__Liquid)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

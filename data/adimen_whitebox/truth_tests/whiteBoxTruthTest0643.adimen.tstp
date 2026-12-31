@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest0643, conjecture,
+	(?[OBJ1,OBJ2]: 
+		(
+			p__copy(OBJ1,OBJ2)
+		)
+	)
+).
+

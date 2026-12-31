@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest0263, conjecture,
+	(?[NUCLEUS]: 
+		(
+			(![NEUTRON,PROTON]: 
+				(
+					(
+						~ (
+							p__part(NEUTRON,NUCLEUS)
+						)
+					 |
+						~ (
+							p__part(PROTON,NUCLEUS)
+						)
+					 |
+						~ (
+							p__d__instance(NEUTRON,c__Neutron)
+						)
+					 |
+						~ (
+							p__d__instance(PROTON,c__Proton)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

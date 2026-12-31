@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest0890, conjecture,
+	(?[PRIME]: 
+		(
+			p__d__instance(PRIME,c__PrimeNumber)
+		)
+	)
+).
+

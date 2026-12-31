@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest6590, conjecture,
+	(?[RISE]: 
+		(
+			~ (
+				p__d__instance(RISE,c__Sunrise)
+			)
+		)
+	)
+).
+

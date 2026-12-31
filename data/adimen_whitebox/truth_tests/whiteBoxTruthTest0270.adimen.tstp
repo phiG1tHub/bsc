@@ -1,0 +1,30 @@
+fof( whiteBoxTruthTest0270, conjecture,
+	(?[MIXTURE,PURE1,PURE2]: 
+		(
+			(
+				(
+					p__d__instance(PURE1,c__PureSubstance)
+				)
+			 &
+				(
+					p__d__instance(PURE2,c__PureSubstance)
+				)
+			 &
+				(
+					~ (
+						( PURE1 = PURE2 )
+					)
+				)
+			 &
+				(
+					p__part(PURE1,MIXTURE)
+				)
+			 &
+				(
+					p__part(PURE2,MIXTURE)
+				)
+			)
+		)
+	)
+).
+

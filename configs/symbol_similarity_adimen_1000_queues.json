@@ -1,0 +1,22 @@
+{
+  "extends": "reduced_baseline_adimen_1000.json",
+  "runner": {
+    "experiment_label": "adimen-1000-symbol-similarity-fifo-shortest-guided-1-5-5",
+    "interactive": true,
+    "jobs": 1,
+    "interactive_prover_flags": [
+      "--sup_passive_queue_type", "priority_queues",
+      "--sup_passive_queues", "[[+age];[-num_symb];[+external_score]]",
+      "--sup_passive_queues_freq", "[1;5;5]"
+    ]
+  },
+  "agent": {
+    "options": {
+      "clause_heuristic": "symbol_similarity",
+      "symbol_mapping_path": "../src/clause_selection/schon_method/embeddings/as_cn_mapping_test.json",
+      "numberbatch_path": "../src/clause_selection/schon_method/embeddings/numberbatch_adimen.txt",
+      "symbol_top_n": 100,
+      "symbol_score_aggregation": "e_funweight"
+    }
+  }
+}

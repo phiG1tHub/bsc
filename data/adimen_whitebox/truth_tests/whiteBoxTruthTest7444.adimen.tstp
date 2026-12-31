@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest7444, conjecture,
+	(?[S1,S2,S3]: 
+		(
+			(
+				(
+					p__subString(S1,S3)
+				)
+			 &
+				(
+					p__subString(S2,S3)
+				)
+			)
+		)
+	)
+).
+

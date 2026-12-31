@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest5835, conjecture,
+	(?[A,CD,I]: 
+		(
+			(
+				(
+					p__d__instance(CD,c__ContentDevelopment)
+				)
+			 &
+				(
+					p__result(CD,A)
+				)
+			 &
+				(
+					p__refers(A,I)
+				)
+			 &
+				(
+					p__d__instance(I,c__SocialInteraction)
+				)
+			 &
+				(
+					p__earlier(f__WhenFn1(CD),f__WhenFn1(I))
+				)
+			)
+		)
+	)
+).
+

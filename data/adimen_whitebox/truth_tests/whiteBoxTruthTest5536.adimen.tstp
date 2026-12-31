@@ -1,0 +1,44 @@
+fof( whiteBoxTruthTest5536, conjecture,
+	(?[C]: 
+		(
+			(![P,A,D]: 
+				(
+					(
+						~ (
+							p__d__instance(D,c__Agent)
+						)
+					 |
+						~ (
+							p__d__instance(P,c__Process)
+						)
+					 |
+						~ (
+							p__d__instance(A,c__CognitiveAgent)
+						)
+					 |
+						~ (
+							p__destination(C,D)
+						)
+					 |
+						~ (
+							p__agent(P,D)
+						)
+					 |
+						~ (
+							p__agent(C,A)
+						)
+					 |
+						~ (
+							p__wants(A,P)
+						)
+					 |
+						~ (
+							p__refers(C,P)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest4236, conjecture,
+	(?[TANK,STUFF]: 
+		(
+			(
+				(
+					p__d__instance(TANK,c__SelfConnectedObject)
+				)
+			 &
+				(
+					p__d__instance(STUFF,c__Object)
+				)
+			 &
+				(
+					p__d__instance(TANK,c__FluidContainer)
+				)
+			 &
+				(
+					p__contains(TANK,STUFF)
+				)
+			)
+		)
+	)
+).
+

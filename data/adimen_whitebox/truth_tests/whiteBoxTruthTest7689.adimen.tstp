@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest7689, conjecture,
+	(?[MEAS,QUANT]: 
+		(
+			~ (
+				( MEAS = f__MeasureFn2(QUANT,c__Volt) )
+			)
+		)
+	)
+).
+

@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest1385, conjecture,
+	(?[POINT]: 
+		(
+			p__d__instance(POINT,c__TimePoint)
+		)
+	)
+).
+

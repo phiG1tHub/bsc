@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest1899, conjecture,
+	(?[SUBPROC,PROC]: 
+		(
+			(
+				~ (
+					p__d__instance(PROC,c__Process)
+				)
+			 |
+				~ (
+					p__d__instance(SUBPROC,c__Process)
+				)
+			 |
+				~ (
+					p__subProcess(SUBPROC,PROC)
+				)
+			)
+		)
+	)
+).
+

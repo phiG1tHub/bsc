@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest8001, conjecture,
+	(?[B,A,S]: 
+		(
+			(
+				(
+					p__d__instance(B,c__Object)
+				)
+			 &
+				(
+					p__d__instance(A,c__Object)
+				)
+			 &
+				(
+					p__d__instance(S,c__Object)
+				)
+			 &
+				(
+					p__covers(A,B)
+				)
+			 &
+				(
+					p__superficialPart(S,B)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest3613, conjecture,
+	(?[CASE]: 
+		(
+			(
+				~ (
+					p__d__instance(CASE,c__Agent)
+				)
+			 |
+				~ (
+					p__d__instance(CASE,c__CartridgeCase)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest1143, conjecture,
+	(?[PA,N,M]: 
+		(
+			p__measure(PA,f__MeasureFn2(N,M))
+		)
+	)
+).
+

@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest4143, conjecture,
+	(?[PLUG,HOLE]: 
+		(
+			(
+				(
+					p__d__instance(HOLE,c__Hole)
+				)
+			 &
+				(
+					p__completelyFills(PLUG,HOLE)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest6844, conjecture,
+	(?[C]: 
+		(
+			(![B,W]: 
+				(
+					(
+						~ (
+							p__d__instance(B,c__Building)
+						)
+					 |
+						~ (
+							p__d__instance(W,c__Wood)
+						)
+					 |
+						~ (
+							p__part(W,B)
+						)
+					 |
+						~ (
+							p__result(C,B)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

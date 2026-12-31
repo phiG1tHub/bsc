@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest6250, conjecture,
+	(?[AS]: 
+		(
+			~ (
+				p__d__instance(AS,c__ArtSchool)
+			)
+		)
+	)
+).
+

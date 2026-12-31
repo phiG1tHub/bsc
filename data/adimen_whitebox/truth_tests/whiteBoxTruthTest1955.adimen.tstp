@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest1955, conjecture,
+	(?[REP,CHILD,PARENT]: 
+		(
+			(
+				~ (
+					p__d__instance(PARENT,c__Organism)
+				)
+			 |
+				~ (
+					p__d__instance(CHILD,c__Organism)
+				)
+			 |
+				~ (
+					p__d__instance(REP,c__Replication)
+				)
+			 |
+				~ (
+					p__agent(REP,PARENT)
+				)
+			 |
+				~ (
+					p__result(REP,CHILD)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest6327, conjecture,
+	(?[A,E,T]: 
+		(
+			(
+				~ (
+					p__d__instance(T,c__TimeInterval)
+				)
+			 |
+				~ (
+					p__d__instance(E,c__Agent)
+				)
+			 |
+				~ (
+					p__d__instance(A,c__Accelerating)
+				)
+			 |
+				~ (
+					( T = f__WhenFn1(A) )
+				)
+			 |
+				~ (
+					p__experiencer(A,E)
+				)
+			)
+		)
+	)
+).
+

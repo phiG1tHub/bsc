@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest0533, conjecture,
+	(?[AGENT,FORMULA]: 
+		(
+			p__knows(AGENT,FORMULA)
+		)
+	)
+).
+

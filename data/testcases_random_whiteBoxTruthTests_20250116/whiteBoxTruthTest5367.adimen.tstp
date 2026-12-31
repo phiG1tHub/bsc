@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest5367, conjecture,
+	(?[BONE,SKELETON]: 
+		(
+			(
+				(
+					p__d__instance(SKELETON,c__Object)
+				)
+			 &
+				(
+					(
+						p__d__instance(SKELETON,c__Skeleton)
+					 |
+						p__d__instance(SKELETON,c__Exoskeleton)
+					)
+				)
+			 &
+				(
+					p__properPart(BONE,SKELETON)
+				)
+			)
+		)
+	)
+).
+

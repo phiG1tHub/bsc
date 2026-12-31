@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest6697, conjecture,
+	(?[PROCESS]: 
+		(
+			~ (
+				p__property(PROCESS,c__ChemicalEquilibrium)
+			)
+		)
+	)
+).
+

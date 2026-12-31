@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest2325, conjecture,
+	(?[REPAIR]: 
+		(
+			p__d__instance(REPAIR,c__Repairing)
+		)
+	)
+).
+

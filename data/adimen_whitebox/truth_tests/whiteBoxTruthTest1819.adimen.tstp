@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest1819, conjecture,
+	(?[PART,OBJ]: 
+		(
+			p__part(PART,f__MereologicalSumFn2(OBJ,f__MereologicalComplementFn1(OBJ)))
+		)
+	)
+).
+

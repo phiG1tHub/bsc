@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest5559, conjecture,
+	(?[WAVE,HAND]: 
+		(
+			(
+				~ (
+					p__d__instance(WAVE,c__Waving)
+				)
+			 |
+				~ (
+					p__patient(WAVE,HAND)
+				)
+			)
+		)
+	)
+).
+

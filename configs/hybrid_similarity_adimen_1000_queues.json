@@ -1,0 +1,15 @@
+{
+  "extends": "symbol_similarity_adimen_1000_queues.json",
+  "runner": {
+    "experiment_label": "adimen-1000-hybrid-similarity-fifo-shortest-guided-1-5-5"
+  },
+  "agent": {
+    "options": {
+      "clause_heuristic": "hybrid_similarity",
+      "embedding_model": "sentence-transformers/all-mpnet-base-v2",
+      "embedding_device": "cpu",
+      "embedding_batch_size": 64,
+      "hybrid_symbol_weight": 0.5
+    }
+  }
+}

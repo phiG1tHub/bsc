@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest1541, conjecture,
+	(?[POINT1,INTERVAL,POINT2]: 
+		(
+			( f__TimeIntervalFn2(POINT1,POINT2) = INTERVAL )
+		)
+	)
+).
+

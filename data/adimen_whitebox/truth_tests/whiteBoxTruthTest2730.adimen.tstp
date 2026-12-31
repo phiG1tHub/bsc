@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest2730, conjecture,
+	(?[CARNIVORE,EAT,PREY]: 
+		(
+			(
+				(
+					p__d__instance(CARNIVORE,c__Carnivore)
+				)
+			 &
+				(
+					p__d__instance(EAT,c__Eating)
+				)
+			 &
+				(
+					p__agent(EAT,CARNIVORE)
+				)
+			 &
+				(
+					p__patient(EAT,PREY)
+				)
+			)
+		)
+	)
+).
+

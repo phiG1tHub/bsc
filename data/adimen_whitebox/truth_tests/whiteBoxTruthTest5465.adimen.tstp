@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest5465, conjecture,
+	(?[LIMB,VERTEBRATE]: 
+		(
+			(
+				(
+					p__d__instance(VERTEBRATE,c__Vertebrate)
+				)
+			 &
+				(
+					p__part(LIMB,VERTEBRATE)
+				)
+			)
+		)
+	)
+).
+

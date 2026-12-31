@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest1615, conjecture,
+	(?[TIME1,DURATION]: 
+		(
+			p__duration(TIME1,DURATION)
+		)
+	)
+).
+

@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest4665, conjecture,
+	(?[R]: 
+		(
+			p__d__instance(R,c__Renting)
+		)
+	)
+).
+

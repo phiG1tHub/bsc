@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest2790, conjecture,
+	(?[PART]: 
+		(
+			(![PROC]: 
+				(
+					(
+						~ (
+							p__d__instance(PROC,c__PhysiologicProcess)
+						)
+					 |
+						~ (
+							p__result(PROC,PART)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

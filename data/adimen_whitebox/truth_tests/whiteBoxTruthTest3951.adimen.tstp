@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest3951, conjecture,
+	(?[CANDLE]: 
+		(
+			p__material(c__Wax,CANDLE)
+		)
+	)
+).
+

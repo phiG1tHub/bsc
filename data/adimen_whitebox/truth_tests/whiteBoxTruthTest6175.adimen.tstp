@@ -1,0 +1,32 @@
+fof( whiteBoxTruthTest6175, conjecture,
+	(?[OPINION,DECISION,TEXT,PROPOSITION]: 
+		(
+			(
+				(
+					p__d__instance(TEXT,c__ContentBearingPhysical)
+				)
+			 &
+				(
+					p__d__instance(PROPOSITION,c__Argument)
+				)
+			 &
+				(
+					p__d__instance(DECISION,c__LegalDecision)
+				)
+			 &
+				(
+					p__result(DECISION,TEXT)
+				)
+			 &
+				(
+					p__containsInformation(TEXT,PROPOSITION)
+				)
+			 &
+				(
+					p__conclusion(PROPOSITION,OPINION)
+				)
+			)
+		)
+	)
+).
+

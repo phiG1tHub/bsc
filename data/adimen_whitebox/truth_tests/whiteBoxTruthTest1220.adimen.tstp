@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest1220, conjecture,
+	(?[GIGAUNIT,UNIT]: 
+		(
+			~ (
+				( GIGAUNIT = f__GigaFn1(UNIT) )
+			)
+		)
+	)
+).
+

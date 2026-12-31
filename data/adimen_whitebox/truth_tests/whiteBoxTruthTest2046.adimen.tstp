@@ -1,0 +1,58 @@
+fof( whiteBoxTruthTest2046, conjecture,
+	(?[PROC]: 
+		(
+			(![POL]: 
+				(
+					(
+						~ (
+							p__d__instance(POL,c__SelfConnectedObject)
+						)
+					 |
+						~ (
+							p__d__instance(POL,c__Agent)
+						)
+					 |
+						(
+							(
+								~ (
+									p__d__instance(POL,c__Government)
+								)
+							)
+						 &
+							(
+								(![GOV]: 
+									(
+										(
+											~ (
+												p__d__instance(GOV,c__Government)
+											)
+										 |
+											~ (
+												p__member(POL,GOV)
+											)
+										)
+									)
+								)
+							)
+						)
+					 |
+						(
+							(
+								~ (
+									p__agent(PROC,POL)
+								)
+							)
+						 &
+							(
+								~ (
+									p__patient(PROC,POL)
+								)
+							)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest6738, conjecture,
+	(?[A,EM]: 
+		(
+			(
+				(
+					p__d__instance(A,c__Agent)
+				)
+			 &
+				(
+					p__d__instance(EM,c__EyeMotion)
+				)
+			 &
+				(
+					p__agent(EM,A)
+				)
+			)
+		)
+	)
+).
+

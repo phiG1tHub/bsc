@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest5449, conjecture,
+	(?[A]: 
+		(
+			(![T]: 
+				(
+					(
+						~ (
+							p__d__instance(T,c__Tail)
+						)
+					 |
+						~ (
+							p__part(T,A)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

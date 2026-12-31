@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest1945, conjecture,
+	(?[ORGANISM,DIGEST,INGEST]: 
+		(
+			(
+				(
+					p__d__instance(INGEST,c__Ingesting)
+				)
+			 &
+				(
+					p__agent(INGEST,ORGANISM)
+				)
+			 &
+				(
+					p__overlapsTemporally(f__WhenFn1(INGEST),f__WhenFn1(DIGEST))
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,22 @@
+fof( whiteBoxTruthTest5100, conjecture,
+	(?[OBJ,REGION]: 
+		(
+			(
+				(
+					p__d__instance(REGION,c__Object)
+				)
+			 &
+				(
+					p__d__instance(OBJ,c__Object)
+				)
+			 &
+				(
+					~ (
+						p__partlyLocated(OBJ,REGION)
+					)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest0531, conjecture,
+	(?[AGENT,FORMULA]: 
+		(
+			p__believes(AGENT,FORMULA)
+		)
+	)
+).
+

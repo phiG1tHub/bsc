@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest2110, conjecture,
+	(?[VOCAL]: 
+		(
+			p__d__instance(VOCAL,c__Vocalizing)
+		)
+	)
+).
+

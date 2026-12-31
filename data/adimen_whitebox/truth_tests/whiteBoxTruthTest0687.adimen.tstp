@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest0687, conjecture,
+	(?[OBJ,SUB]: 
+		(
+			p__eventLocated(SUB,OBJ)
+		)
+	)
+).
+

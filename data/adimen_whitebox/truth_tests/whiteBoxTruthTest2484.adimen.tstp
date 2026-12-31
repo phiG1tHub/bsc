@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest2484, conjecture,
+	(?[DIS]: 
+		(
+			~ (
+				p__d__instance(DIS,c__Disagreeing)
+			)
+		)
+	)
+).
+

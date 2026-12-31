@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest5084, conjecture,
+	(?[FR,FLUID]: 
+		(
+			(
+				(
+					p__d__instance(FLUID,c__Object)
+				)
+			 &
+				(
+					p__d__instance(FR,c__FlowRegion)
+				)
+			 &
+				(
+					p__located(FLUID,FR)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest5127, conjecture,
+	(?[R,T]: 
+		(
+			(
+				(
+					p__d__instance(T,c__BotanicalTree)
+				)
+			 &
+				(
+					p__part(R,T)
+				)
+			)
+		)
+	)
+).
+

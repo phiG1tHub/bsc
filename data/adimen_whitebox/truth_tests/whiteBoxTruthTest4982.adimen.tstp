@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest4982, conjecture,
+	(?[A]: 
+		(
+			p__d__instance(A,c__Alkaloid)
+		)
+	)
+).
+

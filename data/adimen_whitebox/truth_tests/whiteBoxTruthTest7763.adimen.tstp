@@ -1,0 +1,36 @@
+fof( whiteBoxTruthTest7763, conjecture,
+	(?[X,HEATER,WATER]: 
+		(
+			(
+				(
+					p__d__instance(X,c__SelfConnectedObject)
+				)
+			 &
+				(
+					p__d__instance(X,c__HeatedPool)
+				)
+			 &
+				(
+					p__contains(X,WATER)
+				)
+			 &
+				(
+					p__d__instance(WATER,c__Water)
+				)
+			 &
+				(
+					p__part(X,HEATER)
+				)
+			 &
+				(
+					p__d__instance(HEATER,c__WaterHeater)
+				)
+			 &
+				(
+					p__attribute(HEATER,c__DeviceOn)
+				)
+			)
+		)
+	)
+).
+

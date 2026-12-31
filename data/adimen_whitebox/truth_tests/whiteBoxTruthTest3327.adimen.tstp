@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest3327, conjecture,
+	(?[AGENT1,FORMULA,AGENT2]: 
+		(
+			(
+				~ (
+					p__d__instance(AGENT2,c__CognitiveAgent)
+				)
+			 |
+				~ (
+					p__d__instance(FORMULA,c__Formula)
+				)
+			 |
+				~ (
+					p__confersRight(FORMULA,AGENT1,AGENT2)
+				)
+			)
+		)
+	)
+).
+

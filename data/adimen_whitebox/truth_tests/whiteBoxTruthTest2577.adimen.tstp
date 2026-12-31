@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest2577, conjecture,
+	(?[OBJ,ATTR]: 
+		(
+			(
+				(
+					p__d__instance(ATTR,c__OlfactoryAttribute)
+				)
+			 &
+				(
+					p__attribute(OBJ,ATTR)
+				)
+			)
+		)
+	)
+).
+

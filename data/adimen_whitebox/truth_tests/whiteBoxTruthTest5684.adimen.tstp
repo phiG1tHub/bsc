@@ -1,0 +1,30 @@
+fof( whiteBoxTruthTest5684, conjecture,
+	(?[S]: 
+		(
+			(![GOV1,GOV2]: 
+				(
+					(
+						~ (
+							p__d__instance(GOV1,c__Government)
+						)
+					 |
+						~ (
+							p__d__instance(GOV2,c__Government)
+						)
+					 |
+						~ (
+							p__agent(S,GOV1)
+						)
+					 |
+						~ (
+							p__patient(S,GOV2)
+						)
+					 |
+						( GOV1 = GOV2 )
+					)
+				)
+			)
+		)
+	)
+).
+

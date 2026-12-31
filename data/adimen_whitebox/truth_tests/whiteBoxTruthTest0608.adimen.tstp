@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest0608, conjecture,
+	(?[P,S1,S2]: 
+		(
+			(
+				(
+					p__d__instance(P,c__Process)
+				)
+			 &
+				(
+					p__d__instance(S1,c__Process)
+				)
+			 &
+				(
+					p__d__instance(S2,c__Process)
+				)
+			 &
+				(
+					p__subProcess(S1,P)
+				)
+			 &
+				(
+					p__subProcess(S2,P)
+				)
+			)
+		)
+	)
+).
+

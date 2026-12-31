@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest3621, conjecture,
+	(?[BULLET]: 
+		(
+			p__d__instance(BULLET,c__Bullet)
+		)
+	)
+).
+

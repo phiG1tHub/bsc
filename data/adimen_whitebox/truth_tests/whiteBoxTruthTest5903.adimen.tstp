@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest5903, conjecture,
+	(?[WEEK,PAPER]: 
+		(
+			(
+				~ (
+					p__d__subclass(PAPER,c__Newspaper)
+				)
+			 |
+				~ (
+					p__d__instance(WEEK,c__Week)
+				)
+			)
+		)
+	)
+).
+

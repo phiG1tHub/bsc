@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest5474, conjecture,
+	(?[INSECT]: 
+		(
+			~ (
+				p__capability(c__Replication,c__agent,INSECT)
+			)
+		)
+	)
+).
+

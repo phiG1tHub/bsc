@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest7031, conjecture,
+	(?[X,HG]: 
+		(
+			(
+				(
+					p__d__instance(HG,c__HandGrenade)
+				)
+			 &
+				(
+					p__instrument(X,HG)
+				)
+			)
+		)
+	)
+).
+

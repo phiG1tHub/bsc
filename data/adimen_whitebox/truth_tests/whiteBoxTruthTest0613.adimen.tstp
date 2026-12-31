@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest0613, conjecture,
+	(?[P,S1]: 
+		(
+			p__subProcess(S1,P)
+		)
+	)
+).
+

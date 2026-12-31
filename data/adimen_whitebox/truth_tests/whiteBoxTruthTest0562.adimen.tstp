@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest0562, conjecture,
+	(?[REL]: 
+		(
+			p__d__instance(REL,c__TernaryPredicate)
+		)
+	)
+).
+

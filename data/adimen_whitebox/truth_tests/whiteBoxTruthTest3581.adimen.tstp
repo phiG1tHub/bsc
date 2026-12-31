@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest3581, conjecture,
+	(?[A]: 
+		(
+			(![H]: 
+				(
+					(
+						~ (
+							p__agent(A,H)
+						)
+					 |
+						~ (
+							p__d__instance(H,c__Public)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

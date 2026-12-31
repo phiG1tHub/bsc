@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest7252, conjecture,
+	(?[P,M]: 
+		(
+			p__stepmother(P,M)
+		)
+	)
+).
+

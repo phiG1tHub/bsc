@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest1554, conjecture,
+	(?[INTERVAL]: 
+		(
+			( f__BeginFn1(INTERVAL) = c__NegativeInfinity )
+		)
+	)
+).
+

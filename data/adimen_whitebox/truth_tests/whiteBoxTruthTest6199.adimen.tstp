@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest6199, conjecture,
+	(?[AGENT,PROGRAM,STUDY]: 
+		(
+			(
+				(
+					p__d__instance(STUDY,c__Process)
+				)
+			 &
+				(
+					p__d__instance(PROGRAM,c__EducationalProgram)
+				)
+			 &
+				(
+					p__realization(STUDY,PROGRAM)
+				)
+			 &
+				(
+					p__experiencer(STUDY,AGENT)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest0611, conjecture,
+	(?[S1,S2]: 
+		(
+			p__relatedEvent(S1,S2)
+		)
+	)
+).
+

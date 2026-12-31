@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest2763, conjecture,
+	(?[WIND]: 
+		(
+			~ (
+				p__d__instance(WIND,c__Wind)
+			)
+		)
+	)
+).
+

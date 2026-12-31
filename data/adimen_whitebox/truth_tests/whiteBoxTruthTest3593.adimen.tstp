@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest3593, conjecture,
+	(?[PROJECTILE]: 
+		(
+			~ (
+				p__d__instance(PROJECTILE,c__Projectile)
+			)
+		)
+	)
+).
+

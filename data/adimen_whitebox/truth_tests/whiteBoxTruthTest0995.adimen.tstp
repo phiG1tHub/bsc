@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest0995, conjecture,
+	(?[ARC]: 
+		(
+			p__d__instance(ARC,c__GraphArc)
+		)
+	)
+).
+

@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest6674, conjecture,
+	(?[SYLLABLE]: 
+		(
+			~ (
+				p__d__instance(SYLLABLE,c__Syllable)
+			)
+		)
+	)
+).
+

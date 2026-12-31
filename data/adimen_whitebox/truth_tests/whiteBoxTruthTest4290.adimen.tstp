@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest4290, conjecture,
+	(?[T]: 
+		(
+			p__d__instance(T,c__RightTriangle)
+		)
+	)
+).
+

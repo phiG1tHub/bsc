@@ -1,0 +1,12 @@
+fof( whiteBoxTruthTest5021, conjecture,
+	(?[PART]: 
+		(
+			(
+				p__d__instance(PART,c__SodiumChloride)
+			 |
+				p__d__instance(PART,c__Water)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest5122, conjecture,
+	(?[W]: 
+		(
+			~ (
+				p__d__instance(W,c__WoodArtifact)
+			)
+		)
+	)
+).
+

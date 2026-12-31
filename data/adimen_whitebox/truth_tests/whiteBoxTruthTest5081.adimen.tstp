@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest5081, conjecture,
+	(?[L,G]: 
+		(
+			(
+				(
+					p__d__instance(G,c__Grass)
+				)
+			 &
+				(
+					p__located(G,L)
+				)
+			)
+		)
+	)
+).
+

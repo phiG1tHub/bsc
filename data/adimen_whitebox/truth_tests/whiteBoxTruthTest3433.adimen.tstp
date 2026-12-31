@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest3433, conjecture,
+	(?[AMBULATE]: 
+		(
+			p__d__instance(AMBULATE,c__Ambulating)
+		)
+	)
+).
+

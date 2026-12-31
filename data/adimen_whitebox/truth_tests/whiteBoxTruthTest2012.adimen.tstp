@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest2012, conjecture,
+	(?[PROC]: 
+		(
+			(![AGENT]: 
+				(
+					(
+						~ (
+							p__d__instance(AGENT,c__CognitiveAgent)
+						)
+					 |
+						~ (
+							p__agent(PROC,AGENT)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

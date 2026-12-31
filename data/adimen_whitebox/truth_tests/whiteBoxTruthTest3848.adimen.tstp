@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest3848, conjecture,
+	(?[SONAR]: 
+		(
+			p__d__instance(SONAR,c__Sonar)
+		)
+	)
+).
+

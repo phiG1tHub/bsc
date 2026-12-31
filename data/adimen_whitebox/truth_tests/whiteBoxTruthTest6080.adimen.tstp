@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest6080, conjecture,
+	(?[SUB]: 
+		(
+			(
+				(
+					~ (
+						p__d__instance(SUB,c__DramaticActing)
+					)
+				)
+			 &
+				(
+					~ (
+						p__d__instance(SUB,c__MakingMusic)
+					)
+				)
+			)
+		)
+	)
+).
+

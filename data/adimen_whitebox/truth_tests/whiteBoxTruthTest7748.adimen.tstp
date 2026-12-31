@@ -1,0 +1,44 @@
+fof( whiteBoxTruthTest7748, conjecture,
+	(?[X,LEG1,LEG2,LEG3]: 
+		(
+			(
+				(
+					p__d__instance(LEG1,c__Object)
+				)
+			 &
+				(
+					p__d__instance(LEG2,c__Object)
+				)
+			 &
+				(
+					p__d__instance(LEG3,c__Object)
+				)
+			 &
+				(
+					p__part(LEG1,X)
+				)
+			 &
+				(
+					p__part(LEG2,X)
+				)
+			 &
+				(
+					p__part(LEG3,X)
+				)
+			 &
+				(
+					p__meetsSpatially(LEG1,LEG2)
+				)
+			 &
+				(
+					p__meetsSpatially(LEG2,LEG3)
+				)
+			 &
+				(
+					p__meetsSpatially(LEG1,LEG3)
+				)
+			)
+		)
+	)
+).
+

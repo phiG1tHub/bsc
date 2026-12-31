@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest7571, conjecture,
+	(?[I]: 
+		(
+			(![IRON,HEAT]: 
+				(
+					(
+						~ (
+							p__d__instance(HEAT,c__Heating)
+						)
+					 |
+						~ (
+							p__patient(HEAT,IRON)
+						)
+					 |
+						~ (
+							p__d__instance(IRON,c__FabricIron)
+						)
+					 |
+						~ (
+							p__instrument(I,IRON)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,11 @@
+{
+  "extends": "semantic_cpu.json",
+  "runner": {
+    "experiment_label": "adimen-100-minilm-cpu-batch-64-wait-5ms"
+  },
+  "agent": {
+    "options": {
+      "semantic_batch_wait_seconds": 0.005
+    }
+  }
+}

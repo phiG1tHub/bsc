@@ -1,0 +1,16 @@
+{
+  "extends": "symbol_similarity_adimen_1000_queues.json",
+  "runner": {
+    "experiment_label": "adimen-1000-symbol-similarity-numberbatch-mean-vector",
+    "timeout": 15,
+    "jobs": 16,
+    "interactive_prover_flags": [
+      "--sup_passive_queue_type", "external_agent"
+    ]
+  },
+  "agent": {
+    "options": {
+      "clause_heuristic": "fifo"
+    }
+  }
+}

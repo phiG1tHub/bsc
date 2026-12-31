@@ -1,0 +1,18 @@
+fof( whiteBoxTruthTest1678, conjecture,
+	(?[OBJ1,OBJ2,OBJ3]: 
+		(
+			(
+				~ (
+					p__connected(OBJ1,OBJ2)
+				)
+			 |
+				~ (
+					p__connected(OBJ1,OBJ3)
+				)
+			 |
+				p__connected(OBJ2,OBJ3)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest7562, conjecture,
+	(?[IRON]: 
+		(
+			p__d__instance(IRON,c__FabricIron)
+		)
+	)
+).
+

@@ -1,0 +1,66 @@
+fof( whiteBoxTruthTest3874, conjecture,
+	(?[F]: 
+		(
+			(![H,S1,S2,H1,H2]: 
+				(
+					(
+						~ (
+							p__d__instance(S1,c__SelfConnectedObject)
+						)
+					 |
+						~ (
+							p__d__instance(S2,c__SelfConnectedObject)
+						)
+					 |
+						~ (
+							p__d__instance(H,c__LengthMeasure)
+						)
+					 |
+						~ (
+							p__d__instance(H1,c__LengthMeasure)
+						)
+					 |
+						~ (
+							p__d__instance(H2,c__LengthMeasure)
+						)
+					 |
+						~ (
+							p__side(S1,F)
+						)
+					 |
+						~ (
+							p__side(S2,F)
+						)
+					 |
+						~ (
+							p__meetsSpatially(S1,S2)
+						)
+					 |
+						( S1 = S2 )
+					 |
+						~ (
+							p__height(F,H)
+						)
+					 |
+						~ (
+							p__height(S1,H1)
+						)
+					 |
+						~ (
+							p__height(S2,H2)
+						)
+					 |
+						~ (
+							p__greaterThan(H1,f__MultiplicationFn2(c__2,H))
+						)
+					 |
+						~ (
+							p__greaterThan(H2,f__MultiplicationFn2(c__2,H))
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

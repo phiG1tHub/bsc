@@ -1,0 +1,361 @@
+SentenceTransformerProvider INITIALIZING
+Process ID: 776249
+Thread ID: 137130205233664
+Listening on 127.0.0.1:12345
+Accepted connection from ('127.0.0.1', 52456)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 52472)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 38204)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000002.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 56934)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+Connection lost: [Errno 104] Connection reset by peer
+Accepted connection from ('127.0.0.1', 36598)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+Connection lost: [Errno 104] Connection reset by peer
+Accepted connection from ('127.0.0.1', 38262)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000005.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 38274)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000006.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 38276)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000007.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 42872)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+Accepted connection from ('127.0.0.1', 38098)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+End of input; waiting for another connection
+Connection lost: [Errno 104] Connection reset by peer
+Accepted connection from ('127.0.0.1', 40118)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000010.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 40132)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 52892)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000012.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 34472)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000013.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 60326)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000014.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 60330)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+Accepted connection from ('127.0.0.1', 57938)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+End of input; waiting for another connection
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000016.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 41596)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000017.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 40724)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+Accepted connection from ('127.0.0.1', 56734)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+End of input; waiting for another connection
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000019.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 56744)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+Connection lost: [Errno 104] Connection reset by peer
+Accepted connection from ('127.0.0.1', 52568)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+Connection lost: [Errno 104] Connection reset by peer
+Accepted connection from ('127.0.0.1', 40272)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+Accepted connection from ('127.0.0.1', 42466)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+End of input; waiting for another connection
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000023.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 51134)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+Accepted connection from ('127.0.0.1', 33858)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+End of input; waiting for another connection
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000025.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 49270)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000026.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 59682)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000027.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 59694)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+Accepted connection from ('127.0.0.1', 60426)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+End of input; waiting for another connection
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000029.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 44570)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000030.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 49462)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+Connection lost: [Errno 104] Connection reset by peer
+Accepted connection from ('127.0.0.1', 44150)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 38358)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+Connection lost: [Errno 104] Connection reset by peer
+Accepted connection from ('127.0.0.1', 60790)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 34890)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+Accepted connection from ('127.0.0.1', 43024)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+End of input; waiting for another connection
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 33528)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 60416)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+Connection lost: [Errno 104] Connection reset by peer
+Accepted connection from ('127.0.0.1', 48824)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 57586)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+Connection lost: [Errno 104] Connection reset by peer
+Accepted connection from ('127.0.0.1', 43118)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+Accepted connection from ('127.0.0.1', 55978)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 46620)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+End of input; waiting for another connection
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000043.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 46632)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000044.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 46634)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+Connection lost: [Errno 104] Connection reset by peer
+Accepted connection from ('127.0.0.1', 52394)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 42346)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000047.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 56702)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+Connection lost: [Errno 104] Connection reset by peer
+Accepted connection from ('127.0.0.1', 46358)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+Connection lost: [Errno 104] Connection reset by peer
+Accepted connection from ('127.0.0.1', 46668)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+Connection lost: [Errno 104] Connection reset by peer
+Accepted connection from ('127.0.0.1', 45064)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000051.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 47074)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000052.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 47090)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000053.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 47092)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000054.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 47102)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000055.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 47112)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000056.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 47118)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+Accepted connection from ('127.0.0.1', 37886)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+End of input; waiting for another connection
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000058.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 37888)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000059.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 37900)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000060.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 38942)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000061.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 38948)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000062.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 38956)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000063.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 38970)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000064.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 38986)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000065.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 56574)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+Accepted connection from ('127.0.0.1', 57924)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+End of input; waiting for another connection
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 58920)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000068.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 58934)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000069.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 48194)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+Accepted connection from ('127.0.0.1', 60208)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+End of input; waiting for another connection
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000071.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 55856)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000072.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 55862)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000073.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 55872)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+Accepted connection from ('127.0.0.1', 60244)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+End of input; waiting for another connection
+Connection lost: [Errno 104] Connection reset by peer
+Accepted connection from ('127.0.0.1', 48098)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000076.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 48114)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000077.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 48116)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+Connection lost: [Errno 104] Connection reset by peer
+Accepted connection from ('127.0.0.1', 44218)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 41124)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+Connection lost: [Errno 104] Connection reset by peer
+Accepted connection from ('127.0.0.1', 43570)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+Connection lost: [Errno 104] Connection reset by peer
+Accepted connection from ('127.0.0.1', 57538)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 54488)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000083.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 54498)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000084.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 54504)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000085.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 54510)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000086.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 33558)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000087.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 33574)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000088.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 33578)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+Connection lost: [Errno 104] Connection reset by peer
+Accepted connection from ('127.0.0.1', 33758)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+Connection lost: [Errno 104] Connection reset by peer
+Accepted connection from ('127.0.0.1', 44520)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 33272)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000092.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 33276)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000093.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 56672)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000094.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 56674)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 60648)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000096.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 60654)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+Connection lost: [Errno 104] Connection reset by peer
+Accepted connection from ('127.0.0.1', 52250)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 55842)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+Connection lost: [Errno 104] Connection reset by peer
+Accepted connection from ('127.0.0.1', 53422)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000100.p'}
+End of input; waiting for another connection
+/usr/lib/python3.14/multiprocessing/resource_tracker.py:396: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown: {'/loky-776249-b5ky5b49'}
+  warnings.warn(

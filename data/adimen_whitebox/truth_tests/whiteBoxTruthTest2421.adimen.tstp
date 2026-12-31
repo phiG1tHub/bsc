@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest2421, conjecture,
+	(?[TRANSLATE]: 
+		(
+			p__d__instance(TRANSLATE,c__Translating)
+		)
+	)
+).
+

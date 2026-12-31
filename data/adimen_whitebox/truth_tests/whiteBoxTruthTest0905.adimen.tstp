@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest0905, conjecture,
+	(?[DEGREE]: 
+		(
+			p__d__instance(DEGREE,c__PlaneAngleMeasure)
+		)
+	)
+).
+

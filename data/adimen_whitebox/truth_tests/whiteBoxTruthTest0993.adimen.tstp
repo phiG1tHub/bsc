@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest0993, conjecture,
+	(?[GRAPH,NODE1]: 
+		(
+			p__graphPart(NODE1,GRAPH)
+		)
+	)
+).
+

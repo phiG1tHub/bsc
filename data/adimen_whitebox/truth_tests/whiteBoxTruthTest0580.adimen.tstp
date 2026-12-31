@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest0580, conjecture,
+	(?[CLASS,RELATION]: 
+		(
+			~ (
+				p__irreflexiveOn(RELATION,CLASS)
+			)
+		)
+	)
+).
+

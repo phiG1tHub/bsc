@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest0790, conjecture,
+	(?[PROP1,PROP2]: 
+		(
+			p__subProposition(PROP1,PROP2)
+		)
+	)
+).
+

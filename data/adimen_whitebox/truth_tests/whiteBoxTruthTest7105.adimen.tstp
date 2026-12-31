@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest7105, conjecture,
+	(?[X]: 
+		(
+			p__attribute(X,c__PoliticalFigure)
+		)
+	)
+).
+

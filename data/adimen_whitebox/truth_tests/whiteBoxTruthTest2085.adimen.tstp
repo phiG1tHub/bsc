@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest2085, conjecture,
+	(?[EVENT]: 
+		(
+			p__d__instance(EVENT,c__Translocation)
+		)
+	)
+).
+

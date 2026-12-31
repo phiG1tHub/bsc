@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest1158, conjecture,
+	(?[QUANT]: 
+		(
+			~ (
+				p__d__instance(QUANT,c__MassMeasure)
+			)
+		)
+	)
+).
+

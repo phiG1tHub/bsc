@@ -1,0 +1,1413 @@
+
+%---------------- iProver v3.9.4 (pre CASC 2026/SMT-COMP 2026) ----------------%
+
+------  iProver source info
+
+git: date: 2026-07-15 21:01:46 +0100
+git: sha1: e055a71c9287ac001d47ecb15303e0d983f23848
+git: non_committed_changes: true
+
+------ Parsing...
+------ Clausification by vclausify_rel  & Parsing by iProver...
+
+
+------ Proving...
+------ Problem Properties 
+
+
+clauses                                 10825
+conjectures                             3
+EPR                                     7713
+Horn                                    10528
+unary                                   4642
+binary                                  3075
+lits                                    24232
+lits eq                                 330
+fd_pure                                 0
+fd_pseudo                               0
+fd_cond                                 6
+fd_pseudo_cond                          64
+AC symbols                              0
+
+External: resetting score cache
+ 
+------ Input Options Time Limit: Unbounded
+
+
+------ 
+Current options:
+------ 
+
+------ Input Options
+
+--out_options                           all
+--tptp_safe_out                         true
+--problem_path                          ""
+--include_path                          data/TPTP-v9.2.1
+--clausifier                            ""
+--clausifier_options                    ""
+--stdin                                 false
+--proof_out                             true
+--proof_dot_file                        ""
+--proof_reduce_dot                      []
+--suppress_sat_res                      false
+--suppress_unsat_res                    false
+--stats_out                             all
+--stats_mem                             false
+--theory_stats_out                      false
+
+------ General Options
+
+--fof                                   false
+--time_out_real                         60.
+--time_out_virtual                      -1.
+--rnd_seed                              13
+--symbol_type_check                     false
+--clausify_out                          false
+--sig_cnt_out                           false
+--trig_cnt_out                          false
+--trig_cnt_out_tolerance                1.
+--trig_cnt_out_sk_spl                   false
+--abstr_cl_out                          false
+
+------ Interactive Mode
+
+--interactive_mode                      true
+--external_ip_address                   127.0.0.1
+--external_port                         12345
+
+------ Global Options
+
+--schedule                              none
+--add_important_lit                     false
+--prop_solver_per_cl                    500
+--subs_bck_mult                         8
+--min_unsat_core                        false
+--soft_assumptions                      false
+--soft_lemma_size                       3
+--prop_impl_unit_size                   0
+--prop_impl_unit                        []
+--share_sel_clauses                     true
+--reset_solvers                         false
+--bc_imp_inh                            [conj_cone]
+--conj_cone_tolerance                   3.
+--extra_neg_conj                        none
+--large_theory_mode                     true
+--prolific_symb_bound                   200
+--lt_threshold                          2000
+--clause_weak_htbl                      true
+--gc_record_bc_elim                     false
+
+------ Preprocessing Options
+
+--preprocessing_flag                    false
+--time_out_prep_mult                    0.1
+--splitting_mode                        input
+--splitting_grd                         true
+--splitting_cvd                         false
+--splitting_cvd_svl                     false
+--splitting_nvd                         32
+--sub_typing                            false
+--prep_eq_flat_conj                     false
+--prep_eq_flat_all_gr                   false
+--prep_gs_sim                           true
+--prep_unflatten                        true
+--prep_res_sim                          true
+--prep_sup_sim_all                      true
+--prep_sup_sim_sup                      false
+--prep_upred                            true
+--prep_well_definedness                 true
+--prep_sem_filter                       exhaustive
+--prep_sem_filter_out                   false
+--pred_elim                             true
+--res_sim_input                         true
+--eq_ax_congr_red                       true
+--pure_diseq_elim                       true
+--brand_transform                       false
+--non_eq_to_eq                          false
+--prep_def_merge                        true
+--prep_def_merge_prop_impl              false
+--prep_def_merge_mbd                    true
+--prep_def_merge_tr_red                 false
+--prep_def_merge_tr_cl                  false
+--smt_preprocessing                     false
+--smt_ac_axioms                         fast
+--preprocessed_out                      false
+--preprocessed_stats                    false
+
+------ Abstraction refinement Options
+
+--abstr_ref                             []
+--abstr_ref_prep                        false
+--abstr_ref_until_sat                   false
+--abstr_ref_sig_restrict                funpre
+--abstr_ref_af_restrict_to_split_sk     false
+--abstr_ref_under                       []
+
+------ SAT Options
+
+--sat_mode                              false
+--sat_fm_restart_options                ""
+--sat_gr_def                            false
+--sat_epr_types                         true
+--sat_non_cyclic_types                  false
+--sat_finite_models                     false
+--sat_fm_lemmas                         false
+--sat_fm_prep                           false
+--sat_fm_uc_incr                        true
+--sat_out_model                         small
+--sat_out_clauses                       false
+
+------ QBF Options
+
+--qbf_mode                              false
+--qbf_elim_univ                         false
+--qbf_dom_inst                          none
+--qbf_dom_pre_inst                      false
+--qbf_sk_in                             false
+--qbf_pred_elim                         true
+--qbf_split                             512
+
+------ BMC1 Options
+
+--bmc1_incremental                      false
+--bmc1_axioms                           reachable_all
+--bmc1_min_bound                        0
+--bmc1_max_bound                        -1
+--bmc1_max_bound_default                -1
+--bmc1_symbol_reachability              true
+--bmc1_property_lemmas                  false
+--bmc1_k_induction                      false
+--bmc1_non_equiv_states                 false
+--bmc1_deadlock                         false
+--bmc1_ucm                              false
+--bmc1_add_unsat_core                   none
+--bmc1_unsat_core_children              false
+--bmc1_unsat_core_extrapolate_axioms    false
+--bmc1_out_stat                         full
+--bmc1_ground_init                      false
+--bmc1_pre_inst_next_state              false
+--bmc1_pre_inst_state                   false
+--bmc1_pre_inst_reach_state             false
+--bmc1_out_unsat_core                   false
+--bmc1_aig_witness_out                  false
+--bmc1_verbose                          false
+--bmc1_dump_clauses_tptp                false
+--bmc1_dump_unsat_core_tptp             false
+--bmc1_dump_file                        -
+--bmc1_ucm_expand_uc_limit              128
+--bmc1_ucm_n_expand_iterations          6
+--bmc1_ucm_extend_mode                  1
+--bmc1_ucm_init_mode                    2
+--bmc1_ucm_cone_mode                    none
+--bmc1_ucm_reduced_relation_type        0
+--bmc1_ucm_relax_model                  4
+--bmc1_ucm_full_tr_after_sat            true
+--bmc1_ucm_expand_neg_assumptions       false
+--bmc1_ucm_layered_model                none
+--bmc1_ucm_max_lemma_size               10
+
+------ AIG Options
+
+--aig_mode                              false
+
+------ Instantiation Options
+
+--instantiation_flag                    false
+--inst_sos_flag                         false
+--inst_sos_phase                        true
+--inst_sos_sth_lit_sel                  [+prop;+non_prol_conj_symb;-eq;+ground;-num_var;-num_symb]
+--inst_lit_sel                          [+prop;+sign;+ground;-num_var;-num_symb]
+--inst_lit_sel_side                     num_symb
+--inst_solver_per_active                1400
+--inst_solver_calls_frac                1.
+--inst_to_smt_solver                    true
+--inst_passive_queue_type               priority_queues
+--inst_passive_queues                   [[-conj_dist;+conj_symb;-num_var];[+age;-num_symb]]
+--inst_passive_queues_freq              [25;2]
+--inst_dismatching                      true
+--inst_eager_unprocessed_to_passive     true
+--inst_unprocessed_bound                1000
+--inst_prop_sim_given                   true
+--inst_prop_sim_new                     false
+--inst_subs_new                         false
+--inst_eq_res_simp                      false
+--inst_subs_given                       false
+--inst_orphan_elimination               true
+--inst_learning_loop_flag               true
+--inst_learning_start                   3000
+--inst_learning_factor                  2
+--inst_start_prop_sim_after_learn       3
+--inst_sel_renew                        solver
+--inst_lit_activity_flag                true
+--inst_restr_to_given                   false
+--inst_activity_threshold               500
+
+------ Resolution Options
+
+--resolution_flag                       false
+--res_lit_sel                           adaptive
+--res_lit_sel_side                      none
+--res_ordering                          kbo
+--res_to_prop_solver                    active
+--res_prop_simpl_new                    false
+--res_prop_simpl_given                  true
+--res_to_smt_solver                     true
+--res_passive_queue_type                priority_queues
+--res_passive_queues                    [[-conj_dist;+conj_symb;-num_symb];[+age;-num_symb]]
+--res_passive_queues_freq               [15;5]
+--res_forward_subs                      full
+--res_backward_subs                     full
+--res_forward_subs_resolution           true
+--res_backward_subs_resolution          true
+--res_orphan_elimination                true
+--res_time_limit                        300.
+
+------ Superposition Options
+
+--superposition_flag                    true
+--sup_passive_queue_type                priority_queues
+--sup_passive_queues                    [[+age];[-num_symb];[+external_score]]
+--sup_passive_queues_freq               [1;5;5]
+--demod_completeness_check              fast
+--demod_use_ground                      true
+--sup_unprocessed_bound                 0
+--sup_to_prop_solver                    passive
+--sup_prop_simpl_new                    true
+--sup_prop_simpl_given                  true
+--sup_fun_splitting                     false
+--sup_iter_deepening                    0
+--sup_restarts_mult                     12
+--sup_score                             sim_d_gen
+--sup_share_score_frac                  0.2
+--sup_share_max_num_cl                  500
+--sup_ordering                          kbo
+--sup_symb_ordering                     invfreq
+--sup_term_weight                       default
+
+------ Superposition Simplification Setup
+
+--sup_indices_passive                   [LightNormIndex;FwDemodIndex]
+--sup_full_triv                         [SMTSimplify;PropSubs]
+--sup_full_fw                           [ACNormalisation;FwLightNorm;FwDemod;FwUnitSubsAndRes;FwSubsumption;FwSubsumptionRes;FwGroundJoinability]
+--sup_full_bw                           [BwDemod;BwUnitSubsAndRes;BwSubsumption;BwSubsumptionRes]
+--sup_immed_triv                        []
+--sup_immed_fw_main                     [ACNormalisation;FwLightNorm;FwUnitSubsAndRes]
+--sup_immed_fw_immed                    [ACNormalisation;FwUnitSubsAndRes]
+--sup_immed_bw_main                     [BwUnitSubsAndRes;BwDemod]
+--sup_immed_bw_immed                    [BwUnitSubsAndRes;BwSubsumption;BwSubsumptionRes]
+--sup_input_triv                        [Unflattening;SMTSimplify]
+--sup_input_fw                          [FwACDemod;ACNormalisation;FwLightNorm;FwDemod;FwUnitSubsAndRes;FwSubsumption;FwSubsumptionRes;FwGroundJoinability]
+--sup_input_bw                          [BwACDemod;BwDemod;BwUnitSubsAndRes;BwSubsumption;BwSubsumptionRes]
+--sup_full_fixpoint                     true
+--sup_main_fixpoint                     true
+--sup_immed_fixpoint                    false
+--sup_input_fixpoint                    true
+--sup_cache_sim                         none
+--sup_smt_interval                      500
+--sup_bw_gjoin_interval                 0
+
+------ Combination Options
+
+--comb_mode                             clause_based
+--comb_inst_mult                        5
+--comb_res_mult                         1
+--comb_sup_mult                         8
+--comb_sup_deep_mult                    0
+
+------ Debug Options
+
+--dbg_backtrace                         false
+--dbg_dump_prop_clauses                 false
+--dbg_dump_prop_clauses_file            -
+--dbg_out_stat                          false
+--dbg_just_parse                        false
+
+
+
+
+------ Proving...
+
+
+% SZS status Theorem for 000021.p
+
+% SZS output start CNFRefutation for 000021.p
+
+fof(f1,conjecture,(
+  ? [X0,X1,X2,X3] : (! [X4] : (~p__attribute(X4,X2) | ~p__attribute(X4,X3) | ~p__d__instance(X4,c__Object)) & ! [X4] : (~p__attribute(X4,X3) | ~p__attribute(X4,X2) | ~p__d__instance(X4,c__Object)) & ! [X4] : (~p__attribute(X4,X1) | ~p__attribute(X4,X3) | ~p__d__instance(X4,c__Object)) & ! [X4] : (~p__attribute(X4,X3) | ~p__attribute(X4,X1) | ~p__d__instance(X4,c__Object)) & ! [X4] : (~p__attribute(X4,X1) | ~p__attribute(X4,X2) | ~p__d__instance(X4,c__Object)) & ! [X4] : (~p__attribute(X4,X2) | ~p__attribute(X4,X1) | ~p__d__instance(X4,c__Object)) & ! [X4] : (~p__attribute(X4,X0) | ~p__attribute(X4,X3) | ~p__d__instance(X4,c__Object)) & ! [X4] : (~p__attribute(X4,X3) | ~p__attribute(X4,X0) | ~p__d__instance(X4,c__Object)) & ! [X4] : (~p__attribute(X4,X0) | ~p__attribute(X4,X2) | ~p__d__instance(X4,c__Object)) & ! [X4] : (~p__attribute(X4,X2) | ~p__attribute(X4,X0) | ~p__d__instance(X4,c__Object)) & ! [X4] : (~p__attribute(X4,X0) | ~p__attribute(X4,X1) | ~p__d__instance(X4,c__Object)) & ! [X4] : (~p__attribute(X4,X1) | ~p__attribute(X4,X0) | ~p__d__instance(X4,c__Object)))),
+  file('experiments/results/20261218_200343_327110/inputs/000021.p',whiteBoxTruthTest0133)).
+
+fof(f2,negated_conjecture,(
+  ~? [X0,X1,X2,X3] : (! [X4] : (~p__attribute(X4,X2) | ~p__attribute(X4,X3) | ~p__d__instance(X4,c__Object)) & ! [X4] : (~p__attribute(X4,X3) | ~p__attribute(X4,X2) | ~p__d__instance(X4,c__Object)) & ! [X4] : (~p__attribute(X4,X1) | ~p__attribute(X4,X3) | ~p__d__instance(X4,c__Object)) & ! [X4] : (~p__attribute(X4,X3) | ~p__attribute(X4,X1) | ~p__d__instance(X4,c__Object)) & ! [X4] : (~p__attribute(X4,X1) | ~p__attribute(X4,X2) | ~p__d__instance(X4,c__Object)) & ! [X4] : (~p__attribute(X4,X2) | ~p__attribute(X4,X1) | ~p__d__instance(X4,c__Object)) & ! [X4] : (~p__attribute(X4,X0) | ~p__attribute(X4,X3) | ~p__d__instance(X4,c__Object)) & ! [X4] : (~p__attribute(X4,X3) | ~p__attribute(X4,X0) | ~p__d__instance(X4,c__Object)) & ! [X4] : (~p__attribute(X4,X0) | ~p__attribute(X4,X2) | ~p__d__instance(X4,c__Object)) & ! [X4] : (~p__attribute(X4,X2) | ~p__attribute(X4,X0) | ~p__d__instance(X4,c__Object)) & ! [X4] : (~p__attribute(X4,X0) | ~p__attribute(X4,X1) | ~p__d__instance(X4,c__Object)) & ! [X4] : (~p__attribute(X4,X1) | ~p__attribute(X4,X0) | ~p__d__instance(X4,c__Object)))),
+inference(negated_conjecture,[status(cth)],[f1])).
+
+fof(f7,axiom,(
+  ! [X8,X9] : (p__d__disjoint(X8,X9) <=> ! [X10] : (~p__d__instance(X10,X9) | ~p__d__instance(X10,X8)))),
+  file('experiments/results/20261218_200343_327110/inputs/000021.p',predefinitionsA15)).
+
+fof(f10,axiom,(
+  ! [X11,X0,X1,X2,X3,X12,X13] : (p__d__disjointDecomposition7(X11,X0,X1,X2,X3,X12,X13) <=> (p__d__disjoint(X12,X13) & p__d__disjoint(X3,X13) & p__d__disjoint(X3,X12) & p__d__disjoint(X2,X13) & p__d__disjoint(X2,X12) & p__d__disjoint(X2,X3) & p__d__disjoint(X1,X13) & p__d__disjoint(X1,X12) & p__d__disjoint(X1,X3) & p__d__disjoint(X1,X2) & p__d__disjoint(X0,X13) & p__d__disjoint(X0,X12) & p__d__disjoint(X0,X3) & p__d__disjoint(X0,X2) & p__d__disjoint(X0,X1))) & ! [X11,X0,X1,X2,X3,X12] : (p__d__disjointDecomposition6(X11,X0,X1,X2,X3,X12) <=> (p__d__disjoint(X3,X12) & p__d__disjoint(X2,X12) & p__d__disjoint(X2,X3) & p__d__disjoint(X1,X12) & p__d__disjoint(X1,X3) & p__d__disjoint(X1,X2) & p__d__disjoint(X0,X12) & p__d__disjoint(X0,X3) & p__d__disjoint(X0,X2) & p__d__disjoint(X0,X1))) & ! [X11,X0,X1,X2,X3] : (p__d__disjointDecomposition5(X11,X0,X1,X2,X3) <=> (p__d__disjoint(X2,X3) & p__d__disjoint(X1,X3) & p__d__disjoint(X1,X2) & p__d__disjoint(X0,X3) & p__d__disjoint(X0,X2) & p__d__disjoint(X0,X1))) & ! [X11,X0,X1,X2] : (p__d__disjointDecomposition4(X11,X0,X1,X2) <=> (p__d__disjoint(X1,X2) & p__d__disjoint(X0,X2) & p__d__disjoint(X0,X1))) & ! [X11,X0,X1] : (p__d__disjointDecomposition3(X11,X0,X1) <=> p__d__disjoint(X0,X1))),
+  file('experiments/results/20261218_200343_327110/inputs/000021.p',predefinitionsA24)).
+
+fof(f12,axiom,(
+  p__subrelation(c__immediateInstance,c__instance)),
+  file('experiments/results/20261218_200343_327110/inputs/000021.p',mergeA4)).
+
+fof(f242,axiom,(
+  p__d__disjointDecomposition6(c__Abstract,c__Quantity,c__Attribute,c__SetOrClass,c__Relation,c__Proposition)),
+  file('experiments/results/20261218_200343_327110/inputs/000021.p',mergeA331)).
+
+fof(f5660,axiom,(
+  p__d__instance(c__SubstringFn,c__TernaryFunction)),
+  file('experiments/results/20261218_200343_327110/inputs/000021.p',miloA3744)).
+
+fof(f5969,axiom,(
+  p__d__instance(c__AmericansWithDisabilitiesAct,c__Proposition)),
+  file('experiments/results/20261218_200343_327110/inputs/000021.p',miloA4203)).
+
+fof(f6856,axiom,(
+  ! [X1037,X1038] : (p__subrelation(X1037,X1038) => (p__d__instance(X1037,c__Relation) & p__d__instance(X1038,c__Relation)))),
+  file('experiments/results/20261218_200343_327110/inputs/000021.p',typeA1)).
+
+fof(f6923,axiom,(
+  ! [X1037,X1038] : (p__attribute(X1037,X1038) => (p__d__instance(X1037,c__Object) & p__d__instance(X1038,c__Attribute)))),
+  file('experiments/results/20261218_200343_327110/inputs/000021.p',typeA68)).
+
+fof(f7435,plain,(
+  ~? [X0,X1,X2,X3] : (! [X4] : (~p__attribute(X4,X2) | ~p__attribute(X4,X3) | ~p__d__instance(X4,c__Object)) & ! [X5] : (~p__attribute(X5,X3) | ~p__attribute(X5,X2) | ~p__d__instance(X5,c__Object)) & ! [X6] : (~p__attribute(X6,X1) | ~p__attribute(X6,X3) | ~p__d__instance(X6,c__Object)) & ! [X7] : (~p__attribute(X7,X3) | ~p__attribute(X7,X1) | ~p__d__instance(X7,c__Object)) & ! [X8] : (~p__attribute(X8,X1) | ~p__attribute(X8,X2) | ~p__d__instance(X8,c__Object)) & ! [X9] : (~p__attribute(X9,X2) | ~p__attribute(X9,X1) | ~p__d__instance(X9,c__Object)) & ! [X10] : (~p__attribute(X10,X0) | ~p__attribute(X10,X3) | ~p__d__instance(X10,c__Object)) & ! [X11] : (~p__attribute(X11,X3) | ~p__attribute(X11,X0) | ~p__d__instance(X11,c__Object)) & ! [X12] : (~p__attribute(X12,X0) | ~p__attribute(X12,X2) | ~p__d__instance(X12,c__Object)) & ! [X13] : (~p__attribute(X13,X2) | ~p__attribute(X13,X0) | ~p__d__instance(X13,c__Object)) & ! [X14] : (~p__attribute(X14,X0) | ~p__attribute(X14,X1) | ~p__d__instance(X14,c__Object)) & ! [X15] : (~p__attribute(X15,X1) | ~p__attribute(X15,X0) | ~p__d__instance(X15,c__Object)))),
+  inference(rectify,[],[f2])).
+
+fof(f7440,plain,(
+  ! [X0,X1] : (p__d__disjoint(X0,X1) <=> ! [X2] : (~p__d__instance(X2,X1) | ~p__d__instance(X2,X0)))),
+  inference(rectify,[],[f7])).
+
+fof(f7443,plain,(
+  ! [X0,X1,X2,X3,X4,X5,X6] : (p__d__disjointDecomposition7(X0,X1,X2,X3,X4,X5,X6) <=> (p__d__disjoint(X5,X6) & p__d__disjoint(X4,X6) & p__d__disjoint(X4,X5) & p__d__disjoint(X3,X6) & p__d__disjoint(X3,X5) & p__d__disjoint(X3,X4) & p__d__disjoint(X2,X6) & p__d__disjoint(X2,X5) & p__d__disjoint(X2,X4) & p__d__disjoint(X2,X3) & p__d__disjoint(X1,X6) & p__d__disjoint(X1,X5) & p__d__disjoint(X1,X4) & p__d__disjoint(X1,X3) & p__d__disjoint(X1,X2))) & ! [X7,X8,X9,X10,X11,X12] : (p__d__disjointDecomposition6(X7,X8,X9,X10,X11,X12) <=> (p__d__disjoint(X11,X12) & p__d__disjoint(X10,X12) & p__d__disjoint(X10,X11) & p__d__disjoint(X9,X12) & p__d__disjoint(X9,X11) & p__d__disjoint(X9,X10) & p__d__disjoint(X8,X12) & p__d__disjoint(X8,X11) & p__d__disjoint(X8,X10) & p__d__disjoint(X8,X9))) & ! [X13,X14,X15,X16,X17] : (p__d__disjointDecomposition5(X13,X14,X15,X16,X17) <=> (p__d__disjoint(X16,X17) & p__d__disjoint(X15,X17) & p__d__disjoint(X15,X16) & p__d__disjoint(X14,X17) & p__d__disjoint(X14,X16) & p__d__disjoint(X14,X15))) & ! [X18,X19,X20,X21] : (p__d__disjointDecomposition4(X18,X19,X20,X21) <=> (p__d__disjoint(X20,X21) & p__d__disjoint(X19,X21) & p__d__disjoint(X19,X20))) & ! [X22,X23,X24] : (p__d__disjointDecomposition3(X22,X23,X24) <=> p__d__disjoint(X23,X24))),
+  inference(rectify,[],[f10])).
+
+fof(f9651,plain,(
+  ! [X0,X1] : (p__subrelation(X0,X1) => (p__d__instance(X0,c__Relation) & p__d__instance(X1,c__Relation)))),
+  inference(rectify,[],[f6856])).
+
+fof(f9718,plain,(
+  ! [X0,X1] : (p__attribute(X0,X1) => (p__d__instance(X0,c__Object) & p__d__instance(X1,c__Attribute)))),
+  inference(rectify,[],[f6923])).
+
+fof(f10239,plain,(
+  ! [X0,X1,X2,X3] : (? [X4] : (p__attribute(X4,X2) & p__attribute(X4,X3) & p__d__instance(X4,c__Object)) | ? [X5] : (p__attribute(X5,X3) & p__attribute(X5,X2) & p__d__instance(X5,c__Object)) | ? [X6] : (p__attribute(X6,X1) & p__attribute(X6,X3) & p__d__instance(X6,c__Object)) | ? [X7] : (p__attribute(X7,X3) & p__attribute(X7,X1) & p__d__instance(X7,c__Object)) | ? [X8] : (p__attribute(X8,X1) & p__attribute(X8,X2) & p__d__instance(X8,c__Object)) | ? [X9] : (p__attribute(X9,X2) & p__attribute(X9,X1) & p__d__instance(X9,c__Object)) | ? [X10] : (p__attribute(X10,X0) & p__attribute(X10,X3) & p__d__instance(X10,c__Object)) | ? [X11] : (p__attribute(X11,X3) & p__attribute(X11,X0) & p__d__instance(X11,c__Object)) | ? [X12] : (p__attribute(X12,X0) & p__attribute(X12,X2) & p__d__instance(X12,c__Object)) | ? [X13] : (p__attribute(X13,X2) & p__attribute(X13,X0) & p__d__instance(X13,c__Object)) | ? [X14] : (p__attribute(X14,X0) & p__attribute(X14,X1) & p__d__instance(X14,c__Object)) | ? [X15] : (p__attribute(X15,X1) & p__attribute(X15,X0) & p__d__instance(X15,c__Object)))),
+  inference(ennf_transformation,[],[f7435])).
+
+fof(f13817,plain,(
+  ! [X0,X1] : ((p__d__instance(X0,c__Relation) & p__d__instance(X1,c__Relation)) | ~p__subrelation(X0,X1))),
+  inference(ennf_transformation,[],[f9651])).
+
+fof(f13884,plain,(
+  ! [X0,X1] : ((p__d__instance(X0,c__Object) & p__d__instance(X1,c__Attribute)) | ~p__attribute(X0,X1))),
+  inference(ennf_transformation,[],[f9718])).
+
+fof(f14391,plain,(
+  ! [X1,X0] : (? [X15] : (p__attribute(X15,X1) & p__attribute(X15,X0) & p__d__instance(X15,c__Object)) | ~sP0(X1,X0))),
+  introduced(predicate_definition_introduction,[new_symbols(naming,[sP0])])).
+
+fof(f14392,plain,(
+  ! [X0,X1] : (? [X14] : (p__attribute(X14,X0) & p__attribute(X14,X1) & p__d__instance(X14,c__Object)) | ~sP1(X0,X1))),
+  introduced(predicate_definition_introduction,[new_symbols(naming,[sP1])])).
+
+fof(f14393,plain,(
+  ! [X2,X0] : (? [X13] : (p__attribute(X13,X2) & p__attribute(X13,X0) & p__d__instance(X13,c__Object)) | ~sP2(X2,X0))),
+  introduced(predicate_definition_introduction,[new_symbols(naming,[sP2])])).
+
+fof(f14394,plain,(
+  ! [X0,X2] : (? [X12] : (p__attribute(X12,X0) & p__attribute(X12,X2) & p__d__instance(X12,c__Object)) | ~sP3(X0,X2))),
+  introduced(predicate_definition_introduction,[new_symbols(naming,[sP3])])).
+
+fof(f14395,plain,(
+  ! [X3,X0] : (? [X11] : (p__attribute(X11,X3) & p__attribute(X11,X0) & p__d__instance(X11,c__Object)) | ~sP4(X3,X0))),
+  introduced(predicate_definition_introduction,[new_symbols(naming,[sP4])])).
+
+fof(f14396,plain,(
+  ! [X0,X3] : (? [X10] : (p__attribute(X10,X0) & p__attribute(X10,X3) & p__d__instance(X10,c__Object)) | ~sP5(X0,X3))),
+  introduced(predicate_definition_introduction,[new_symbols(naming,[sP5])])).
+
+fof(f14397,plain,(
+  ! [X2,X1] : (? [X9] : (p__attribute(X9,X2) & p__attribute(X9,X1) & p__d__instance(X9,c__Object)) | ~sP6(X2,X1))),
+  introduced(predicate_definition_introduction,[new_symbols(naming,[sP6])])).
+
+fof(f14398,plain,(
+  ! [X1,X2] : (? [X8] : (p__attribute(X8,X1) & p__attribute(X8,X2) & p__d__instance(X8,c__Object)) | ~sP7(X1,X2))),
+  introduced(predicate_definition_introduction,[new_symbols(naming,[sP7])])).
+
+fof(f14399,plain,(
+  ! [X3,X1] : (? [X7] : (p__attribute(X7,X3) & p__attribute(X7,X1) & p__d__instance(X7,c__Object)) | ~sP8(X3,X1))),
+  introduced(predicate_definition_introduction,[new_symbols(naming,[sP8])])).
+
+fof(f14400,plain,(
+  ! [X1,X3] : (? [X6] : (p__attribute(X6,X1) & p__attribute(X6,X3) & p__d__instance(X6,c__Object)) | ~sP9(X1,X3))),
+  introduced(predicate_definition_introduction,[new_symbols(naming,[sP9])])).
+
+fof(f14401,plain,(
+  ! [X3,X2] : (? [X5] : (p__attribute(X5,X3) & p__attribute(X5,X2) & p__d__instance(X5,c__Object)) | ~sP10(X3,X2))),
+  introduced(predicate_definition_introduction,[new_symbols(naming,[sP10])])).
+
+fof(f14402,plain,(
+  ! [X0,X1,X2,X3] : (? [X4] : (p__attribute(X4,X2) & p__attribute(X4,X3) & p__d__instance(X4,c__Object)) | sP10(X3,X2) | sP9(X1,X3) | sP8(X3,X1) | sP7(X1,X2) | sP6(X2,X1) | sP5(X0,X3) | sP4(X3,X0) | sP3(X0,X2) | sP2(X2,X0) | sP1(X0,X1) | sP0(X1,X0))),
+  inference(definition_folding,[],[f10239,f14401,f14400,f14399,f14398,f14397,f14396,f14395,f14394,f14393,f14392,f14391])).
+
+fof(f14403,plain,(
+  ! [X17,X16] : (sP11(X17,X16) <=> ! [X19] : (~p__attribute(X19,X17) | ~p__attribute(X19,X16) | ~p__d__instance(X19,c__Object)))),
+  introduced(predicate_definition_introduction,[new_symbols(naming,[sP11])])).
+
+fof(f14459,plain,(
+  ! [X3,X2] : (? [X5] : (p__attribute(X5,X3) & p__attribute(X5,X2) & p__d__instance(X5,c__Object)) | ~sP10(X3,X2))),
+  inference(nnf_transformation,[],[f14401])).
+
+fof(f14460,plain,(
+  ! [X0,X1] : (? [X2] : (p__attribute(X2,X0) & p__attribute(X2,X1) & p__d__instance(X2,c__Object)) | ~sP10(X0,X1))),
+  inference(rectify,[],[f14459])).
+
+fof(f14461,plain,(
+  ! [X0,X1] : (? [X2] : (p__attribute(X2,X0) & p__attribute(X2,X1) & p__d__instance(X2,c__Object)) => (p__attribute(sK47(X0,X1),X0) & p__attribute(sK47(X0,X1),X1) & p__d__instance(sK47(X0,X1),c__Object)))),
+  introduced(choice_axiom,[])).
+
+fof(f14462,plain,(
+  ! [X0,X1] : ((p__attribute(sK47(X0,X1),X0) & p__attribute(sK47(X0,X1),X1) & p__d__instance(sK47(X0,X1),c__Object)) | ~sP10(X0,X1))),
+  inference(skolemisation,[status(esa),new_symbols(skolem,[sK47])],[f14460,f14461])).
+
+fof(f14463,plain,(
+  ! [X1,X3] : (? [X6] : (p__attribute(X6,X1) & p__attribute(X6,X3) & p__d__instance(X6,c__Object)) | ~sP9(X1,X3))),
+  inference(nnf_transformation,[],[f14400])).
+
+fof(f14464,plain,(
+  ! [X0,X1] : (? [X2] : (p__attribute(X2,X0) & p__attribute(X2,X1) & p__d__instance(X2,c__Object)) | ~sP9(X0,X1))),
+  inference(rectify,[],[f14463])).
+
+fof(f14465,plain,(
+  ! [X0,X1] : (? [X2] : (p__attribute(X2,X0) & p__attribute(X2,X1) & p__d__instance(X2,c__Object)) => (p__attribute(sK48(X0,X1),X0) & p__attribute(sK48(X0,X1),X1) & p__d__instance(sK48(X0,X1),c__Object)))),
+  introduced(choice_axiom,[])).
+
+fof(f14466,plain,(
+  ! [X0,X1] : ((p__attribute(sK48(X0,X1),X0) & p__attribute(sK48(X0,X1),X1) & p__d__instance(sK48(X0,X1),c__Object)) | ~sP9(X0,X1))),
+  inference(skolemisation,[status(esa),new_symbols(skolem,[sK48])],[f14464,f14465])).
+
+fof(f14467,plain,(
+  ! [X3,X1] : (? [X7] : (p__attribute(X7,X3) & p__attribute(X7,X1) & p__d__instance(X7,c__Object)) | ~sP8(X3,X1))),
+  inference(nnf_transformation,[],[f14399])).
+
+fof(f14468,plain,(
+  ! [X0,X1] : (? [X2] : (p__attribute(X2,X0) & p__attribute(X2,X1) & p__d__instance(X2,c__Object)) | ~sP8(X0,X1))),
+  inference(rectify,[],[f14467])).
+
+fof(f14469,plain,(
+  ! [X0,X1] : (? [X2] : (p__attribute(X2,X0) & p__attribute(X2,X1) & p__d__instance(X2,c__Object)) => (p__attribute(sK49(X0,X1),X0) & p__attribute(sK49(X0,X1),X1) & p__d__instance(sK49(X0,X1),c__Object)))),
+  introduced(choice_axiom,[])).
+
+fof(f14470,plain,(
+  ! [X0,X1] : ((p__attribute(sK49(X0,X1),X0) & p__attribute(sK49(X0,X1),X1) & p__d__instance(sK49(X0,X1),c__Object)) | ~sP8(X0,X1))),
+  inference(skolemisation,[status(esa),new_symbols(skolem,[sK49])],[f14468,f14469])).
+
+fof(f14471,plain,(
+  ! [X1,X2] : (? [X8] : (p__attribute(X8,X1) & p__attribute(X8,X2) & p__d__instance(X8,c__Object)) | ~sP7(X1,X2))),
+  inference(nnf_transformation,[],[f14398])).
+
+fof(f14472,plain,(
+  ! [X0,X1] : (? [X2] : (p__attribute(X2,X0) & p__attribute(X2,X1) & p__d__instance(X2,c__Object)) | ~sP7(X0,X1))),
+  inference(rectify,[],[f14471])).
+
+fof(f14473,plain,(
+  ! [X0,X1] : (? [X2] : (p__attribute(X2,X0) & p__attribute(X2,X1) & p__d__instance(X2,c__Object)) => (p__attribute(sK50(X0,X1),X0) & p__attribute(sK50(X0,X1),X1) & p__d__instance(sK50(X0,X1),c__Object)))),
+  introduced(choice_axiom,[])).
+
+fof(f14474,plain,(
+  ! [X0,X1] : ((p__attribute(sK50(X0,X1),X0) & p__attribute(sK50(X0,X1),X1) & p__d__instance(sK50(X0,X1),c__Object)) | ~sP7(X0,X1))),
+  inference(skolemisation,[status(esa),new_symbols(skolem,[sK50])],[f14472,f14473])).
+
+fof(f14475,plain,(
+  ! [X2,X1] : (? [X9] : (p__attribute(X9,X2) & p__attribute(X9,X1) & p__d__instance(X9,c__Object)) | ~sP6(X2,X1))),
+  inference(nnf_transformation,[],[f14397])).
+
+fof(f14476,plain,(
+  ! [X0,X1] : (? [X2] : (p__attribute(X2,X0) & p__attribute(X2,X1) & p__d__instance(X2,c__Object)) | ~sP6(X0,X1))),
+  inference(rectify,[],[f14475])).
+
+fof(f14477,plain,(
+  ! [X0,X1] : (? [X2] : (p__attribute(X2,X0) & p__attribute(X2,X1) & p__d__instance(X2,c__Object)) => (p__attribute(sK51(X0,X1),X0) & p__attribute(sK51(X0,X1),X1) & p__d__instance(sK51(X0,X1),c__Object)))),
+  introduced(choice_axiom,[])).
+
+fof(f14478,plain,(
+  ! [X0,X1] : ((p__attribute(sK51(X0,X1),X0) & p__attribute(sK51(X0,X1),X1) & p__d__instance(sK51(X0,X1),c__Object)) | ~sP6(X0,X1))),
+  inference(skolemisation,[status(esa),new_symbols(skolem,[sK51])],[f14476,f14477])).
+
+fof(f14479,plain,(
+  ! [X0,X3] : (? [X10] : (p__attribute(X10,X0) & p__attribute(X10,X3) & p__d__instance(X10,c__Object)) | ~sP5(X0,X3))),
+  inference(nnf_transformation,[],[f14396])).
+
+fof(f14480,plain,(
+  ! [X0,X1] : (? [X2] : (p__attribute(X2,X0) & p__attribute(X2,X1) & p__d__instance(X2,c__Object)) | ~sP5(X0,X1))),
+  inference(rectify,[],[f14479])).
+
+fof(f14481,plain,(
+  ! [X0,X1] : (? [X2] : (p__attribute(X2,X0) & p__attribute(X2,X1) & p__d__instance(X2,c__Object)) => (p__attribute(sK52(X0,X1),X0) & p__attribute(sK52(X0,X1),X1) & p__d__instance(sK52(X0,X1),c__Object)))),
+  introduced(choice_axiom,[])).
+
+fof(f14482,plain,(
+  ! [X0,X1] : ((p__attribute(sK52(X0,X1),X0) & p__attribute(sK52(X0,X1),X1) & p__d__instance(sK52(X0,X1),c__Object)) | ~sP5(X0,X1))),
+  inference(skolemisation,[status(esa),new_symbols(skolem,[sK52])],[f14480,f14481])).
+
+fof(f14483,plain,(
+  ! [X3,X0] : (? [X11] : (p__attribute(X11,X3) & p__attribute(X11,X0) & p__d__instance(X11,c__Object)) | ~sP4(X3,X0))),
+  inference(nnf_transformation,[],[f14395])).
+
+fof(f14484,plain,(
+  ! [X0,X1] : (? [X2] : (p__attribute(X2,X0) & p__attribute(X2,X1) & p__d__instance(X2,c__Object)) | ~sP4(X0,X1))),
+  inference(rectify,[],[f14483])).
+
+fof(f14485,plain,(
+  ! [X0,X1] : (? [X2] : (p__attribute(X2,X0) & p__attribute(X2,X1) & p__d__instance(X2,c__Object)) => (p__attribute(sK53(X0,X1),X0) & p__attribute(sK53(X0,X1),X1) & p__d__instance(sK53(X0,X1),c__Object)))),
+  introduced(choice_axiom,[])).
+
+fof(f14486,plain,(
+  ! [X0,X1] : ((p__attribute(sK53(X0,X1),X0) & p__attribute(sK53(X0,X1),X1) & p__d__instance(sK53(X0,X1),c__Object)) | ~sP4(X0,X1))),
+  inference(skolemisation,[status(esa),new_symbols(skolem,[sK53])],[f14484,f14485])).
+
+fof(f14487,plain,(
+  ! [X0,X2] : (? [X12] : (p__attribute(X12,X0) & p__attribute(X12,X2) & p__d__instance(X12,c__Object)) | ~sP3(X0,X2))),
+  inference(nnf_transformation,[],[f14394])).
+
+fof(f14488,plain,(
+  ! [X0,X1] : (? [X2] : (p__attribute(X2,X0) & p__attribute(X2,X1) & p__d__instance(X2,c__Object)) | ~sP3(X0,X1))),
+  inference(rectify,[],[f14487])).
+
+fof(f14489,plain,(
+  ! [X0,X1] : (? [X2] : (p__attribute(X2,X0) & p__attribute(X2,X1) & p__d__instance(X2,c__Object)) => (p__attribute(sK54(X0,X1),X0) & p__attribute(sK54(X0,X1),X1) & p__d__instance(sK54(X0,X1),c__Object)))),
+  introduced(choice_axiom,[])).
+
+fof(f14490,plain,(
+  ! [X0,X1] : ((p__attribute(sK54(X0,X1),X0) & p__attribute(sK54(X0,X1),X1) & p__d__instance(sK54(X0,X1),c__Object)) | ~sP3(X0,X1))),
+  inference(skolemisation,[status(esa),new_symbols(skolem,[sK54])],[f14488,f14489])).
+
+fof(f14491,plain,(
+  ! [X2,X0] : (? [X13] : (p__attribute(X13,X2) & p__attribute(X13,X0) & p__d__instance(X13,c__Object)) | ~sP2(X2,X0))),
+  inference(nnf_transformation,[],[f14393])).
+
+fof(f14492,plain,(
+  ! [X0,X1] : (? [X2] : (p__attribute(X2,X0) & p__attribute(X2,X1) & p__d__instance(X2,c__Object)) | ~sP2(X0,X1))),
+  inference(rectify,[],[f14491])).
+
+fof(f14493,plain,(
+  ! [X0,X1] : (? [X2] : (p__attribute(X2,X0) & p__attribute(X2,X1) & p__d__instance(X2,c__Object)) => (p__attribute(sK55(X0,X1),X0) & p__attribute(sK55(X0,X1),X1) & p__d__instance(sK55(X0,X1),c__Object)))),
+  introduced(choice_axiom,[])).
+
+fof(f14494,plain,(
+  ! [X0,X1] : ((p__attribute(sK55(X0,X1),X0) & p__attribute(sK55(X0,X1),X1) & p__d__instance(sK55(X0,X1),c__Object)) | ~sP2(X0,X1))),
+  inference(skolemisation,[status(esa),new_symbols(skolem,[sK55])],[f14492,f14493])).
+
+fof(f14495,plain,(
+  ! [X0,X1] : (? [X14] : (p__attribute(X14,X0) & p__attribute(X14,X1) & p__d__instance(X14,c__Object)) | ~sP1(X0,X1))),
+  inference(nnf_transformation,[],[f14392])).
+
+fof(f14496,plain,(
+  ! [X0,X1] : (? [X2] : (p__attribute(X2,X0) & p__attribute(X2,X1) & p__d__instance(X2,c__Object)) | ~sP1(X0,X1))),
+  inference(rectify,[],[f14495])).
+
+fof(f14497,plain,(
+  ! [X0,X1] : (? [X2] : (p__attribute(X2,X0) & p__attribute(X2,X1) & p__d__instance(X2,c__Object)) => (p__attribute(sK56(X0,X1),X0) & p__attribute(sK56(X0,X1),X1) & p__d__instance(sK56(X0,X1),c__Object)))),
+  introduced(choice_axiom,[])).
+
+fof(f14498,plain,(
+  ! [X0,X1] : ((p__attribute(sK56(X0,X1),X0) & p__attribute(sK56(X0,X1),X1) & p__d__instance(sK56(X0,X1),c__Object)) | ~sP1(X0,X1))),
+  inference(skolemisation,[status(esa),new_symbols(skolem,[sK56])],[f14496,f14497])).
+
+fof(f14499,plain,(
+  ! [X1,X0] : (? [X15] : (p__attribute(X15,X1) & p__attribute(X15,X0) & p__d__instance(X15,c__Object)) | ~sP0(X1,X0))),
+  inference(nnf_transformation,[],[f14391])).
+
+fof(f14500,plain,(
+  ! [X0,X1] : (? [X2] : (p__attribute(X2,X0) & p__attribute(X2,X1) & p__d__instance(X2,c__Object)) | ~sP0(X0,X1))),
+  inference(rectify,[],[f14499])).
+
+fof(f14501,plain,(
+  ! [X0,X1] : (? [X2] : (p__attribute(X2,X0) & p__attribute(X2,X1) & p__d__instance(X2,c__Object)) => (p__attribute(sK57(X0,X1),X0) & p__attribute(sK57(X0,X1),X1) & p__d__instance(sK57(X0,X1),c__Object)))),
+  introduced(choice_axiom,[])).
+
+fof(f14502,plain,(
+  ! [X0,X1] : ((p__attribute(sK57(X0,X1),X0) & p__attribute(sK57(X0,X1),X1) & p__d__instance(sK57(X0,X1),c__Object)) | ~sP0(X0,X1))),
+  inference(skolemisation,[status(esa),new_symbols(skolem,[sK57])],[f14500,f14501])).
+
+fof(f14503,plain,(
+  ! [X2,X3] : (? [X4] : (p__attribute(X4,X2) & p__attribute(X4,X3) & p__d__instance(X4,c__Object)) => (p__attribute(sK58(X2,X3),X2) & p__attribute(sK58(X2,X3),X3) & p__d__instance(sK58(X2,X3),c__Object)))),
+  introduced(choice_axiom,[])).
+
+fof(f14504,plain,(
+  ! [X0,X1,X2,X3] : ((p__attribute(sK58(X2,X3),X2) & p__attribute(sK58(X2,X3),X3) & p__d__instance(sK58(X2,X3),c__Object)) | sP10(X3,X2) | sP9(X1,X3) | sP8(X3,X1) | sP7(X1,X2) | sP6(X2,X1) | sP5(X0,X3) | sP4(X3,X0) | sP3(X0,X2) | sP2(X2,X0) | sP1(X0,X1) | sP0(X1,X0))),
+  inference(skolemisation,[status(esa),new_symbols(skolem,[sK58])],[f14402,f14503])).
+
+fof(f14505,plain,(
+  ! [X0,X1] : ((p__d__disjoint(X0,X1) | ? [X2] : (p__d__instance(X2,X1) & p__d__instance(X2,X0))) & (! [X2] : (~p__d__instance(X2,X1) | ~p__d__instance(X2,X0)) | ~p__d__disjoint(X0,X1)))),
+  inference(nnf_transformation,[],[f7440])).
+
+fof(f14506,plain,(
+  ! [X0,X1] : ((p__d__disjoint(X0,X1) | ? [X2] : (p__d__instance(X2,X1) & p__d__instance(X2,X0))) & (! [X3] : (~p__d__instance(X3,X1) | ~p__d__instance(X3,X0)) | ~p__d__disjoint(X0,X1)))),
+  inference(rectify,[],[f14505])).
+
+fof(f14507,plain,(
+  ! [X0,X1] : (? [X2] : (p__d__instance(X2,X1) & p__d__instance(X2,X0)) => (p__d__instance(sK59(X0,X1),X1) & p__d__instance(sK59(X0,X1),X0)))),
+  introduced(choice_axiom,[])).
+
+fof(f14508,plain,(
+  ! [X0,X1] : ((p__d__disjoint(X0,X1) | (p__d__instance(sK59(X0,X1),X1) & p__d__instance(sK59(X0,X1),X0))) & (! [X3] : (~p__d__instance(X3,X1) | ~p__d__instance(X3,X0)) | ~p__d__disjoint(X0,X1)))),
+  inference(skolemisation,[status(esa),new_symbols(skolem,[sK59])],[f14506,f14507])).
+
+fof(f14519,plain,(
+  ! [X0,X1,X2,X3,X4,X5,X6] : ((p__d__disjointDecomposition7(X0,X1,X2,X3,X4,X5,X6) | (~p__d__disjoint(X5,X6) | ~p__d__disjoint(X4,X6) | ~p__d__disjoint(X4,X5) | ~p__d__disjoint(X3,X6) | ~p__d__disjoint(X3,X5) | ~p__d__disjoint(X3,X4) | ~p__d__disjoint(X2,X6) | ~p__d__disjoint(X2,X5) | ~p__d__disjoint(X2,X4) | ~p__d__disjoint(X2,X3) | ~p__d__disjoint(X1,X6) | ~p__d__disjoint(X1,X5) | ~p__d__disjoint(X1,X4) | ~p__d__disjoint(X1,X3) | ~p__d__disjoint(X1,X2))) & ((p__d__disjoint(X5,X6) & p__d__disjoint(X4,X6) & p__d__disjoint(X4,X5) & p__d__disjoint(X3,X6) & p__d__disjoint(X3,X5) & p__d__disjoint(X3,X4) & p__d__disjoint(X2,X6) & p__d__disjoint(X2,X5) & p__d__disjoint(X2,X4) & p__d__disjoint(X2,X3) & p__d__disjoint(X1,X6) & p__d__disjoint(X1,X5) & p__d__disjoint(X1,X4) & p__d__disjoint(X1,X3) & p__d__disjoint(X1,X2)) | ~p__d__disjointDecomposition7(X0,X1,X2,X3,X4,X5,X6))) & ! [X7,X8,X9,X10,X11,X12] : ((p__d__disjointDecomposition6(X7,X8,X9,X10,X11,X12) | (~p__d__disjoint(X11,X12) | ~p__d__disjoint(X10,X12) | ~p__d__disjoint(X10,X11) | ~p__d__disjoint(X9,X12) | ~p__d__disjoint(X9,X11) | ~p__d__disjoint(X9,X10) | ~p__d__disjoint(X8,X12) | ~p__d__disjoint(X8,X11) | ~p__d__disjoint(X8,X10) | ~p__d__disjoint(X8,X9))) & ((p__d__disjoint(X11,X12) & p__d__disjoint(X10,X12) & p__d__disjoint(X10,X11) & p__d__disjoint(X9,X12) & p__d__disjoint(X9,X11) & p__d__disjoint(X9,X10) & p__d__disjoint(X8,X12) & p__d__disjoint(X8,X11) & p__d__disjoint(X8,X10) & p__d__disjoint(X8,X9)) | ~p__d__disjointDecomposition6(X7,X8,X9,X10,X11,X12))) & ! [X13,X14,X15,X16,X17] : ((p__d__disjointDecomposition5(X13,X14,X15,X16,X17) | (~p__d__disjoint(X16,X17) | ~p__d__disjoint(X15,X17) | ~p__d__disjoint(X15,X16) | ~p__d__disjoint(X14,X17) | ~p__d__disjoint(X14,X16) | ~p__d__disjoint(X14,X15))) & ((p__d__disjoint(X16,X17) & p__d__disjoint(X15,X17) & p__d__disjoint(X15,X16) & p__d__disjoint(X14,X17) & p__d__disjoint(X14,X16) & p__d__disjoint(X14,X15)) | ~p__d__disjointDecomposition5(X13,X14,X15,X16,X17))) & ! [X18,X19,X20,X21] : ((p__d__disjointDecomposition4(X18,X19,X20,X21) | (~p__d__disjoint(X20,X21) | ~p__d__disjoint(X19,X21) | ~p__d__disjoint(X19,X20))) & ((p__d__disjoint(X20,X21) & p__d__disjoint(X19,X21) & p__d__disjoint(X19,X20)) | ~p__d__disjointDecomposition4(X18,X19,X20,X21))) & ! [X22,X23,X24] : ((p__d__disjointDecomposition3(X22,X23,X24) | ~p__d__disjoint(X23,X24)) & (p__d__disjoint(X23,X24) | ~p__d__disjointDecomposition3(X22,X23,X24)))),
+  inference(nnf_transformation,[],[f7443])).
+
+fof(f14520,plain,(
+  ! [X0,X1,X2,X3,X4,X5,X6] : ((p__d__disjointDecomposition7(X0,X1,X2,X3,X4,X5,X6) | ~p__d__disjoint(X5,X6) | ~p__d__disjoint(X4,X6) | ~p__d__disjoint(X4,X5) | ~p__d__disjoint(X3,X6) | ~p__d__disjoint(X3,X5) | ~p__d__disjoint(X3,X4) | ~p__d__disjoint(X2,X6) | ~p__d__disjoint(X2,X5) | ~p__d__disjoint(X2,X4) | ~p__d__disjoint(X2,X3) | ~p__d__disjoint(X1,X6) | ~p__d__disjoint(X1,X5) | ~p__d__disjoint(X1,X4) | ~p__d__disjoint(X1,X3) | ~p__d__disjoint(X1,X2)) & ((p__d__disjoint(X5,X6) & p__d__disjoint(X4,X6) & p__d__disjoint(X4,X5) & p__d__disjoint(X3,X6) & p__d__disjoint(X3,X5) & p__d__disjoint(X3,X4) & p__d__disjoint(X2,X6) & p__d__disjoint(X2,X5) & p__d__disjoint(X2,X4) & p__d__disjoint(X2,X3) & p__d__disjoint(X1,X6) & p__d__disjoint(X1,X5) & p__d__disjoint(X1,X4) & p__d__disjoint(X1,X3) & p__d__disjoint(X1,X2)) | ~p__d__disjointDecomposition7(X0,X1,X2,X3,X4,X5,X6))) & ! [X7,X8,X9,X10,X11,X12] : ((p__d__disjointDecomposition6(X7,X8,X9,X10,X11,X12) | ~p__d__disjoint(X11,X12) | ~p__d__disjoint(X10,X12) | ~p__d__disjoint(X10,X11) | ~p__d__disjoint(X9,X12) | ~p__d__disjoint(X9,X11) | ~p__d__disjoint(X9,X10) | ~p__d__disjoint(X8,X12) | ~p__d__disjoint(X8,X11) | ~p__d__disjoint(X8,X10) | ~p__d__disjoint(X8,X9)) & ((p__d__disjoint(X11,X12) & p__d__disjoint(X10,X12) & p__d__disjoint(X10,X11) & p__d__disjoint(X9,X12) & p__d__disjoint(X9,X11) & p__d__disjoint(X9,X10) & p__d__disjoint(X8,X12) & p__d__disjoint(X8,X11) & p__d__disjoint(X8,X10) & p__d__disjoint(X8,X9)) | ~p__d__disjointDecomposition6(X7,X8,X9,X10,X11,X12))) & ! [X13,X14,X15,X16,X17] : ((p__d__disjointDecomposition5(X13,X14,X15,X16,X17) | ~p__d__disjoint(X16,X17) | ~p__d__disjoint(X15,X17) | ~p__d__disjoint(X15,X16) | ~p__d__disjoint(X14,X17) | ~p__d__disjoint(X14,X16) | ~p__d__disjoint(X14,X15)) & ((p__d__disjoint(X16,X17) & p__d__disjoint(X15,X17) & p__d__disjoint(X15,X16) & p__d__disjoint(X14,X17) & p__d__disjoint(X14,X16) & p__d__disjoint(X14,X15)) | ~p__d__disjointDecomposition5(X13,X14,X15,X16,X17))) & ! [X18,X19,X20,X21] : ((p__d__disjointDecomposition4(X18,X19,X20,X21) | ~p__d__disjoint(X20,X21) | ~p__d__disjoint(X19,X21) | ~p__d__disjoint(X19,X20)) & ((p__d__disjoint(X20,X21) & p__d__disjoint(X19,X21) & p__d__disjoint(X19,X20)) | ~p__d__disjointDecomposition4(X18,X19,X20,X21))) & ! [X22,X23,X24] : ((p__d__disjointDecomposition3(X22,X23,X24) | ~p__d__disjoint(X23,X24)) & (p__d__disjoint(X23,X24) | ~p__d__disjointDecomposition3(X22,X23,X24)))),
+  inference(flattening,[],[f14519])).
+
+fof(f14577,plain,(
+  ! [X17,X16] : ((sP11(X17,X16) | ? [X19] : (p__attribute(X19,X17) & p__attribute(X19,X16) & p__d__instance(X19,c__Object))) & (! [X19] : (~p__attribute(X19,X17) | ~p__attribute(X19,X16) | ~p__d__instance(X19,c__Object)) | ~sP11(X17,X16)))),
+  inference(nnf_transformation,[],[f14403])).
+
+fof(f14578,plain,(
+  ! [X0,X1] : ((sP11(X0,X1) | ? [X2] : (p__attribute(X2,X0) & p__attribute(X2,X1) & p__d__instance(X2,c__Object))) & (! [X3] : (~p__attribute(X3,X0) | ~p__attribute(X3,X1) | ~p__d__instance(X3,c__Object)) | ~sP11(X0,X1)))),
+  inference(rectify,[],[f14577])).
+
+fof(f14579,plain,(
+  ! [X0,X1] : (? [X2] : (p__attribute(X2,X0) & p__attribute(X2,X1) & p__d__instance(X2,c__Object)) => (p__attribute(sK78(X0,X1),X0) & p__attribute(sK78(X0,X1),X1) & p__d__instance(sK78(X0,X1),c__Object)))),
+  introduced(choice_axiom,[])).
+
+fof(f14580,plain,(
+  ! [X0,X1] : ((sP11(X0,X1) | (p__attribute(sK78(X0,X1),X0) & p__attribute(sK78(X0,X1),X1) & p__d__instance(sK78(X0,X1),c__Object))) & (! [X3] : (~p__attribute(X3,X0) | ~p__attribute(X3,X1) | ~p__d__instance(X3,c__Object)) | ~sP11(X0,X1)))),
+  inference(skolemisation,[status(esa),new_symbols(skolem,[sK78])],[f14578,f14579])).
+
+fof(f17157,plain,(
+  ( ! [X0,X1] : (p__attribute(sK47(X0,X1),X1) | ~sP10(X0,X1)) )),
+  inference(cnf_transformation,[],[f14462])).
+
+fof(f17160,plain,(
+  ( ! [X0,X1] : (p__attribute(sK48(X0,X1),X1) | ~sP9(X0,X1)) )),
+  inference(cnf_transformation,[],[f14466])).
+
+fof(f17161,plain,(
+  ( ! [X0,X1] : (p__attribute(sK48(X0,X1),X0) | ~sP9(X0,X1)) )),
+  inference(cnf_transformation,[],[f14466])).
+
+fof(f17163,plain,(
+  ( ! [X0,X1] : (p__attribute(sK49(X0,X1),X1) | ~sP8(X0,X1)) )),
+  inference(cnf_transformation,[],[f14470])).
+
+fof(f17164,plain,(
+  ( ! [X0,X1] : (p__attribute(sK49(X0,X1),X0) | ~sP8(X0,X1)) )),
+  inference(cnf_transformation,[],[f14470])).
+
+fof(f17166,plain,(
+  ( ! [X0,X1] : (p__attribute(sK50(X0,X1),X1) | ~sP7(X0,X1)) )),
+  inference(cnf_transformation,[],[f14474])).
+
+fof(f17170,plain,(
+  ( ! [X0,X1] : (p__attribute(sK51(X0,X1),X0) | ~sP6(X0,X1)) )),
+  inference(cnf_transformation,[],[f14478])).
+
+fof(f17172,plain,(
+  ( ! [X0,X1] : (p__attribute(sK52(X0,X1),X1) | ~sP5(X0,X1)) )),
+  inference(cnf_transformation,[],[f14482])).
+
+fof(f17173,plain,(
+  ( ! [X0,X1] : (p__attribute(sK52(X0,X1),X0) | ~sP5(X0,X1)) )),
+  inference(cnf_transformation,[],[f14482])).
+
+fof(f17175,plain,(
+  ( ! [X0,X1] : (p__attribute(sK53(X0,X1),X1) | ~sP4(X0,X1)) )),
+  inference(cnf_transformation,[],[f14486])).
+
+fof(f17176,plain,(
+  ( ! [X0,X1] : (p__attribute(sK53(X0,X1),X0) | ~sP4(X0,X1)) )),
+  inference(cnf_transformation,[],[f14486])).
+
+fof(f17178,plain,(
+  ( ! [X0,X1] : (p__attribute(sK54(X0,X1),X1) | ~sP3(X0,X1)) )),
+  inference(cnf_transformation,[],[f14490])).
+
+fof(f17182,plain,(
+  ( ! [X0,X1] : (p__attribute(sK55(X0,X1),X0) | ~sP2(X0,X1)) )),
+  inference(cnf_transformation,[],[f14494])).
+
+fof(f17184,plain,(
+  ( ! [X0,X1] : (p__attribute(sK56(X0,X1),X1) | ~sP1(X0,X1)) )),
+  inference(cnf_transformation,[],[f14498])).
+
+fof(f17187,plain,(
+  ( ! [X0,X1] : (p__attribute(sK57(X0,X1),X1) | ~sP0(X0,X1)) )),
+  inference(cnf_transformation,[],[f14502])).
+
+fof(f17188,plain,(
+  ( ! [X0,X1] : (p__attribute(sK57(X0,X1),X0) | ~sP0(X0,X1)) )),
+  inference(cnf_transformation,[],[f14502])).
+
+fof(f17191,plain,(
+  ( ! [X2,X3,X0,X1] : (p__attribute(sK58(X2,X3),X2) | sP10(X3,X2) | sP9(X1,X3) | sP8(X3,X1) | sP7(X1,X2) | sP6(X2,X1) | sP5(X0,X3) | sP4(X3,X0) | sP3(X0,X2) | sP2(X2,X0) | sP1(X0,X1) | sP0(X1,X0)) )),
+  inference(cnf_transformation,[],[f14504])).
+
+fof(f17196,plain,(
+  ( ! [X3,X0,X1] : (~p__d__instance(X3,X1) | ~p__d__instance(X3,X0) | ~p__d__disjoint(X0,X1)) )),
+  inference(cnf_transformation,[],[f14508])).
+
+fof(f17262,plain,(
+  ( ! [X10,X11,X8,X9,X7,X12] : (p__d__disjoint(X9,X11) | ~p__d__disjointDecomposition6(X7,X8,X9,X10,X11,X12)) )),
+  inference(cnf_transformation,[],[f14520])).
+
+fof(f17263,plain,(
+  ( ! [X10,X11,X8,X9,X7,X12] : (p__d__disjoint(X9,X12) | ~p__d__disjointDecomposition6(X7,X8,X9,X10,X11,X12)) )),
+  inference(cnf_transformation,[],[f14520])).
+
+fof(f17285,plain,(
+  p__subrelation(c__immediateInstance,c__instance)),
+  inference(cnf_transformation,[],[f12])).
+
+fof(f17404,plain,(
+  ( ! [X3,X0,X1] : (~p__attribute(X3,X0) | ~p__attribute(X3,X1) | ~p__d__instance(X3,c__Object) | ~sP11(X0,X1)) )),
+  inference(cnf_transformation,[],[f14580])).
+
+fof(f17406,plain,(
+  ( ! [X0,X1] : (sP11(X0,X1) | p__attribute(sK78(X0,X1),X1)) )),
+  inference(cnf_transformation,[],[f14580])).
+
+fof(f17645,plain,(
+  p__d__disjointDecomposition6(c__Abstract,c__Quantity,c__Attribute,c__SetOrClass,c__Relation,c__Proposition)),
+  inference(cnf_transformation,[],[f242])).
+
+fof(f24992,plain,(
+  p__d__instance(c__SubstringFn,c__TernaryFunction)),
+  inference(cnf_transformation,[],[f5660])).
+
+fof(f25419,plain,(
+  p__d__instance(c__AmericansWithDisabilitiesAct,c__Proposition)),
+  inference(cnf_transformation,[],[f5969])).
+
+fof(f26905,plain,(
+  ( ! [X0,X1] : (p__d__instance(X0,c__Relation) | ~p__subrelation(X0,X1)) )),
+  inference(cnf_transformation,[],[f13817])).
+
+fof(f27032,plain,(
+  ( ! [X0,X1] : (p__d__instance(X1,c__Attribute) | ~p__attribute(X0,X1)) )),
+  inference(cnf_transformation,[],[f13884])).
+
+fof(f27033,plain,(
+  ( ! [X0,X1] : (p__d__instance(X0,c__Object) | ~p__attribute(X0,X1)) )),
+  inference(cnf_transformation,[],[f13884])).
+
+tcf(c_50,plain,![X0:$i,X1:$i]:  
+    (~sP10(X0,X1)|p__attribute(sK47(X0,X1),X1)),
+    inference(cnf_transformation,[],[f17157])).
+
+tcf(c_52,plain,![X0:$i,X1:$i]:  
+    (~sP9(X0,X1)|p__attribute(sK48(X0,X1),X0)),
+    inference(cnf_transformation,[],[f17161])).
+
+tcf(c_53,plain,![X0:$i,X1:$i]:  
+    (~sP9(X0,X1)|p__attribute(sK48(X0,X1),X1)),
+    inference(cnf_transformation,[],[f17160])).
+
+tcf(c_55,plain,![X0:$i,X1:$i]:  
+    (~sP8(X0,X1)|p__attribute(sK49(X0,X1),X0)),
+    inference(cnf_transformation,[],[f17164])).
+
+tcf(c_56,plain,![X0:$i,X1:$i]:  
+    (~sP8(X0,X1)|p__attribute(sK49(X0,X1),X1)),
+    inference(cnf_transformation,[],[f17163])).
+
+tcf(c_59,plain,![X0:$i,X1:$i]:  
+    (~sP7(X0,X1)|p__attribute(sK50(X0,X1),X1)),
+    inference(cnf_transformation,[],[f17166])).
+
+tcf(c_61,plain,![X0:$i,X1:$i]:  
+    (~sP6(X0,X1)|p__attribute(sK51(X0,X1),X0)),
+    inference(cnf_transformation,[],[f17170])).
+
+tcf(c_64,plain,![X0:$i,X1:$i]:  
+    (~sP5(X0,X1)|p__attribute(sK52(X0,X1),X0)),
+    inference(cnf_transformation,[],[f17173])).
+
+tcf(c_65,plain,![X0:$i,X1:$i]:  
+    (~sP5(X0,X1)|p__attribute(sK52(X0,X1),X1)),
+    inference(cnf_transformation,[],[f17172])).
+
+tcf(c_67,plain,![X0:$i,X1:$i]:  
+    (~sP4(X0,X1)|p__attribute(sK53(X0,X1),X0)),
+    inference(cnf_transformation,[],[f17176])).
+
+tcf(c_68,plain,![X0:$i,X1:$i]:  
+    (~sP4(X0,X1)|p__attribute(sK53(X0,X1),X1)),
+    inference(cnf_transformation,[],[f17175])).
+
+tcf(c_71,plain,![X0:$i,X1:$i]:  
+    (~sP3(X0,X1)|p__attribute(sK54(X0,X1),X1)),
+    inference(cnf_transformation,[],[f17178])).
+
+tcf(c_73,plain,![X0:$i,X1:$i]:  
+    (~sP2(X0,X1)|p__attribute(sK55(X0,X1),X0)),
+    inference(cnf_transformation,[],[f17182])).
+
+tcf(c_77,plain,![X0:$i,X1:$i]:  
+    (~sP1(X0,X1)|p__attribute(sK56(X0,X1),X1)),
+    inference(cnf_transformation,[],[f17184])).
+
+tcf(c_79,plain,![X0:$i,X1:$i]:  
+    (~sP0(X0,X1)|p__attribute(sK57(X0,X1),X0)),
+    inference(cnf_transformation,[],[f17188])).
+
+tcf(c_80,plain,![X0:$i,X1:$i]:  
+    (~sP0(X0,X1)|p__attribute(sK57(X0,X1),X1)),
+    inference(cnf_transformation,[],[f17187])).
+
+tcf(c_82,negated_conjecture,![X0:$i,X1:$i,X2:$i,X3:$i]:  
+    (p__attribute(sK58(X0,X1),X0)|sP10(X1,X0)|sP9(X2,X1)|sP8(X1,X2)|sP7(X2,X0)|
+    sP6(X0,X2)|sP5(X3,X1)|sP4(X1,X3)|sP3(X3,X0)|sP2(X0,X3)|sP1(X3,X2)|
+    sP0(X2,X3)),
+    inference(cnf_transformation,[],[f17191])).
+
+tcf(c_91,plain,![X0:$i,X1:$i,X2:$i]:  
+    (~p__d__instance(X0,X1)|~p__d__instance(X0,X2)|~p__d__disjoint(X1,X2)),
+    inference(cnf_transformation,[],[f17196])).
+
+tcf(c_157,plain,![X0:$i,X1:$i,X2:$i,X3:$i,X4:$i,X5:$i]:  
+    (~p__d__disjointDecomposition6(X0,X1,X2,X3,X4,X5)|p__d__disjoint(X2,X5)),
+    inference(cnf_transformation,[],[f17263])).
+
+tcf(c_158,plain,![X0:$i,X1:$i,X2:$i,X3:$i,X4:$i,X5:$i]:  
+    (~p__d__disjointDecomposition6(X0,X1,X2,X3,X4,X5)|p__d__disjoint(X2,X4)),
+    inference(cnf_transformation,[],[f17262])).
+
+tcf(c_178,plain, 
+    (p__subrelation(c__immediateInstance,c__instance)),
+    inference(cnf_transformation,[],[f17285])).
+
+tcf(c_298,plain,![X0:$i,X1:$i]:  
+    (p__attribute(sK78(X0,X1),X1)|sP11(X0,X1)),
+    inference(cnf_transformation,[],[f17406])).
+
+tcf(c_300,plain,![X0:$i,X1:$i,X2:$i]:  
+    (~p__attribute(X0,X1)|~p__attribute(X0,X2)|~sP11(X1,X2)|~p__d__instance(X0,c__Object)),
+    inference(cnf_transformation,[],[f17404])).
+
+tcf(c_538,plain, 
+    (p__d__disjointDecomposition6(c__Abstract,c__Quantity,c__Attribute,c__SetOrClass,c__Relation,c__Proposition)),
+    inference(cnf_transformation,[],[f17645])).
+
+tcf(c_7882,plain, 
+    (p__d__instance(c__SubstringFn,c__TernaryFunction)),
+    inference(cnf_transformation,[],[f24992])).
+
+tcf(c_8296,plain, 
+    (p__d__instance(c__AmericansWithDisabilitiesAct,c__Proposition)),
+    inference(cnf_transformation,[],[f25419])).
+
+tcf(c_9780,plain,![X0:$i,X1:$i]:  
+    (~p__subrelation(X0,X1)|p__d__instance(X0,c__Relation)),
+    inference(cnf_transformation,[],[f26905])).
+
+tcf(c_9908,plain,![X0:$i,X1:$i]:  
+    (~p__attribute(X0,X1)|p__d__instance(X0,c__Object)),
+    inference(cnf_transformation,[],[f27033])).
+
+tcf(c_9909,plain,![X0:$i,X1:$i]:  
+    (~p__attribute(X0,X1)|p__d__instance(X1,c__Attribute)),
+    inference(cnf_transformation,[],[f27032])).
+
+tcf(c_31419,plain,![X0:$i,X1:$i,X2:$i]:  
+    (~sP11(X1,X2)|~p__attribute(X0,X2)|~p__attribute(X0,X1)),
+    inference(global_subsumption_just,[status(thm)],[c_300,c_9908,c_300])).
+
+tcf(c_31420,plain,![X0:$i,X1:$i,X2:$i]:  
+    (~p__attribute(X0,X1)|~p__attribute(X0,X2)|~sP11(X1,X2)),
+    inference(renaming,[status(thm)],[c_31419])).
+
+tcf(c_31430,plain,![X0:$i,X1:$i,X2:$i]:  
+    (~p__attribute(sK48(X0,X1),X2)|~sP9(X0,X1)|~sP11(X0,X2)),
+    inference(superposition,[status(thm)],[c_52,c_31420])).
+
+tcf(c_31431,plain,![X0:$i,X1:$i,X2:$i]:  
+    (~p__attribute(sK48(X0,X1),X2)|~sP9(X0,X1)|~sP11(X1,X2)),
+    inference(superposition,[status(thm)],[c_53,c_31420])).
+
+tcf(c_31432,plain,![X0:$i,X1:$i,X2:$i]:  
+    (~p__attribute(sK49(X0,X1),X2)|~sP8(X0,X1)|~sP11(X0,X2)),
+    inference(superposition,[status(thm)],[c_55,c_31420])).
+
+tcf(c_31433,plain,![X0:$i,X1:$i,X2:$i]:  
+    (~p__attribute(sK49(X0,X1),X2)|~sP8(X0,X1)|~sP11(X1,X2)),
+    inference(superposition,[status(thm)],[c_56,c_31420])).
+
+tcf(c_31438,plain,![X0:$i,X1:$i,X2:$i]:  
+    (~p__attribute(sK52(X0,X1),X2)|~sP5(X0,X1)|~sP11(X0,X2)),
+    inference(superposition,[status(thm)],[c_64,c_31420])).
+
+tcf(c_31439,plain,![X0:$i,X1:$i,X2:$i]:  
+    (~p__attribute(sK52(X0,X1),X2)|~sP5(X0,X1)|~sP11(X1,X2)),
+    inference(superposition,[status(thm)],[c_65,c_31420])).
+
+tcf(c_31440,plain,![X0:$i,X1:$i,X2:$i]:  
+    (~p__attribute(sK53(X0,X1),X2)|~sP4(X0,X1)|~sP11(X0,X2)),
+    inference(superposition,[status(thm)],[c_67,c_31420])).
+
+tcf(c_31441,plain,![X0:$i,X1:$i,X2:$i]:  
+    (~p__attribute(sK53(X0,X1),X2)|~sP4(X0,X1)|~sP11(X1,X2)),
+    inference(superposition,[status(thm)],[c_68,c_31420])).
+
+tcf(c_31447,plain,![X0:$i,X1:$i,X2:$i]:  
+    (~p__attribute(sK56(X0,X1),X2)|~sP1(X0,X1)|~sP11(X1,X2)),
+    inference(superposition,[status(thm)],[c_77,c_31420])).
+
+tcf(c_31448,plain,![X0:$i,X1:$i,X2:$i]:  
+    (~p__attribute(sK57(X0,X1),X2)|~sP0(X0,X1)|~sP11(X0,X2)),
+    inference(superposition,[status(thm)],[c_79,c_31420])).
+
+tcf(c_31769,plain,![X0:$i,X1:$i]:  
+    (~sP5(X0,X1)|~sP11(X0,X1)),
+    inference(superposition,[status(thm)],[c_65,c_31438])).
+
+tcf(c_31790,plain,![X0:$i,X1:$i]:  
+    (~sP5(X0,X1)|~sP11(X1,X1)),
+    inference(superposition,[status(thm)],[c_65,c_31439])).
+
+tcf(c_32931,plain,![X0:$i,X1:$i]:  
+    (~sP8(X0,X1)|~sP11(X0,X0)),
+    inference(superposition,[status(thm)],[c_55,c_31432])).
+
+tcf(c_33033,plain,![X0:$i,X1:$i]:  
+    (~sP8(X0,X1)|~sP11(X1,X1)),
+    inference(superposition,[status(thm)],[c_56,c_31433])).
+
+tcf(c_33599,plain,![X0:$i,X1:$i]:  
+    (~sP1(X0,X1)|~sP11(X1,X1)),
+    inference(superposition,[status(thm)],[c_77,c_31447])).
+
+tcf(c_33618,plain,![X0:$i,X1:$i]:  
+    (~sP9(X0,X1)|~sP11(X0,X0)),
+    inference(superposition,[status(thm)],[c_52,c_31430])).
+
+tcf(c_33721,plain,![X0:$i,X1:$i]:  
+    (~sP9(X0,X1)|~sP11(X1,X1)),
+    inference(superposition,[status(thm)],[c_53,c_31431])).
+
+tcf(c_33740,plain,![X0:$i,X1:$i]:  
+    (~sP4(X0,X1)|~sP11(X0,X0)),
+    inference(superposition,[status(thm)],[c_67,c_31440])).
+
+tcf(c_33905,plain,![X0:$i,X1:$i]:  
+    (~sP4(X0,X1)|~sP11(X1,X0)),
+    inference(superposition,[status(thm)],[c_67,c_31441])).
+
+tcf(c_35105,plain,![X0:$i,X1:$i]:  
+    (~sP0(X0,X1)|~sP11(X0,X0)),
+    inference(superposition,[status(thm)],[c_79,c_31448])).
+
+tcf(c_35106,plain,![X0:$i,X1:$i]:  
+    (~sP0(X0,X1)|~sP11(X0,X1)),
+    inference(superposition,[status(thm)],[c_80,c_31448])).
+
+tcf(c_56962,plain, 
+    (p__d__disjoint(c__Attribute,c__Proposition)),
+    inference(superposition,[status(thm)],[c_538,c_157])).
+
+tcf(c_56966,plain, 
+    (p__d__disjoint(c__Attribute,c__Relation)),
+    inference(superposition,[status(thm)],[c_538,c_158])).
+
+tcf(c_57986,plain,![X0:$i,X1:$i]:  
+    (~sP10(X0,X1)|p__d__instance(X1,c__Attribute)),
+    inference(superposition,[status(thm)],[c_50,c_9909])).
+
+tcf(c_57992,plain,![X0:$i,X1:$i]:  
+    (~sP7(X0,X1)|p__d__instance(X1,c__Attribute)),
+    inference(superposition,[status(thm)],[c_59,c_9909])).
+
+tcf(c_57993,plain,![X0:$i,X1:$i]:  
+    (~sP6(X0,X1)|p__d__instance(X0,c__Attribute)),
+    inference(superposition,[status(thm)],[c_61,c_9909])).
+
+tcf(c_58000,plain,![X0:$i,X1:$i]:  
+    (~sP3(X0,X1)|p__d__instance(X1,c__Attribute)),
+    inference(superposition,[status(thm)],[c_71,c_9909])).
+
+tcf(c_58001,plain,![X0:$i,X1:$i]:  
+    (~sP2(X0,X1)|p__d__instance(X0,c__Attribute)),
+    inference(superposition,[status(thm)],[c_73,c_9909])).
+
+tcf(c_58007,plain,![X0:$i,X1:$i,X2:$i,X3:$i]:  
+    (sP10(X0,X1)|sP9(X2,X0)|sP8(X0,X2)|sP7(X2,X1)|sP6(X1,X2)|sP5(X3,X0)|
+    sP4(X0,X3)|sP3(X3,X1)|sP2(X1,X3)|sP1(X3,X2)|sP0(X2,X3)|p__d__instance(X1,c__Attribute)),
+    inference(superposition,[status(thm)],[c_82,c_9909])).
+
+tcf(c_58034,plain,![X0:$i,X1:$i]:  
+    (sP11(X0,X1)|p__d__instance(X1,c__Attribute)),
+    inference(superposition,[status(thm)],[c_298,c_9909])).
+
+tcf(c_194182,plain, 
+    (p__d__instance(c__immediateInstance,c__Relation)),
+    inference(superposition,[status(thm)],[c_178,c_9780])).
+
+tcf(c_235508,plain,![X0:$i,X1:$i,X2:$i,X3:$i]:  
+    (sP9(X2,X0)|sP8(X0,X2)|sP7(X2,X1)|sP6(X1,X2)|sP5(X3,X0)|sP4(X0,X3)|
+    sP3(X3,X1)|sP2(X1,X3)|sP1(X3,X2)|sP0(X2,X3)|p__d__instance(X1,c__Attribute)),
+    inference(global_subsumption_just,
+              [status(thm)],
+              [c_58007,c_57986,c_58007])).
+
+tcf(c_235509,plain,![X0:$i,X1:$i,X2:$i,X3:$i]:  
+    (sP9(X0,X1)|sP8(X1,X0)|sP7(X0,X2)|sP6(X2,X0)|sP5(X3,X1)|sP4(X1,X3)|
+    sP3(X3,X2)|sP2(X2,X3)|sP1(X3,X0)|sP0(X0,X3)|p__d__instance(X2,c__Attribute)),
+    inference(renaming,[status(thm)],[c_235508])).
+
+tcf(c_235522,plain,![X0:$i,X1:$i,X2:$i,X3:$i]:  
+    (sP9(X0,X1)|sP8(X1,X0)|sP5(X2,X1)|sP4(X1,X2)|sP1(X2,X0)|sP0(X0,X2)|
+    p__d__instance(X3,c__Attribute)),
+    inference(forward_subsumption_resolution,
+              [status(thm)],
+              [c_235509,c_58001,c_58000,c_57993,c_57992])).
+
+tcf(c_235552,plain,![X0:$i,X1:$i,X2:$i,X3:$i,X4:$i]:  
+    (~p__d__instance(X0,X1)|~p__d__disjoint(c__Attribute,X1)|sP9(X2,X3)|
+    sP8(X3,X2)|sP5(X4,X3)|sP4(X3,X4)|sP1(X4,X2)|sP0(X2,X4)),
+    inference(superposition,[status(thm)],[c_235522,c_91])).
+
+tcf(c_321621,plain,![X0:$i,X1:$i,X2:$i]:  
+    (~p__d__disjoint(c__Attribute,c__TernaryFunction)|sP9(X0,X1)|sP8(X1,X0)|
+    sP5(X2,X1)|sP4(X1,X2)|sP1(X2,X0)|sP0(X0,X2)),
+    inference(superposition,[status(thm)],[c_7882,c_235552])).
+
+tcf(c_321706,plain,![X0:$i,X1:$i,X2:$i]:  
+    (~p__d__disjoint(c__Attribute,c__Proposition)|sP9(X0,X1)|sP8(X1,X0)|
+    sP5(X2,X1)|sP4(X1,X2)|sP1(X2,X0)|sP0(X0,X2)),
+    inference(superposition,[status(thm)],[c_8296,c_235552])).
+
+tcf(c_324163,plain,![X0:$i,X1:$i,X2:$i]:  
+    (sP9(X0,X1)|sP8(X1,X0)|sP5(X2,X1)|sP4(X1,X2)|sP1(X2,X0)|sP0(X0,X2)),
+    inference(global_subsumption_just,
+              [status(thm)],
+              [c_321621,c_56962,c_321706])).
+
+tcf(c_324264,plain,![X0:$i,X1:$i,X2:$i]:  
+    (~sP11(X0,X0)|sP9(X0,X1)|sP8(X1,X0)|sP5(X2,X1)|sP4(X1,X2)|sP1(X2,X0)),
+    inference(superposition,[status(thm)],[c_324163,c_35105])).
+
+tcf(c_324365,plain,![X0:$i,X1:$i,X2:$i]:  
+    (~sP11(X0,X0)|sP9(X1,X0)|sP8(X0,X1)|sP5(X2,X0)|sP1(X2,X1)|sP0(X1,X2)),
+    inference(superposition,[status(thm)],[c_324163,c_33740])).
+
+tcf(c_324463,plain,![X0:$i,X1:$i,X2:$i]:  
+    (~sP11(X0,X0)|sP9(X1,X0)|sP5(X2,X0)|sP4(X0,X2)|sP1(X2,X1)|sP0(X1,X2)),
+    inference(superposition,[status(thm)],[c_324163,c_32931])).
+
+tcf(c_326460,plain,![X0:$i,X1:$i,X2:$i]:  
+    (~sP11(X0,X0)|sP8(X1,X0)|sP5(X2,X1)|sP4(X1,X2)|sP1(X2,X0)),
+    inference(global_subsumption_just,
+              [status(thm)],
+              [c_324264,c_33618,c_324264])).
+
+tcf(c_326468,plain,![X0:$i,X1:$i,X2:$i]:  
+    (~sP11(X0,X0)|sP5(X1,X2)|sP4(X2,X1)),
+    inference(forward_subsumption_resolution,
+              [status(thm)],
+              [c_326460,c_33599,c_33033])).
+
+tcf(c_326478,plain,![X0:$i,X1:$i,X2:$i]:  
+    (sP5(X0,X1)|sP4(X1,X0)|p__d__instance(X2,c__Attribute)),
+    inference(superposition,[status(thm)],[c_58034,c_326468])).
+
+tcf(c_326759,plain,![X0:$i,X1:$i,X2:$i]:  
+    (sP5(X2,X0)|sP9(X1,X0)|~sP11(X0,X0)|sP1(X2,X1)|sP0(X1,X2)),
+    inference(global_subsumption_just,
+              [status(thm)],
+              [c_324463,c_32931,c_324365])).
+
+tcf(c_326760,plain,![X0:$i,X1:$i,X2:$i]:  
+    (~sP11(X0,X0)|sP9(X1,X0)|sP5(X2,X0)|sP1(X2,X1)|sP0(X1,X2)),
+    inference(renaming,[status(thm)],[c_326759])).
+
+tcf(c_326767,plain,![X0:$i,X1:$i,X2:$i]:  
+    (~sP11(X0,X0)|sP1(X1,X2)|sP0(X2,X1)),
+    inference(forward_subsumption_resolution,
+              [status(thm)],
+              [c_326760,c_31790,c_33721])).
+
+tcf(c_326777,plain,![X0:$i,X1:$i,X2:$i]:  
+    (sP1(X0,X1)|sP0(X1,X0)|p__d__instance(X2,c__Attribute)),
+    inference(superposition,[status(thm)],[c_58034,c_326767])).
+
+tcf(c_333666,plain,![X0:$i,X1:$i,X2:$i]:  
+    (~sP11(X0,X1)|sP5(X0,X1)|p__d__instance(X2,c__Attribute)),
+    inference(superposition,[status(thm)],[c_326478,c_33905])).
+
+tcf(c_334932,plain,![X0:$i,X1:$i,X2:$i]:  
+    (~sP11(X0,X1)|sP1(X1,X0)|p__d__instance(X2,c__Attribute)),
+    inference(superposition,[status(thm)],[c_326777,c_35106])).
+
+tcf(c_374183,plain,![X0:$i,X1:$i,X2:$i]:  
+    (~sP11(X0,X1)|p__d__instance(X2,c__Attribute)),
+    inference(global_subsumption_just,
+              [status(thm)],
+              [c_334932,c_31769,c_333666])).
+
+tcf(c_374190,plain,![X0:$i]:  
+    (p__d__instance(X0,c__Attribute)),
+    inference(backward_subsumption_resolution,
+              [status(thm)],
+              [c_58034,c_374183])).
+
+tcf(c_374319,plain,![X0:$i,X1:$i]:  
+    (~p__d__instance(X0,X1)|~p__d__disjoint(c__Attribute,X1)),
+    inference(superposition,[status(thm)],[c_374190,c_91])).
+
+tcf(c_389208,plain, 
+    (~p__d__disjoint(c__Attribute,c__Relation)),
+    inference(superposition,[status(thm)],[c_194182,c_374319])).
+
+tcf(c_389214,plain, 
+    ($false),
+    inference(forward_subsumption_resolution,
+              [status(thm)],
+              [c_389208,c_56966])).
+
+
+% SZS output end CNFRefutation for 000021.p
+
+------                               Statistics
+
+------ Problem properties
+
+clauses:                                10825
+conjectures:                            3
+epr:                                    7713
+horn:                                   10528
+ground:                                 4638
+unary:                                  4642
+binary:                                 3075
+lits:                                   24232
+lits_eq:                                330
+fd_pure:                                0
+fd_pseudo:                              0
+fd_cond:                                6
+fd_pseudo_cond:                         64
+ac_symbols:                             0
+
+------ General
+
+abstr_ref_over_cycles:                  0
+abstr_ref_under_cycles:                 0
+gc_basic_clause_elim:                   0
+num_of_symbols:                         5292
+num_of_terms:                           187888
+
+parsing_time:                           0.127
+unif_index_cands_time:                  0.023
+unif_index_add_time:                    0.026
+orderings_time:                         0.001
+out_proof_time:                         0.001
+total_time:                             13.285
+
+------ Preprocessing
+
+num_of_splits:                          0
+num_of_fresh_symb:                      10
+num_of_reused_defs:                     0
+num_eq_ax_congr_red:                    2693
+num_of_sem_filtered_clauses:            0
+num_of_subtypes:                        0
+monotx_restored_types:                  0
+sat_num_of_epr_types:                   0
+sat_num_of_non_cyclic_types:            0
+sat_guarded_non_collapsed_types:        0
+num_pure_diseq_elim:                    0
+simp_replaced_by:                       0
+res_preprocessed:                       0
+sup_preprocessed:                       16
+prep_upred:                             0
+prep_unflattend:                        0
+prep_well_definedness:                  0
+smt_new_axioms:                         0
+pred_elim_cands:                        0
+pred_elim:                              0
+pred_elim_cl:                           0
+pred_elim_cycles:                       0
+merged_defs:                            0
+merged_defs_ncl:                        0
+bin_hyper_res:                          0
+prep_cycles:                            0
+
+splitting_time:                         0.
+sem_filter_time:                        0.
+monotx_time:                            0.
+subtype_inf_time:                       0.
+res_prep_time:                          0.
+sup_prep_time:                          0.014
+pred_elim_time:                         0.
+bin_hyper_res_time:                     0.
+prep_time_total:                        0.
+
+------ Propositional Solver
+
+prop_solver_calls:                      221
+prop_fast_solver_calls:                 29675
+smt_solver_calls:                       21
+smt_fast_solver_calls:                  0
+prop_num_of_clauses:                    110453
+prop_preprocess_simplified:             37436
+prop_fo_subsumed:                       1188
+
+prop_solver_time:                       0.348
+prop_fast_solver_time:                  0.043
+prop_unsat_core_time:                   0.
+smt_solver_time:                        0.047
+smt_fast_solver_time:                   0.
+
+------ QBF
+
+qbf_q_res:                              0
+qbf_num_tautologies:                    0
+qbf_prep_cycles:                        0
+
+------ BMC1
+
+bmc1_current_bound:                     -1
+bmc1_last_solved_bound:                 -1
+bmc1_unsat_core_size:                   -1
+bmc1_unsat_core_parents_size:           -1
+bmc1_merge_next_fun:                    0
+
+bmc1_unsat_core_clauses_time:           0.
+
+------ Instantiation
+
+inst_num_of_clauses:                    undef
+inst_num_in_passive:                    undef
+inst_num_in_active:                     0
+inst_num_of_loops:                      0
+inst_num_in_unprocessed:                0
+inst_num_of_learning_restarts:          0
+inst_num_moves_active_passive:          0
+inst_lit_activity:                      0
+inst_lit_activity_moves:                0
+inst_num_tautologies:                   0
+inst_num_prop_implied:                  0
+inst_num_existing_simplified:           0
+inst_num_eq_res_simplified:             0
+inst_num_child_elim:                    0
+inst_num_of_dismatching_blockings:      0
+inst_num_of_non_proper_insts:           0
+inst_num_of_duplicates:                 0
+inst_inst_num_from_inst_to_res:         0
+
+inst_time_sim_new:                      0.
+inst_time_sim_given:                    0.
+inst_time_dismatching_checking:         0.
+inst_time_total:                        0.
+
+------ Resolution
+
+res_num_of_clauses:                     undef
+res_num_in_passive:                     undef
+res_num_in_active:                      0
+res_num_of_loops:                       0
+res_forward_subset_subsumed:            0
+res_backward_subset_subsumed:           0
+res_forward_subsumed:                   0
+res_backward_subsumed:                  0
+res_forward_subsumption_resolution:     0
+res_backward_subsumption_resolution:    0
+res_clause_to_clause_subsumption:       265188
+res_subs_bck_cnt:                       14
+res_orphan_elimination:                 0
+res_tautology_del:                      0
+res_num_eq_res_simplified:              0
+res_num_sel_changes:                    0
+res_moves_from_active_to_pass:          0
+
+res_time_sim_new:                       0.
+res_time_sim_fw_given:                  0.
+res_time_sim_bw_given:                  0.
+res_time_total:                         0.
+
+------ Superposition
+
+sup_num_of_clauses:                     63930
+sup_num_in_active:                      10201
+sup_num_in_passive:                     53729
+sup_num_of_loops:                       10837
+sup_fw_superposition:                   29478
+sup_bw_superposition:                   39600
+sup_eq_factoring:                       6
+sup_eq_resolution:                      9
+sup_immediate_simplified:               0
+sup_given_eliminated:                   0
+comparisons_done:                       7117
+comparisons_avoided:                    0
+comparisons_inc_criteria:               0
+sup_deep_cl_discarded:                  0
+sup_num_of_deepenings:                  0
+sup_num_of_restarts:                    0
+
+sup_time_generating:                    0.262
+sup_time_sim_fw_full:                   0.353
+sup_time_sim_bw_full:                   0.345
+sup_time_sim_fw_immed:                  0.361
+sup_time_sim_bw_immed:                  0.657
+sup_time_prep_sim_fw_input:             0.003
+sup_time_prep_sim_bw_input:             0.005
+sup_time_total:                         12.724
+
+------ Simplifications
+
+sim_repeated:                           10107
+sim_fw_subset_subsumed:                 258
+sim_bw_subset_subsumed:                 4082
+sim_fw_subsumed:                        232
+sim_bw_subsumed:                        350
+sim_fw_subsumption_res:                 929
+sim_bw_subsumption_res:                 57
+sim_fw_unit_subs:                       58
+sim_bw_unit_subs:                       71
+sim_tautology_del:                      278
+sim_eq_tautology_del:                   57
+sim_eq_res_simp:                        0
+sim_fw_demodulated:                     0
+sim_bw_demodulated:                     0
+sim_encompassment_demod:                0
+sim_demod_cache_hit_pos:                0
+sim_demod_cache_hit_neg:                13311
+sim_demod_cache_miss:                   3683
+sim_light_normalised:                   14
+sim_ac_normalised:                      0
+sim_joinable_taut:                      0
+sim_joinable_simp:                      0
+sim_fw_ac_demod:                        0
+sim_bw_ac_demod:                        0
+sim_smt_subsumption:                    0
+sim_smt_simplified:                     0
+sim_ground_joinable:                    0
+sim_bw_ground_joinable:                 0
+sim_connectedness:                      0
+
+sim_time_fw_subset_subs:                0.044
+sim_time_bw_subset_subs:                0.021
+sim_time_fw_subs:                       0.066
+sim_time_bw_subs:                       0.257
+sim_time_fw_subs_res:                   0.191
+sim_time_bw_subs_res:                   0.
+sim_time_fw_unit_subs:                  0.327
+sim_time_bw_unit_subs:                  0.008
+sim_time_tautology_del:                 0.012
+sim_time_eq_tautology_del:              0.002
+sim_time_eq_res_simp:                   0.003
+sim_time_fw_demod:                      0.01
+sim_time_bw_demod:                      0.001
+sim_time_light_norm:                    0.026
+sim_time_joinable:                      0.
+sim_time_ac_norm:                       0.002
+sim_time_fw_ac_demod:                   0.
+sim_time_bw_ac_demod:                   0.
+sim_time_smt_subs:                      0.
+sim_time_fw_gjoin:                      0.002
+sim_time_fw_connected:                  0.
+

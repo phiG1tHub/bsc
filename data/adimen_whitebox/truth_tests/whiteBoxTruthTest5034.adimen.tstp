@@ -1,0 +1,30 @@
+fof( whiteBoxTruthTest5034, conjecture,
+	(?[ALLOY]: 
+		(
+			(![METAL1,METAL2]: 
+				(
+					(
+						~ (
+							p__d__instance(METAL1,c__Metal)
+						)
+					 |
+						~ (
+							p__d__instance(METAL2,c__Metal)
+						)
+					 |
+						( METAL1 = METAL2 )
+					 |
+						~ (
+							p__part(METAL1,ALLOY)
+						)
+					 |
+						~ (
+							p__part(METAL2,ALLOY)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest4203, conjecture,
+	(?[TAPE]: 
+		(
+			~ (
+				p__d__instance(TAPE,c__Tape)
+			)
+		)
+	)
+).
+

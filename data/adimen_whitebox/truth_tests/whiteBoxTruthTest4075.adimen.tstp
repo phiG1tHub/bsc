@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest4075, conjecture,
+	(?[WHEEL]: 
+		(
+			p__d__instance(WHEEL,c__Wheel)
+		)
+	)
+).
+

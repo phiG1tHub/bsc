@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest2152, conjecture,
+	(?[T1,T]: 
+		(
+			~ (
+				p__starts(f__WhenFn1(T1),f__WhenFn1(T))
+			)
+		)
+	)
+).
+

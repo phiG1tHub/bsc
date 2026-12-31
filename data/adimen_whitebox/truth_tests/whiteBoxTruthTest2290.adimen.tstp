@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest2290, conjecture,
+	(?[DISCOVER]: 
+		(
+			(![PURSUE]: 
+				(
+					(
+						~ (
+							p__d__instance(PURSUE,c__Pursuing)
+						)
+					 |
+						~ (
+							p__meetsTemporally(f__WhenFn1(PURSUE),f__WhenFn1(DISCOVER))
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

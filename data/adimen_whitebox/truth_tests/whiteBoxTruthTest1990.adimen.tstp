@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest1990, conjecture,
+	(?[INJ]: 
+		(
+			p__d__instance(INJ,c__Injuring)
+		)
+	)
+).
+

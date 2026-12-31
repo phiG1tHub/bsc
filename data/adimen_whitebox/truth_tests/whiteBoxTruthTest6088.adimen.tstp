@@ -1,0 +1,40 @@
+fof( whiteBoxTruthTest6088, conjecture,
+	(?[PROCESS]: 
+		(
+			(![AGENT,SPEAKING,LOOKING]: 
+				(
+					(
+						~ (
+							p__d__instance(AGENT,c__Agent)
+						)
+					 |
+						~ (
+							p__d__instance(SPEAKING,c__Speaking)
+						)
+					 |
+						~ (
+							p__d__instance(LOOKING,c__Looking)
+						)
+					 |
+						~ (
+							p__agent(SPEAKING,AGENT)
+						)
+					 |
+						~ (
+							p__agent(LOOKING,AGENT)
+						)
+					 |
+						~ (
+							p__patient(LOOKING,PROCESS)
+						)
+					 |
+						~ (
+							p__refers(SPEAKING,PROCESS)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

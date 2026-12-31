@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest0547, conjecture,
+	(?[SEQ,CLASS]: 
+		(
+			p__range(SEQ,CLASS)
+		)
+	)
+).
+

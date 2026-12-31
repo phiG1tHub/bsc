@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest2232, conjecture,
+	(?[LEND]: 
+		(
+			~ (
+				p__d__instance(LEND,c__Lending)
+			)
+		)
+	)
+).
+

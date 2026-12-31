@@ -1,0 +1,30 @@
+fof( whiteBoxTruthTest7097, conjecture,
+	(?[X,EGOV,OTHERGOV]: 
+		(
+			(
+				(
+					p__d__instance(EGOV,c__Nation)
+				)
+			 &
+				(
+					p__d__instance(OTHERGOV,c__Nation)
+				)
+			 &
+				(
+					~ (
+						( EGOV = OTHERGOV )
+					)
+				)
+			 &
+				(
+					p__possesses(EGOV,X)
+				)
+			 &
+				(
+					p__located(X,OTHERGOV)
+				)
+			)
+		)
+	)
+).
+

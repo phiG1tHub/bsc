@@ -1,0 +1,32 @@
+fof( whiteBoxTruthTest1236, conjecture,
+	(?[REF,DIRECTION,OBJECT,DISTANCE,TIME]: 
+		(
+			(
+				(
+					p__d__instance(DIRECTION,c__DirectionalAttribute)
+				)
+			 &
+				(
+					p__d__instance(REF,c__Region)
+				)
+			 &
+				(
+					p__d__instance(TIME,c__TimeDuration)
+				)
+			 &
+				(
+					p__d__instance(DISTANCE,c__LengthMeasure)
+				)
+			 &
+				(
+					p__d__instance(OBJECT,c__Object)
+				)
+			 &
+				(
+					p__measure(OBJECT,f__VelocityFn4(DISTANCE,TIME,REF,DIRECTION))
+				)
+			)
+		)
+	)
+).
+

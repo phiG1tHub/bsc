@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest0233, conjecture,
+	(?[OBJ2,HOLE]: 
+		(
+			~ (
+				p__properlyFills(OBJ2,HOLE)
+			)
+		)
+	)
+).
+

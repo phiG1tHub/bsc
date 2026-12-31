@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest2505, conjecture,
+	(?[COMMIT]: 
+		(
+			~ (
+				p__d__instance(COMMIT,c__Committing)
+			)
+		)
+	)
+).
+

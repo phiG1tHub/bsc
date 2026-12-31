@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest4117, conjecture,
+	(?[BILL,PAPER]: 
+		(
+			(
+				(
+					p__d__instance(PAPER,c__Paper)
+				)
+			 &
+				(
+					p__part(PAPER,BILL)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,52 @@
+fof( whiteBoxTruthTest0129, conjecture,
+	(?[ROW1,ROW2]: 
+		(
+			(
+				~ (
+					p__d__instance(ROW1,c__Attribute)
+				)
+			 |
+				~ (
+					p__d__instance(ROW2,c__Attribute)
+				)
+			 |
+				(?[OBJ]: 
+					(
+						(
+							(
+								p__d__instance(OBJ,c__Object)
+							)
+						 &
+							(
+								p__attribute(OBJ,ROW1)
+							)
+						 &
+							(
+								p__attribute(OBJ,ROW2)
+							)
+						)
+					)
+				)
+			 |
+				(?[OBJ]: 
+					(
+						(
+							(
+								p__d__instance(OBJ,c__Object)
+							)
+						 &
+							(
+								p__attribute(OBJ,ROW2)
+							)
+						 &
+							(
+								p__attribute(OBJ,ROW1)
+							)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

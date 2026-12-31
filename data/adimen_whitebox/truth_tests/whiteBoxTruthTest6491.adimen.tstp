@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest6491, conjecture,
+	(?[C]: 
+		(
+			p__d__instance(C,c__HumanCorpse)
+		)
+	)
+).
+

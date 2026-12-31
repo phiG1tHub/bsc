@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest1731, conjecture,
+	(?[O,TOP,S]: 
+		(
+			(
+				~ (
+					p__d__instance(O,c__SelfConnectedObject)
+				)
+			 |
+				~ (
+					p__d__instance(TOP,c__SelfConnectedObject)
+				)
+			 |
+				~ (
+					p__d__instance(S,c__SelfConnectedObject)
+				)
+			 |
+				~ (
+					p__top(TOP,O)
+				)
+			 |
+				~ (
+					p__side(S,O)
+				)
+			)
+		)
+	)
+).
+

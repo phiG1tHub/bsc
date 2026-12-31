@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest2169, conjecture,
+	(?[PUT]: 
+		(
+			p__d__instance(PUT,c__Putting)
+		)
+	)
+).
+

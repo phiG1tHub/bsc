@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest7113, conjecture,
+	(?[X,EV]: 
+		(
+			(
+				(
+					p__d__instance(EV,c__EducationalProcess)
+				)
+			 &
+				(
+					p__patient(EV,X)
+				)
+			)
+		)
+	)
+).
+

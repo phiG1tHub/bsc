@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest7285, conjecture,
+	(?[CAPTURE,OBJ]: 
+		(
+			~ (
+				p__controlled(CAPTURE,OBJ)
+			)
+		)
+	)
+).
+

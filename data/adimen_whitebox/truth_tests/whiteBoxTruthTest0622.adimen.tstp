@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest0622, conjecture,
+	(?[PROC2,PROC1,INST2]: 
+		(
+			(
+				(
+					p__d__subclass(PROC2,c__Process)
+				)
+			 &
+				(
+					p__d__subclass(PROC1,c__Process)
+				)
+			 &
+				(
+					p__d__instance(INST2,c__Process)
+				)
+			 &
+				(
+					p__causesSubclass(PROC1,PROC2)
+				)
+			 &
+				(
+					p__d__instance(INST2,PROC2)
+				)
+			)
+		)
+	)
+).
+

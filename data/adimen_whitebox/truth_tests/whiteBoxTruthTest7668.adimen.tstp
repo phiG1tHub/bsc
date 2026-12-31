@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest7668, conjecture,
+	(?[X,WHEEL,SEAT]: 
+		(
+			(
+				(
+					p__d__instance(SEAT,c__Seat)
+				)
+			 &
+				(
+					p__d__instance(WHEEL,c__Wheel)
+				)
+			 &
+				(
+					p__part(SEAT,X)
+				)
+			 &
+				(
+					p__part(WHEEL,X)
+				)
+			)
+		)
+	)
+).
+

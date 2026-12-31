@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest6038, conjecture,
+	(?[SIDE]: 
+		(
+			(![ROAD]: 
+				(
+					(
+						~ (
+							p__d__instance(ROAD,c__Roadway)
+						)
+					 |
+						~ (
+							p__orientation(SIDE,ROAD,c__Near)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

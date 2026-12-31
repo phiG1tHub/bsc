@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest0886, conjecture,
+	(?[PRIME,NUMBER]: 
+		(
+			(
+				~ (
+					p__d__instance(PRIME,c__PrimeNumber)
+				)
+			 |
+				~ (
+					p__d__instance(NUMBER,c__Quantity)
+				)
+			 |
+				~ (
+					( f__RemainderFn2(PRIME,NUMBER) = c__0 )
+				)
+			)
+		)
+	)
+).
+

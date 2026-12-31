@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest6727, conjecture,
+	(?[A]: 
+		(
+			(
+				~ (
+					p__d__instance(A,c__Object)
+				)
+			 |
+				~ (
+					p__attribute(A,c__Deaf)
+				)
+			)
+		)
+	)
+).
+

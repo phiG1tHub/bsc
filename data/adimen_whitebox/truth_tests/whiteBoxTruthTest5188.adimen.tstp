@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest5188, conjecture,
+	(?[T]: 
+		(
+			p__d__instance(T,c__TearSubstance)
+		)
+	)
+).
+

@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest3575, conjecture,
+	(?[A,EO]: 
+		(
+			(
+				~ (
+					p__d__instance(A,c__Accrediting)
+				)
+			 |
+				~ (
+					p__patient(A,EO)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest2337, conjecture,
+	(?[ANIMAL,ACT,SUBACT]: 
+		(
+			(
+				(
+					p__d__instance(SUBACT,c__Cutting)
+				)
+			 &
+				(
+					p__d__instance(ANIMAL,c__Animal)
+				)
+			 &
+				(
+					p__patient(SUBACT,ANIMAL)
+				)
+			 &
+				(
+					p__subProcess(SUBACT,ACT)
+				)
+			)
+		)
+	)
+).
+

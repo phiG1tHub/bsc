@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest5779, conjecture,
+	(?[X,EV]: 
+		(
+			(
+				(
+					p__d__instance(EV,c__RadiatingSound)
+				)
+			 &
+				(
+					p__represents(X,EV)
+				)
+			 &
+				(
+					p__capability(c__RadiatingSound,c__patient,X)
+				)
+			)
+		)
+	)
+).
+

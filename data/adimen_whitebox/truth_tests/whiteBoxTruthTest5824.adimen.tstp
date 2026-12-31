@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest5824, conjecture,
+	(?[X]: 
+		(
+			(![EV]: 
+				(
+					(
+						~ (
+							p__d__instance(EV,c__Process)
+						)
+					 |
+						~ (
+							p__represents(X,EV)
+						)
+					 |
+						~ (
+							p__capability(c__RadiatingLight,c__patient,X)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

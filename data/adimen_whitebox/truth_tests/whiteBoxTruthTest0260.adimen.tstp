@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest0260, conjecture,
+	(?[PARTICLE]: 
+		(
+			~ (
+				p__d__instance(PARTICLE,c__SubatomicParticle)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest1025, conjecture,
+	(?[LOOP]: 
+		(
+			p__d__instance(LOOP,c__GraphElement)
+		)
+	)
+).
+

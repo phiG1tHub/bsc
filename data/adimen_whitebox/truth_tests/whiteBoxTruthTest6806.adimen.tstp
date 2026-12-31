@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest6806, conjecture,
+	(?[HAY]: 
+		(
+			(![MAKE,GRASS]: 
+				(
+					(
+						~ (
+							p__d__instance(MAKE,c__Making)
+						)
+					 |
+						~ (
+							p__resource(MAKE,GRASS)
+						)
+					 |
+						~ (
+							p__d__instance(GRASS,c__Grass)
+						)
+					 |
+						~ (
+							p__result(MAKE,HAY)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

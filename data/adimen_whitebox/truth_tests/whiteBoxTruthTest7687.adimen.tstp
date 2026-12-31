@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest7687, conjecture,
+	(?[OBJ,MEAS,QUANT]: 
+		(
+			(
+				(
+					p__d__instance(MEAS,c__PhysicalQuantity)
+				)
+			 &
+				(
+					p__d__instance(OBJ,c__PowerSource)
+				)
+			 &
+				(
+					p__d__instance(QUANT,c__RealNumber)
+				)
+			 &
+				(
+					p__voltageMeasure(OBJ,MEAS)
+				)
+			)
+		)
+	)
+).
+

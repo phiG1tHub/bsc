@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest4937, conjecture,
+	(?[OCCUPATION,PERSON]: 
+		(
+			(
+				~ (
+					p__d__instance(PERSON,c__Object)
+				)
+			 |
+				~ (
+					p__d__instance(OCCUPATION,c__SkilledOccupation)
+				)
+			 |
+				~ (
+					p__attribute(PERSON,OCCUPATION)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest1750, conjecture,
+	(?[C1,C2,P]: 
+		(
+			~ (
+				( P = f__MereologicalProductFn2(C1,C2) )
+			)
+		)
+	)
+).
+

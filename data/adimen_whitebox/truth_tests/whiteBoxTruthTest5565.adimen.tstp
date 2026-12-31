@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest5565, conjecture,
+	(?[T,P]: 
+		(
+			(
+				~ (
+					p__d__instance(T,c__Thanking)
+				)
+			 |
+				~ (
+					p__destination(T,P)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest6766, conjecture,
+	(?[MULE]: 
+		(
+			p__capability(c__SexualReproduction,c__agent,MULE)
+		)
+	)
+).
+

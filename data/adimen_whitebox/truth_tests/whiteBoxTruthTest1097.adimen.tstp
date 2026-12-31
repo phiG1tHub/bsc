@@ -1,0 +1,34 @@
+fof( whiteBoxTruthTest1097, conjecture,
+	(?[GRAPH,NODE2,NODE1,PATH]: 
+		(
+			(
+				~ (
+					p__d__instance(GRAPH,c__Graph)
+				)
+			 |
+				~ (
+					p__d__instance(PATH,c__GraphElement)
+				)
+			 |
+				~ (
+					p__d__subclass(PATH,c__GraphPath)
+				)
+			 |
+				~ (
+					p__d__instance(NODE2,c__GraphNode)
+				)
+			 |
+				~ (
+					p__d__instance(NODE1,c__GraphNode)
+				)
+			 |
+				~ (
+					p__graphPart(PATH,GRAPH)
+				)
+			 |
+				p__d__instance(GRAPH,c__DirectedGraph)
+			)
+		)
+	)
+).
+

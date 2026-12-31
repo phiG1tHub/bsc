@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest4547, conjecture,
+	(?[O1,O2]: 
+		(
+			p__parasite(O1,O2)
+		)
+	)
+).
+

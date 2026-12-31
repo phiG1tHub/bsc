@@ -1,0 +1,22 @@
+fof( whiteBoxTruthTest7376, conjecture,
+	(?[R,A]: 
+		(
+			(
+				(
+					p__d__instance(A,c__CognitiveAgent)
+				)
+			 &
+				(
+					p__experiencer(R,A)
+				)
+			 &
+				(
+					~ (
+						p__wants(A,R)
+					)
+				)
+			)
+		)
+	)
+).
+

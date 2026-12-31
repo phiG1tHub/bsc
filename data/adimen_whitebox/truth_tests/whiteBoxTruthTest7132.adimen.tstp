@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest7132, conjecture,
+	(?[NUMBER,TYPE,GROUP]: 
+		(
+			(
+				(
+					p__d__instance(NUMBER,c__NonnegativeInteger)
+				)
+			 &
+				(
+					p__d__instance(TYPE,c__SetOrClass)
+				)
+			 &
+				(
+					p__d__instance(GROUP,c__Collection)
+				)
+			 &
+				(
+					p__memberTypeCount(GROUP,TYPE,NUMBER)
+				)
+			 &
+				(
+					( NUMBER = c__0 )
+				)
+			)
+		)
+	)
+).
+

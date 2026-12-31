@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest6411, conjecture,
+	(?[REGION]: 
+		(
+			p__d__instance(REGION,c__SpaceRegion)
+		)
+	)
+).
+

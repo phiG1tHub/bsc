@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest3607, conjecture,
+	(?[S,P,L]: 
+		(
+			(
+				(
+					p__d__instance(P,c__Projectile)
+				)
+			 &
+				(
+					p__patient(S,P)
+				)
+			 &
+				(
+					p__d__instance(L,c__ProjectileLauncher)
+				)
+			 &
+				(
+					p__instrument(S,L)
+				)
+			)
+		)
+	)
+).
+

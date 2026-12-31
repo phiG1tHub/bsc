@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest6818, conjecture,
+	(?[W]: 
+		(
+			(
+				(
+					p__d__instance(W,c__Woman)
+				)
+			 &
+				(
+					p__attribute(W,c__Housewife)
+				)
+			)
+		)
+	)
+).
+

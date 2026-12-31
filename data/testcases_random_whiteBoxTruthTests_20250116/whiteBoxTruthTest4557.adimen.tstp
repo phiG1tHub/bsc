@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest4557, conjecture,
+	(?[TUMOR]: 
+		(
+			p__d__instance(TUMOR,c__Tumor)
+		)
+	)
+).
+

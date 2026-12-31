@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest4313, conjecture,
+	(?[LENGTH,SIDE]: 
+		(
+			p__lineMeasure(SIDE,LENGTH)
+		)
+	)
+).
+

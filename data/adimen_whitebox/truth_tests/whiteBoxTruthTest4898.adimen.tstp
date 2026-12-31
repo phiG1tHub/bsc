@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest4898, conjecture,
+	(?[AREA,QUANTITY2,QUANTITY1]: 
+		(
+			(
+				(
+					p__d__instance(AREA,c__GeopoliticalArea)
+				)
+			 &
+				(
+					p__d__instance(QUANTITY1,c__Quantity)
+				)
+			 &
+				(
+					p__d__instance(QUANTITY2,c__Quantity)
+				)
+			 &
+				(
+					( f__PerCapitaFn2(QUANTITY1,AREA) = QUANTITY2 )
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest4921, conjecture,
+	(?[PARK]: 
+		(
+			~ (
+				p__d__instance(PARK,c__Park)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest6499, conjecture,
+	(?[H,C]: 
+		(
+			(
+				~ (
+					p__d__instance(H,c__Harvesting)
+				)
+			 |
+				~ (
+					p__result(H,C)
+				)
+			)
+		)
+	)
+).
+

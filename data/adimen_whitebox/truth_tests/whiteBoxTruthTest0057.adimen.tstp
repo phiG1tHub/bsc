@@ -1,0 +1,18 @@
+fof( whiteBoxTruthTest0057, conjecture,
+	(?[REL1,REL2,INST1,INST2,INST3]: 
+		(
+			(
+				(
+					p__d__holds4(REL1,INST1,INST2,INST3)
+				)
+			 &
+				(
+					~ (
+						p__d__holds4(REL2,INST1,INST2,INST3)
+					)
+				)
+			)
+		)
+	)
+).
+

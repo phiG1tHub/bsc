@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest2370, conjecture,
+	(?[COMBINE]: 
+		(
+			(![OBJ]: 
+				(
+					(
+						~ (
+							p__d__instance(OBJ,c__SelfConnectedObject)
+						)
+					 |
+						~ (
+							p__patient(COMBINE,OBJ)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest4788, conjecture,
+	(?[SEE]: 
+		(
+			~ (
+				p__d__subclass(SEE,c__Seeing)
+			)
+		)
+	)
+).
+

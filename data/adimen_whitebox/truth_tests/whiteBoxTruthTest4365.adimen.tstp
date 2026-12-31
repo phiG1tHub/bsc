@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest4365, conjecture,
+	(?[P,C]: 
+		(
+			(
+				~ (
+					p__d__instance(P,c__Animal)
+				)
+			 |
+				~ (
+					p__wears(P,C)
+				)
+			 |
+				~ (
+					p__d__instance(C,c__Collar)
+				)
+			)
+		)
+	)
+).
+

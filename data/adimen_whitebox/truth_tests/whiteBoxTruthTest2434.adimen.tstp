@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest2434, conjecture,
+	(?[ARTIFACT]: 
+		(
+			(![BUILD]: 
+				(
+					(
+						~ (
+							p__d__instance(BUILD,c__Constructing)
+						)
+					 |
+						~ (
+							p__result(BUILD,ARTIFACT)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

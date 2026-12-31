@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest5047, conjecture,
+	(?[BRASS,COPPER,ZINC]: 
+		(
+			(
+				(
+					p__d__instance(COPPER,c__Copper)
+				)
+			 &
+				(
+					p__d__instance(ZINC,c__Zinc)
+				)
+			 &
+				(
+					p__part(COPPER,BRASS)
+				)
+			 &
+				(
+					p__part(ZINC,BRASS)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,14 @@
+fof( whiteBoxTruthTest5953, conjecture,
+	(?[A]: 
+		(
+			(
+				p__d__instance(A,c__Building)
+			 |
+				p__d__instance(A,c__Room)
+			 |
+				p__d__instance(A,c__Vehicle)
+			)
+		)
+	)
+).
+

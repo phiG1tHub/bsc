@@ -1,0 +1,40 @@
+fof( whiteBoxTruthTest5269, conjecture,
+	(?[V,T,L,H,P]: 
+		(
+			(
+				(
+					p__d__instance(P,c__Object)
+				)
+			 &
+				(
+					p__d__instance(L,c__Lung)
+				)
+			 &
+				(
+					p__origin(T,L)
+				)
+			 &
+				(
+					p__part(V,P)
+				)
+			 &
+				(
+					p__part(L,P)
+				)
+			 &
+				(
+					p__part(H,P)
+				)
+			 &
+				(
+					p__d__instance(H,c__Heart)
+				)
+			 &
+				(
+					p__destination(T,H)
+				)
+			)
+		)
+	)
+).
+

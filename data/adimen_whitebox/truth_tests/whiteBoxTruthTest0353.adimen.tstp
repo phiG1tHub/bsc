@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest0353, conjecture,
+	(?[PROCESS,OBJ1]: 
+		(
+			p__patient(PROCESS,OBJ1)
+		)
+	)
+).
+

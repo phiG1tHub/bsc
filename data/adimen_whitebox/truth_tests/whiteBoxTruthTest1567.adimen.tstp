@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest1567, conjecture,
+	(?[INTERVAL]: 
+		(
+			( f__FutureFn1(INTERVAL) = f__TimeIntervalFn2(f__EndFn1(INTERVAL),c__PositiveInfinity) )
+		)
+	)
+).
+

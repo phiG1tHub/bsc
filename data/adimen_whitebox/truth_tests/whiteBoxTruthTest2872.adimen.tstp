@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest2872, conjecture,
+	(?[WRITE]: 
+		(
+			~ (
+				p__d__instance(WRITE,c__Writing)
+			)
+		)
+	)
+).
+

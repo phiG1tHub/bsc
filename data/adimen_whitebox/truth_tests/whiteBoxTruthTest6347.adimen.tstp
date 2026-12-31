@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest6347, conjecture,
+	(?[LEAVE]: 
+		(
+			~ (
+				p__d__instance(LEAVE,c__Leaving)
+			)
+		)
+	)
+).
+

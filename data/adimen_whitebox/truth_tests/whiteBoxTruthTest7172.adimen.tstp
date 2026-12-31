@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest7172, conjecture,
+	(?[PROCESS,AGENT]: 
+		(
+			p__benefits(PROCESS,AGENT)
+		)
+	)
+).
+

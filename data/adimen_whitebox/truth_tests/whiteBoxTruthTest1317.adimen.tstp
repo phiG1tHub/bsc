@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest1317, conjecture,
+	(?[C,R]: 
+		(
+			(
+				(
+					p__d__instance(R,c__LengthMeasure)
+				)
+			 &
+				(
+					p__radius(C,R)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest1562, conjecture,
+	(?[INTERVAL]: 
+		(
+			~ (
+				p__meetsTemporally(INTERVAL,f__FutureFn1(INTERVAL))
+			)
+		)
+	)
+).
+

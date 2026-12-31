@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest1312, conjecture,
+	(?[O,M2]: 
+		(
+			~ (
+				p__linearExtent(O,M2)
+			)
+		)
+	)
+).
+

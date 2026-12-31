@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest3123, conjecture,
+	(?[AGENT1,AGENT2]: 
+		(
+			p__legalRelation(AGENT1,AGENT2)
+		)
+	)
+).
+

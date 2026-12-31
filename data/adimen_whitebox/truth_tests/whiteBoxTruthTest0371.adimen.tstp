@@ -1,0 +1,30 @@
+fof( whiteBoxTruthTest0371, conjecture,
+	(?[NUMBER1,NUMBER2]: 
+		(
+			(
+				~ (
+					p__d__instance(NUMBER2,c__Quantity)
+				)
+			 |
+				~ (
+					p__d__instance(NUMBER1,c__Quantity)
+				)
+			 |
+				(
+					(
+						~ (
+							( NUMBER1 = NUMBER2 )
+						)
+					)
+				 &
+					(
+						~ (
+							p__lessThan(NUMBER1,NUMBER2)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

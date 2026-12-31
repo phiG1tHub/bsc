@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest4189, conjecture,
+	(?[ATTR,X]: 
+		(
+			(
+				~ (
+					p__d__instance(X,c__Object)
+				)
+			 |
+				~ (
+					p__attribute(X,ATTR)
+				)
+			 |
+				~ (
+					p__d__instance(ATTR,c__BedAttribute)
+				)
+			)
+		)
+	)
+).
+

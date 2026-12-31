@@ -1,0 +1,38 @@
+fof( whiteBoxTruthTest5941, conjecture,
+	(?[BUILDING,LEVEL1,LEVEL2]: 
+		(
+			(
+				~ (
+					p__d__instance(LEVEL1,c__SelfConnectedObject)
+				)
+			 |
+				~ (
+					p__d__instance(LEVEL2,c__SelfConnectedObject)
+				)
+			 |
+				~ (
+					p__d__instance(LEVEL1,c__BuildingLevel)
+				)
+			 |
+				~ (
+					p__d__instance(LEVEL2,c__BuildingLevel)
+				)
+			 |
+				( LEVEL1 = LEVEL2 )
+			 |
+				~ (
+					p__d__instance(BUILDING,c__Building)
+				)
+			 |
+				~ (
+					p__part(LEVEL1,BUILDING)
+				)
+			 |
+				~ (
+					p__part(LEVEL2,BUILDING)
+				)
+			)
+		)
+	)
+).
+

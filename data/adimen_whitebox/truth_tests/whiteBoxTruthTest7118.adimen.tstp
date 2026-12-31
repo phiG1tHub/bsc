@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest7118, conjecture,
+	(?[X]: 
+		(
+			(![EV]: 
+				(
+					(
+						~ (
+							p__d__instance(EV,c__ViolentContest)
+						)
+					 |
+						~ (
+							p__agent(EV,X)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest4126, conjecture,
+	(?[WIRE]: 
+		(
+			~ (
+				p__material(c__Metal,WIRE)
+			)
+		)
+	)
+).
+

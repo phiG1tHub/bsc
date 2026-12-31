@@ -1,0 +1,40 @@
+fof( whiteBoxTruthTest1777, conjecture,
+	(?[OBJ3,OBJ1,OBJ2,PART]: 
+		(
+			(
+				(
+					(
+						~ (
+							p__part(PART,OBJ3)
+						)
+					 |
+						(
+							(
+								p__part(PART,OBJ1)
+							)
+						 &
+							(
+								p__part(PART,OBJ2)
+							)
+						)
+					)
+				)
+			 &
+				(
+					(
+						~ (
+							p__part(PART,OBJ1)
+						)
+					 |
+						~ (
+							p__part(PART,OBJ2)
+						)
+					 |
+						p__part(PART,OBJ3)
+					)
+				)
+			)
+		)
+	)
+).
+

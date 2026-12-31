@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest1454, conjecture,
+	(?[PROC,OBJ,TIME]: 
+		(
+			(
+				(
+					p__d__instance(OBJ,c__Physical)
+				)
+			 &
+				(
+					p__d__instance(PROC,c__Process)
+				)
+			 &
+				(
+					p__result(PROC,OBJ)
+				)
+			 &
+				(
+					p__d__instance(TIME,c__TimePoint)
+				)
+			 &
+				(
+					p__before(TIME,f__BeginFn1(f__WhenFn1(PROC)))
+				)
+			)
+		)
+	)
+).
+

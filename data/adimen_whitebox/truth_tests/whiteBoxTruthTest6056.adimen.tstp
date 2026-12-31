@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest6056, conjecture,
+	(?[W]: 
+		(
+			(![S]: 
+				(
+					(
+						~ (
+							p__d__instance(S,c__PerformanceStage)
+						)
+					 |
+						~ (
+							p__part(W,S)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

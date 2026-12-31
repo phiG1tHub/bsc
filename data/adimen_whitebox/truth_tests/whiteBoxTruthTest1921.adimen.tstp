@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest1921, conjecture,
+	(?[THING]: 
+		(
+			p__d__instance(THING,c__Tissue)
+		)
+	)
+).
+

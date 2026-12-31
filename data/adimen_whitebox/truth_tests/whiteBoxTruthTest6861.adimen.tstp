@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest6861, conjecture,
+	(?[H]: 
+		(
+			p__attribute(H,c__Potter)
+		)
+	)
+).
+

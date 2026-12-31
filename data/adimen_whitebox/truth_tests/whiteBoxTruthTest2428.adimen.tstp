@@ -1,0 +1,14 @@
+fof( whiteBoxTruthTest2428, conjecture,
+	(?[ACTION]: 
+		(
+			(![RESULT]: 
+				(
+					~ (
+						p__result(ACTION,RESULT)
+					)
+				)
+			)
+		)
+	)
+).
+

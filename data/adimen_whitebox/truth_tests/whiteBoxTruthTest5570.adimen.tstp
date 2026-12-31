@@ -1,0 +1,26 @@
+fof( whiteBoxTruthTest5570, conjecture,
+	(?[WHOLE,HALF]: 
+		(
+			(![OTHER]: 
+				(
+					(
+						~ (
+							p__d__instance(OTHER,c__Object)
+						)
+					 |
+						~ (
+							p__half(OTHER,WHOLE)
+						)
+					 |
+						( OTHER = HALF )
+					 |
+						~ (
+							( WHOLE = f__MereologicalSumFn2(HALF,OTHER) )
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

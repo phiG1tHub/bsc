@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest4818, conjecture,
+	(?[GROUP]: 
+		(
+			~ (
+				p__d__instance(GROUP,c__GroupOfAnimals)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest2614, conjecture,
+	(?[EMIT]: 
+		(
+			~ (
+				p__d__instance(EMIT,c__RadiatingSound)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest3453, conjecture,
+	(?[ORG,BODY]: 
+		(
+			(
+				(
+					p__d__instance(BODY,c__ReproductiveBody)
+				)
+			 &
+				(
+					p__located(ORG,BODY)
+				)
+			)
+		)
+	)
+).
+

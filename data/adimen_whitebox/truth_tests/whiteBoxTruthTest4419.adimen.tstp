@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest4419, conjecture,
+	(?[P,S]: 
+		(
+			(
+				~ (
+					p__d__instance(S,c__SelfConnectedObject)
+				)
+			 |
+				~ (
+					p__d__instance(P,c__Animal)
+				)
+			 |
+				~ (
+					p__wears(P,S)
+				)
+			 |
+				~ (
+					p__d__instance(S,c__Sleeve)
+				)
+			)
+		)
+	)
+).
+

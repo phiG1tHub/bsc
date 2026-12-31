@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest2659, conjecture,
+	(?[AGENT,EVENT]: 
+		(
+			(
+				~ (
+					p__d__instance(EVENT,c__Election)
+				)
+			 |
+				~ (
+					p__agent(EVENT,AGENT)
+				)
+			 |
+				~ (
+					p__d__instance(AGENT,c__GeopoliticalArea)
+				)
+			)
+		)
+	)
+).
+

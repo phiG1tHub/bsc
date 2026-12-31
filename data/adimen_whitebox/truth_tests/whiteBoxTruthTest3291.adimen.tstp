@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest3291, conjecture,
+	(?[ATTRIBUTE]: 
+		(
+			p__d__instance(ATTRIBUTE,c__SocialRole)
+		)
+	)
+).
+

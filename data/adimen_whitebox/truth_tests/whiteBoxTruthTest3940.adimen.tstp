@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest3940, conjecture,
+	(?[Fax]: 
+		(
+			(![FaxMachine]: 
+				(
+					(
+						~ (
+							p__d__instance(FaxMachine,c__FaxMachine)
+						)
+					 |
+						~ (
+							p__instrument(Fax,FaxMachine)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest6194, conjecture,
+	(?[AGENT,CERT]: 
+		(
+			~ (
+				p__issuedBy(CERT,AGENT)
+			)
+		)
+	)
+).
+

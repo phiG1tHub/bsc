@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest3005, conjecture,
+	(?[MACHINE,PROC]: 
+		(
+			(
+				~ (
+					p__d__instance(PROC,c__Process)
+				)
+			 |
+				~ (
+					p__d__instance(MACHINE,c__Machine)
+				)
+			 |
+				~ (
+					p__instrument(PROC,MACHINE)
+				)
+			)
+		)
+	)
+).
+

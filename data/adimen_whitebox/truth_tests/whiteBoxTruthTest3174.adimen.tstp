@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest3174, conjecture,
+	(?[ARGUMENT,PREMISES]: 
+		(
+			~ (
+				( f__PremisesFn1(ARGUMENT) = PREMISES )
+			)
+		)
+	)
+).
+

@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest1081, conjecture,
+	(?[ARC1,NUMBER1]: 
+		(
+			p__arcWeight(ARC1,NUMBER1)
+		)
+	)
+).
+

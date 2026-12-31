@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest5264, conjecture,
+	(?[ARTERY]: 
+		(
+			~ (
+				p__d__instance(ARTERY,c__PulmonaryArtery)
+			)
+		)
+	)
+).
+

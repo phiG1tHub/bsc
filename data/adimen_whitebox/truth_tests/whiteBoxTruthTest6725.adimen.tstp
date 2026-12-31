@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest6725, conjecture,
+	(?[AGENT]: 
+		(
+			p__attribute(AGENT,c__Blind)
+		)
+	)
+).
+

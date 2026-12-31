@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest7295, conjecture,
+	(?[ARREST,OBJ]: 
+		(
+			~ (
+				p__arrested(ARREST,OBJ)
+			)
+		)
+	)
+).
+

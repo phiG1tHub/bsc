@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest0099, conjecture,
+	(?[REL1,REL2]: 
+		(
+			p__disjointRelation(REL1,REL2)
+		)
+	)
+).
+

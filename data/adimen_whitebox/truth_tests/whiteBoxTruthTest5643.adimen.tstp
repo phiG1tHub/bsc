@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest5643, conjecture,
+	(?[AGENT,ENTITY,CREATION]: 
+		(
+			(
+				(
+					p__d__instance(CREATION,c__Creation)
+				)
+			 &
+				(
+					p__agent(CREATION,AGENT)
+				)
+			 &
+				(
+					p__result(CREATION,ENTITY)
+				)
+			)
+		)
+	)
+).
+

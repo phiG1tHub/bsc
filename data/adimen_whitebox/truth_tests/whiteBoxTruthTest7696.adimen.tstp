@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest7696, conjecture,
+	(?[OBJ,MEAS,ELEC,PROC]: 
+		(
+			(
+				(
+					p__d__instance(ELEC,c__Electricity)
+				)
+			 &
+				(
+					p__d__instance(PROC,c__Process)
+				)
+			 &
+				(
+					p__instrument(PROC,OBJ)
+				)
+			 &
+				(
+					p__result(PROC,ELEC)
+				)
+			 &
+				(
+					p__measure(ELEC,MEAS)
+				)
+			)
+		)
+	)
+).
+

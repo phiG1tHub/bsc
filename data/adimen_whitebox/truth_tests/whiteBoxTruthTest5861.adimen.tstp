@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest5861, conjecture,
+	(?[EPISODE,DISSEMINATE]: 
+		(
+			(
+				(
+					p__d__instance(DISSEMINATE,c__Disseminating)
+				)
+			 &
+				(
+					p__patient(DISSEMINATE,EPISODE)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest7700, conjecture,
+	(?[X,LOC]: 
+		(
+			(
+				(
+					p__d__instance(LOC,c__GeographicArea)
+				)
+			 &
+				(
+					p__refers(X,LOC)
+				)
+			)
+		)
+	)
+).
+

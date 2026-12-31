@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest3850, conjecture,
+	(?[SONAR]: 
+		(
+			~ (
+				p__capability(c__RadiatingSound,c__agent,SONAR)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,30 @@
+fof( whiteBoxTruthTest4945, conjecture,
+	(?[B,U1,U2]: 
+		(
+			(
+				(
+					p__d__instance(U1,c__MilitaryUnit)
+				)
+			 &
+				(
+					p__d__instance(U2,c__MilitaryUnit)
+				)
+			 &
+				(
+					~ (
+						( U1 = U2 )
+					)
+				)
+			 &
+				(
+					p__agent(B,U1)
+				)
+			 &
+				(
+					p__agent(B,U2)
+				)
+			)
+		)
+	)
+).
+

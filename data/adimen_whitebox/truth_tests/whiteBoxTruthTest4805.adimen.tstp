@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest4805, conjecture,
+	(?[AGENT,FORMULA]: 
+		(
+			p__doubts(AGENT,FORMULA)
+		)
+	)
+).
+

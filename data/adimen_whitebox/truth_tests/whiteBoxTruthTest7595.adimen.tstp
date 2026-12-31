@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest7595, conjecture,
+	(?[SPRINKLER]: 
+		(
+			~ (
+				p__d__instance(SPRINKLER,c__WaterSprinkler)
+			)
+		)
+	)
+).
+

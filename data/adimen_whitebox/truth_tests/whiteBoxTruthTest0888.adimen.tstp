@@ -1,0 +1,12 @@
+fof( whiteBoxTruthTest0888, conjecture,
+	(?[PRIME,NUMBER]: 
+		(
+			(
+				( NUMBER = c__1 )
+			 |
+				( NUMBER = PRIME )
+			)
+		)
+	)
+).
+

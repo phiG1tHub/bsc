@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest6661, conjecture,
+	(?[H]: 
+		(
+			p__attribute(H,c__Pain)
+		)
+	)
+).
+

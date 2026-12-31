@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest1801, conjecture,
+	(?[OBJ1,OBJ2]: 
+		(
+			( f__MereologicalDifferenceFn2(OBJ1,OBJ2) = f__MereologicalDifferenceFn2(f__MereologicalDifferenceFn2(OBJ1,OBJ2),OBJ2) )
+		)
+	)
+).
+

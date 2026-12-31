@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest2511, conjecture,
+	(?[NORM]: 
+		(
+			~ (
+				p__d__instance(NORM,c__ObjectiveNorm)
+			)
+		)
+	)
+).
+

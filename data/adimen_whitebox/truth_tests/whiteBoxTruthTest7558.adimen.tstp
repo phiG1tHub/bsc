@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest7558, conjecture,
+	(?[IRON]: 
+		(
+			(
+				~ (
+					p__d__instance(IRON,c__SelfConnectedObject)
+				)
+			 |
+				~ (
+					p__d__instance(IRON,c__FabricIron)
+				)
+			)
+		)
+	)
+).
+

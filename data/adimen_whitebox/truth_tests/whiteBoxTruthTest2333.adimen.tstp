@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest2333, conjecture,
+	(?[BIO,ORG]: 
+		(
+			(
+				(
+					p__d__instance(ORG,c__Organism)
+				)
+			 &
+				(
+					p__part(BIO,ORG)
+				)
+			)
+		)
+	)
+).
+

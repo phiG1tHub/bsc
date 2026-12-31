@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest0911, conjecture,
+	(?[INT1,INT2]: 
+		(
+			~ (
+				( f__SuccessorFn1(INT1) = f__SuccessorFn1(INT2) )
+			)
+		)
+	)
+).
+

@@ -1,0 +1,22 @@
+fof( whiteBoxTruthTest0700, conjecture,
+	(?[REGION,OBJ,OTHEROBJ]: 
+		(
+			(
+				(
+					p__d__instance(OTHEROBJ,c__Physical)
+				)
+			 &
+				(
+					p__exactlyLocated(OTHEROBJ,REGION)
+				)
+			 &
+				(
+					~ (
+						( OTHEROBJ = OBJ )
+					)
+				)
+			)
+		)
+	)
+).
+

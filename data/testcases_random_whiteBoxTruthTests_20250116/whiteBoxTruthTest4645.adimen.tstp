@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest4645, conjecture,
+	(?[CAMP,TENT]: 
+		(
+			(
+				(
+					p__d__instance(TENT,c__Tent)
+				)
+			 &
+				(
+					p__part(TENT,CAMP)
+				)
+			)
+		)
+	)
+).
+

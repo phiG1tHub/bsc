@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest7162, conjecture,
+	(?[ONT,TAX]: 
+		(
+			p__abstractPart(TAX,ONT)
+		)
+	)
+).
+

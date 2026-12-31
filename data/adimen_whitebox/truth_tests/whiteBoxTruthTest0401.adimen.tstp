@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest0401, conjecture,
+	(?[NUMBER]: 
+		(
+			p__lessThan(NUMBER,c__0)
+		)
+	)
+).
+

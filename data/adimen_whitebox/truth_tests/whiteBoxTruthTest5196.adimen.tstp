@@ -1,0 +1,32 @@
+fof( whiteBoxTruthTest5196, conjecture,
+	(?[MILK]: 
+		(
+			(![PROCESS,MAMMAL]: 
+				(
+					(
+						~ (
+							p__d__instance(PROCESS,c__Process)
+						)
+					 |
+						~ (
+							p__d__instance(MAMMAL,c__Mammal)
+						)
+					 |
+						~ (
+							p__attribute(MAMMAL,c__Female)
+						)
+					 |
+						~ (
+							p__instrument(PROCESS,MAMMAL)
+						)
+					 |
+						~ (
+							p__result(PROCESS,MILK)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

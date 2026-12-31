@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest6849, conjecture,
+	(?[GROWTH]: 
+		(
+			p__d__instance(GROWTH,c__Growth)
+		)
+	)
+).
+

@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest0587, conjecture,
+	(?[CLASS,RELATION]: 
+		(
+			p__partialOrderingOn(RELATION,CLASS)
+		)
+	)
+).
+

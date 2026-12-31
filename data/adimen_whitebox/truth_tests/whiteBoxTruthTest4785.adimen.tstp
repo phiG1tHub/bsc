@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest4785, conjecture,
+	(?[SEAT,AUDITORIUM]: 
+		(
+			(
+				(
+					p__d__instance(AUDITORIUM,c__Auditorium)
+				)
+			 &
+				(
+					p__part(SEAT,AUDITORIUM)
+				)
+			)
+		)
+	)
+).
+

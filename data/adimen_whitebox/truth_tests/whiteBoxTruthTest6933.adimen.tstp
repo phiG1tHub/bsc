@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest6933, conjecture,
+	(?[CLOSE,AGENT,CONTRACT]: 
+		(
+			(
+				~ (
+					p__d__instance(AGENT,c__CognitiveAgent)
+				)
+			 |
+				~ (
+					p__d__instance(CONTRACT,c__Agreement)
+				)
+			 |
+				~ (
+					p__d__instance(CLOSE,c__ClosingContract)
+				)
+			 |
+				~ (
+					p__agent(CLOSE,AGENT)
+				)
+			 |
+				~ (
+					p__destination(CLOSE,CONTRACT)
+				)
+			)
+		)
+	)
+).
+

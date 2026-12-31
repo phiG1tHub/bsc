@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest7652, conjecture,
+	(?[OBJ1,OBJ2,X]: 
+		(
+			(
+				~ (
+					p__d__instance(OBJ2,c__Object)
+				)
+			 |
+				~ (
+					p__d__instance(OBJ1,c__SelfConnectedObject)
+				)
+			 |
+				~ (
+					p__d__instance(X,c__SelfConnectedObject)
+				)
+			 |
+				~ (
+					p__orientation(OBJ1,OBJ2,c__Surrounded)
+				)
+			 |
+				~ (
+					p__side(X,OBJ1)
+				)
+			)
+		)
+	)
+).
+

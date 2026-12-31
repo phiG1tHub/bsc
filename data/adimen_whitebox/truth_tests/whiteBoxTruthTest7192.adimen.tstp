@@ -1,0 +1,72 @@
+fof( whiteBoxTruthTest7192, conjecture,
+	(?[P1,P2]: 
+		(
+			(
+				(
+					(?[G1,G2]: 
+						(
+							(
+								(
+									p__d__instance(G1,c__Woman)
+								)
+							 &
+								(
+									p__d__instance(G2,c__Man)
+								)
+							 &
+								(
+									p__grandmother(P1,G1)
+								)
+							 &
+								(
+									p__grandfather(P1,G2)
+								)
+							 &
+								(
+									p__grandmother(P2,G1)
+								)
+							 &
+								(
+									p__grandfather(P2,G2)
+								)
+							)
+						)
+					)
+				)
+			 &
+				(
+					(![M,F]: 
+						(
+							(
+								~ (
+									p__d__instance(M,c__Organism)
+								)
+							 |
+								~ (
+									p__d__instance(F,c__Organism)
+								)
+							 |
+								~ (
+									p__mother(P1,M)
+								)
+							 |
+								~ (
+									p__father(P1,F)
+								)
+							 |
+								~ (
+									p__mother(P2,M)
+								)
+							 |
+								~ (
+									p__father(P2,F)
+								)
+							)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest3384, conjecture,
+	(?[CHANGE]: 
+		(
+			~ (
+				p__d__instance(CHANGE,c__ShapeChange)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest6583, conjecture,
+	(?[NIGHT]: 
+		(
+			~ (
+				p__d__instance(NIGHT,c__NightTime)
+			)
+		)
+	)
+).
+

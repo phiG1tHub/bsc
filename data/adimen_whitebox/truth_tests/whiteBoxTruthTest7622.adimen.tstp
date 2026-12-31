@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest7622, conjecture,
+	(?[STEAM]: 
+		(
+			~ (
+				p__d__instance(STEAM,c__Steam)
+			)
+		)
+	)
+).
+

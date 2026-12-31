@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest2470, conjecture,
+	(?[DEMO,PERSON]: 
+		(
+			p__attends(DEMO,PERSON)
+		)
+	)
+).
+

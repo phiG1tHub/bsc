@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest7564, conjecture,
+	(?[OBJ,I]: 
+		(
+			(
+				~ (
+					p__d__instance(OBJ,c__Object)
+				)
+			 |
+				~ (
+					p__d__instance(I,c__Ironing)
+				)
+			 |
+				~ (
+					p__patient(I,OBJ)
+				)
+			)
+		)
+	)
+).
+

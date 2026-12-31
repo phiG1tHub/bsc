@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest4154, conjecture,
+	(?[F]: 
+		(
+			~ (
+				p__capability(c__Translocation,c__moves,F)
+			)
+		)
+	)
+).
+

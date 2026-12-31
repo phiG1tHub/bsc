@@ -1,0 +1,22 @@
+fof( whiteBoxTruthTest4774, conjecture,
+	(?[C,H,H2]: 
+		(
+			(
+				(
+					p__d__instance(H2,c__Agent)
+				)
+			 &
+				(
+					~ (
+						( H = H2 )
+					)
+				)
+			 &
+				(
+					p__possesses(H2,C)
+				)
+			)
+		)
+	)
+).
+

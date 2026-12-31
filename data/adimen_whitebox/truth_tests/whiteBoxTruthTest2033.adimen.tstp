@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest2033, conjecture,
+	(?[AGENT,ORG]: 
+		(
+			(
+				(
+					p__member(AGENT,ORG)
+				)
+			 &
+				(
+					p__d__instance(ORG,c__ReligiousOrganization)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest4884, conjecture,
+	(?[D]: 
+		(
+			(![S,M]: 
+				(
+					(
+						~ (
+							p__d__instance(S,c__Selling)
+						)
+					 |
+						~ (
+							p__agent(S,D)
+						)
+					 |
+						~ (
+							p__patient(S,M)
+						)
+					 |
+						~ (
+							p__d__instance(M,c__Medicine)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest0808, conjecture,
+	(?[NUMBER,INT1,INT2]: 
+		(
+			( NUMBER = f__DivisionFn2(INT1,INT2) )
+		)
+	)
+).
+

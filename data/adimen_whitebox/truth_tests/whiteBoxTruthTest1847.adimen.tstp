@@ -1,0 +1,22 @@
+fof( whiteBoxTruthTest1847, conjecture,
+	(?[HOLE1,HOLE2,OBJ]: 
+		(
+			(
+				(
+					p__d__instance(OBJ,c__Object)
+				)
+			 &
+				(
+					p__meetsSpatially(HOLE1,OBJ)
+				)
+			 &
+				(
+					~ (
+						p__meetsSpatially(HOLE2,OBJ)
+					)
+				)
+			)
+		)
+	)
+).
+

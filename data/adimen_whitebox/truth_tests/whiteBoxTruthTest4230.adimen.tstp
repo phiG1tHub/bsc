@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest4230, conjecture,
+	(?[AGENT,OBJECT]: 
+		(
+			(![CARRYING]: 
+				(
+					(
+						~ (
+							p__d__instance(CARRYING,c__Process)
+						)
+					 |
+						~ (
+							p__instrument(CARRYING,AGENT)
+						)
+					 |
+						~ (
+							p__patient(CARRYING,OBJECT)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

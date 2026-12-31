@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest0040, conjecture,
+	(?[PRED2]: 
+		(
+			p__d__instance(PRED2,c__Relation)
+		)
+	)
+).
+

@@ -1,0 +1,50 @@
+fof( whiteBoxTruthTest2166, conjecture,
+	(?[SUB]: 
+		(
+			(![PUT,REMOVE,OBJ1,OBJ2,PLACE]: 
+				(
+					(
+						~ (
+							p__d__instance(PLACE,c__Object)
+						)
+					 |
+						~ (
+							p__d__instance(PUT,c__Putting)
+						)
+					 |
+						~ (
+							p__d__instance(REMOVE,c__Removing)
+						)
+					 |
+						~ (
+							p__subProcess(PUT,SUB)
+						)
+					 |
+						~ (
+							p__subProcess(REMOVE,SUB)
+						)
+					 |
+						~ (
+							p__patient(REMOVE,OBJ1)
+						)
+					 |
+						~ (
+							p__origin(REMOVE,PLACE)
+						)
+					 |
+						~ (
+							p__patient(PUT,OBJ2)
+						)
+					 |
+						~ (
+							p__destination(PUT,PLACE)
+						)
+					 |
+						( OBJ1 = OBJ2 )
+					)
+				)
+			)
+		)
+	)
+).
+

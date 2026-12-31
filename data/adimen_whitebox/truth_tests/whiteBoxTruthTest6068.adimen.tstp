@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest6068, conjecture,
+	(?[PERIODICAL]: 
+		(
+			~ (
+				p__d__instance(PERIODICAL,c__Periodical)
+			)
+		)
+	)
+).
+

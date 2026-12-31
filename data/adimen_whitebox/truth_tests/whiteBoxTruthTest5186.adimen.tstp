@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest5186, conjecture,
+	(?[SUBSTANCE]: 
+		(
+			p__d__instance(SUBSTANCE,c__LiquidBodySubstance)
+		)
+	)
+).
+

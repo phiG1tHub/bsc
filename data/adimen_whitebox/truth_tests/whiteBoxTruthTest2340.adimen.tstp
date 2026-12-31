@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest2340, conjecture,
+	(?[SUBACT]: 
+		(
+			~ (
+				p__d__instance(SUBACT,c__Cutting)
+			)
+		)
+	)
+).
+

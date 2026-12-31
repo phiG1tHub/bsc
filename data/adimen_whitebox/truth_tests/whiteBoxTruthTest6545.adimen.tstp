@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest6545, conjecture,
+	(?[RECIPIENT,AWARD]: 
+		(
+			p__hasAward(RECIPIENT,AWARD)
+		)
+	)
+).
+

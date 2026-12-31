@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest0943, conjecture,
+	(?[SUBSET,SET,ELEMENT]: 
+		(
+			(
+				(
+					p__d__instance(SET,c__Set)
+				)
+			 &
+				(
+					p__d__instance(SUBSET,c__Set)
+				)
+			 &
+				(
+					p__subset(SUBSET,SET)
+				)
+			 &
+				(
+					p__element(ELEMENT,SUBSET)
+				)
+			)
+		)
+	)
+).
+

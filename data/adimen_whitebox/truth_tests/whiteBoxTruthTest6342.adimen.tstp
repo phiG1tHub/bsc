@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest6342, conjecture,
+	(?[AGENT,ESCAPE]: 
+		(
+			(![CONFINE]: 
+				(
+					(
+						~ (
+							p__d__instance(CONFINE,c__Confining)
+						)
+					 |
+						~ (
+							p__patient(CONFINE,AGENT)
+						)
+					 |
+						~ (
+							p__meetsTemporally(f__WhenFn1(CONFINE),f__WhenFn1(ESCAPE))
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

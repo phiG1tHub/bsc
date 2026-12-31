@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest1079, conjecture,
+	(?[PATH,SUM]: 
+		(
+			( f__PathWeightFn1(PATH) = SUM )
+		)
+	)
+).
+

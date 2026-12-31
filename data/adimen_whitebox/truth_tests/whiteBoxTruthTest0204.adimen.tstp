@@ -1,0 +1,36 @@
+fof( whiteBoxTruthTest0204, conjecture,
+	(?[OBJ1,OBJ2]: 
+		(
+			(
+				~ (
+					p__d__instance(OBJ1,c__Object)
+				)
+			 |
+				~ (
+					p__d__instance(OBJ2,c__Object)
+				)
+			 |
+				(?[PART]: 
+					(
+						(
+							(
+								p__d__instance(PART,c__Object)
+							)
+						 &
+							(
+								p__overlapsSpatially(PART,OBJ1)
+							)
+						 &
+							(
+								~ (
+									p__overlapsSpatially(PART,OBJ2)
+								)
+							)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

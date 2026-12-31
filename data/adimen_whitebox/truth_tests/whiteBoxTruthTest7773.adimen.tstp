@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest7773, conjecture,
+	(?[X]: 
+		(
+			(![BAR]: 
+				(
+					(
+						~ (
+							p__d__instance(BAR,c__Tavern)
+						)
+					 |
+						~ (
+							p__located(BAR,X)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

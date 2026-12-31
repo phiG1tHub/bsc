@@ -1,0 +1,14 @@
+{
+  "name": "Clause Selection (NVIDIA)",
+  "build": {
+    "dockerfile": "../Dockerfile",
+    "context": "..",
+    "target": "uv",
+    "options": ["--platform=linux/amd64"]
+  },
+  "runArgs": [
+    "--platform=linux/amd64",
+    "--gpus=all",
+    "--add-host=host.docker.internal:host-gateway"
+  ]
+}

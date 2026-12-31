@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest3889, conjecture,
+	(?[O]: 
+		(
+			(
+				~ (
+					p__d__instance(O,c__SelfConnectedObject)
+				)
+			 |
+				~ (
+					p__attribute(O,c__LevelShape)
+				)
+			)
+		)
+	)
+).
+

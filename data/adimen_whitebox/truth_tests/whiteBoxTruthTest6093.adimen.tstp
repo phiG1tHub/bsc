@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest6093, conjecture,
+	(?[LOOKING]: 
+		(
+			p__d__instance(LOOKING,c__Looking)
+		)
+	)
+).
+

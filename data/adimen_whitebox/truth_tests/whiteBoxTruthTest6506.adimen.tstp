@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest6506, conjecture,
+	(?[E]: 
+		(
+			p__d__instance(E,c__Execution)
+		)
+	)
+).
+

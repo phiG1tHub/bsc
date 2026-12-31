@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest0255, conjecture,
+	(?[ATOM,NUCLEUS1,NUCLEUS2]: 
+		(
+			(
+				(
+					p__d__instance(ATOM,c__Atom)
+				)
+			 &
+				(
+					p__part(NUCLEUS1,ATOM)
+				)
+			 &
+				(
+					p__part(NUCLEUS2,ATOM)
+				)
+			 &
+				(
+					p__d__instance(NUCLEUS1,c__AtomicNucleus)
+				)
+			 &
+				(
+					p__d__instance(NUCLEUS2,c__AtomicNucleus)
+				)
+			)
+		)
+	)
+).
+

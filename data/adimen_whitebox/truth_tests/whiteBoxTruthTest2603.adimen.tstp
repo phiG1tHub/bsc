@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest2603, conjecture,
+	(?[TOUCH]: 
+		(
+			p__d__instance(TOUCH,c__Touching)
+		)
+	)
+).
+

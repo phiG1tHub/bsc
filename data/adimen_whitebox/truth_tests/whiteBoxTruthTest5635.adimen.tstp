@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest5635, conjecture,
+	(?[N1,N2,N3,QUANT]: 
+		(
+			( QUANT = f__MultiplicationFn2(f__MeasureFn2(N1,c__FootLength),f__MultiplicationFn2(f__MeasureFn2(N2,c__FootLength),f__MeasureFn2(N3,c__FootLength))) )
+		)
+	)
+).
+

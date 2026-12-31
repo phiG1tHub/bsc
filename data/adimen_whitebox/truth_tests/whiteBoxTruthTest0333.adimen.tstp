@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest0333, conjecture,
+	(?[AGENT]: 
+		(
+			p__d__instance(AGENT,c__Machine)
+		)
+	)
+).
+

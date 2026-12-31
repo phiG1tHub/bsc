@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest5714, conjecture,
+	(?[ENTITY]: 
+		(
+			p__property(ENTITY,c__Promise)
+		)
+	)
+).
+

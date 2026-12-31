@@ -1,0 +1,32 @@
+fof( whiteBoxTruthTest4164, conjecture,
+	(?[X]: 
+		(
+			(![BED1,BED2]: 
+				(
+					(
+						~ (
+							p__d__instance(BED1,c__SingleBed)
+						)
+					 |
+						~ (
+							p__d__instance(BED2,c__SingleBed)
+						)
+					 |
+						~ (
+							p__part(BED1,X)
+						)
+					 |
+						~ (
+							p__part(BED2,X)
+						)
+					 |
+						~ (
+							p__orientation(BED1,BED2,c__Above)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

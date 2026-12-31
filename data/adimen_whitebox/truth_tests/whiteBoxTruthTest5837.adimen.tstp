@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest5837, conjecture,
+	(?[PROG]: 
+		(
+			~ (
+				p__d__instance(PROG,c__PerformanceProgram)
+			)
+		)
+	)
+).
+

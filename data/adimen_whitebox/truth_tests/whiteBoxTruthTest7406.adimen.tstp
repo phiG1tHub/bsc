@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest7406, conjecture,
+	(?[P,L]: 
+		(
+			p__deathplace(P,L)
+		)
+	)
+).
+

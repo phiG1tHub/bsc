@@ -1,0 +1,42 @@
+fof( whiteBoxTruthTest6391, conjecture,
+	(?[POUR,LIQUID,CONTAINER1,CONTAINER2]: 
+		(
+			(
+				(
+					p__origin(POUR,CONTAINER1)
+				)
+			 &
+				(
+					p__destination(POUR,CONTAINER2)
+				)
+			 &
+				(
+					p__d__instance(CONTAINER1,c__Container)
+				)
+			 &
+				(
+					p__d__instance(CONTAINER2,c__Container)
+				)
+			 &
+				(
+					~ (
+						( CONTAINER1 = CONTAINER2 )
+					)
+				)
+			 &
+				(
+					p__patient(POUR,LIQUID)
+				)
+			 &
+				(
+					p__attribute(LIQUID,c__Liquid)
+				)
+			 &
+				(
+					p__d__instance(LIQUID,c__Substance)
+				)
+			)
+		)
+	)
+).
+

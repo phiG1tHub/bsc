@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest1146, conjecture,
+	(?[NUMBER,UNIT,QUANT]: 
+		(
+			(
+				(
+					p__d__instance(NUMBER,c__RealNumber)
+				)
+			 &
+				(
+					p__d__instance(QUANT,c__PhysicalQuantity)
+				)
+			 &
+				(
+					( f__MeasureFn2(NUMBER,UNIT) = QUANT )
+				)
+			 &
+				(
+					p__d__instance(UNIT,c__UnitOfLength)
+				)
+			)
+		)
+	)
+).
+

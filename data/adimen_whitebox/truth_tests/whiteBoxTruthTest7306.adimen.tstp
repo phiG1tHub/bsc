@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest7306, conjecture,
+	(?[INTERVAL,AGENT,ARREST,TIME]: 
+		(
+			(
+				(
+					p__d__instance(TIME,c__TimeInterval)
+				)
+			 &
+				(
+					p__time(ARREST,TIME)
+				)
+			 &
+				(
+					p__earlier(TIME,INTERVAL)
+				)
+			 &
+				(
+					p__d__instance(ARREST,c__PlacingUnderArrest)
+				)
+			 &
+				(
+					p__arrested(ARREST,AGENT)
+				)
+			)
+		)
+	)
+).
+

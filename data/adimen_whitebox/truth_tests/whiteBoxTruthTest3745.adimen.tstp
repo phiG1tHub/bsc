@@ -1,0 +1,32 @@
+fof( whiteBoxTruthTest3745, conjecture,
+	(?[SHOWER,X,FLOOR]: 
+		(
+			(
+				(
+					p__d__instance(X,c__Object)
+				)
+			 &
+				(
+					(
+						p__d__instance(X,c__Wall)
+					 |
+						p__d__instance(X,c__Ceiling)
+					)
+				)
+			 &
+				(
+					p__connected(SHOWER,X)
+				)
+			 &
+				(
+					p__d__instance(FLOOR,c__Floor)
+				)
+			 &
+				(
+					p__orientation(SHOWER,FLOOR,c__Above)
+				)
+			)
+		)
+	)
+).
+

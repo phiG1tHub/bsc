@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest6549, conjecture,
+	(?[P,PERF,L]: 
+		(
+			(
+				(
+					p__d__instance(PERF,c__Performance)
+				)
+			 &
+				(
+					p__agent(PERF,P)
+				)
+			 &
+				(
+					p__d__instance(L,c__Laughing)
+				)
+			 &
+				(
+					p__causes(PERF,L)
+				)
+			)
+		)
+	)
+).
+

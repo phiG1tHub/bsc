@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest5428, conjecture,
+	(?[O,S]: 
+		(
+			~ (
+				p__secretesSubstance(O,S)
+			)
+		)
+	)
+).
+

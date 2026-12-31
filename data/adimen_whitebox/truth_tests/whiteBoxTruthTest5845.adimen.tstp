@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest5845, conjecture,
+	(?[MOVIE]: 
+		(
+			p__d__instance(MOVIE,c__MotionPicture)
+		)
+	)
+).
+

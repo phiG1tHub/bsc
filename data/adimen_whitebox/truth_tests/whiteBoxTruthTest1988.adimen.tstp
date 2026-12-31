@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest1988, conjecture,
+	(?[DISEASE]: 
+		(
+			~ (
+				p__d__instance(DISEASE,c__DiseaseOrSyndrome)
+			)
+		)
+	)
+).
+

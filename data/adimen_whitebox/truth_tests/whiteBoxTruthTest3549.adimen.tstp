@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest3549, conjecture,
+	(?[ARGUE,STATEMENT,ARGUMENT]: 
+		(
+			(
+				(
+					p__patient(ARGUE,STATEMENT)
+				)
+			 &
+				(
+					p__d__instance(STATEMENT,c__Statement)
+				)
+			 &
+				(
+					p__containsInformation(STATEMENT,ARGUMENT)
+				)
+			 &
+				(
+					p__d__instance(ARGUMENT,c__Argument)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest6944, conjecture,
+	(?[X]: 
+		(
+			(![PROC]: 
+				(
+					(
+						~ (
+							p__d__instance(PROC,c__IntentionalProcess)
+						)
+					 |
+						~ (
+							p__result(PROC,X)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

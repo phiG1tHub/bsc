@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest1486, conjecture,
+	(?[TIME,PHYS]: 
+		(
+			~ (
+				p__temporallyBetweenOrEqual(f__BeginFn1(f__WhenFn1(PHYS)),TIME,f__EndFn1(f__WhenFn1(PHYS)))
+			)
+		)
+	)
+).
+

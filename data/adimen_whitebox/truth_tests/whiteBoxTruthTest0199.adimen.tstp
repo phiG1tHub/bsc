@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest0199, conjecture,
+	(?[OBJ2,PART]: 
+		(
+			~ (
+				p__overlapsSpatially(PART,OBJ2)
+			)
+		)
+	)
+).
+

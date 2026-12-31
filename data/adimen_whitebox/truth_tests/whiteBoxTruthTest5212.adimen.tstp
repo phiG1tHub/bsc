@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest5212, conjecture,
+	(?[BEVERAGE]: 
+		(
+			(![REMOVE,WATER]: 
+				(
+					(
+						~ (
+							p__d__instance(REMOVE,c__Removing)
+						)
+					 |
+						~ (
+							p__patient(REMOVE,WATER)
+						)
+					 |
+						~ (
+							p__d__instance(WATER,c__Water)
+						)
+					 |
+						~ (
+							p__origin(REMOVE,BEVERAGE)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

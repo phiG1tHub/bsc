@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest6260, conjecture,
+	(?[DS,S]: 
+		(
+			~ (
+				p__student(S,DS)
+			)
+		)
+	)
+).
+

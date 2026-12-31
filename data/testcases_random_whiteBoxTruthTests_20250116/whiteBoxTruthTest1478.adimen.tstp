@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest1478, conjecture,
+	(?[POINT1,POINT2,POINT3]: 
+		(
+			(
+				~ (
+					p__beforeOrEqual(POINT1,POINT2)
+				)
+			 |
+				~ (
+					p__beforeOrEqual(POINT2,POINT3)
+				)
+			)
+		)
+	)
+).
+

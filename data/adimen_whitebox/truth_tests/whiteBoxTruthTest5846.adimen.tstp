@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest5846, conjecture,
+	(?[MOVIE,S]: 
+		(
+			(
+				(
+					p__d__instance(MOVIE,c__ContentBearingPhysical)
+				)
+			 &
+				(
+					p__d__instance(S,c__MotionPictureScene)
+				)
+			)
+		)
+	)
+).
+

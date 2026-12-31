@@ -1,0 +1,32 @@
+fof( whiteBoxTruthTest7297, conjecture,
+	(?[AGENT,MEMBER,ARREST]: 
+		(
+			(
+				(
+					p__d__instance(MEMBER,c__SelfConnectedObject)
+				)
+			 &
+				(
+					p__d__instance(MEMBER,c__Agent)
+				)
+			 &
+				(
+					p__d__instance(ARREST,c__PlacingUnderArrest)
+				)
+			 &
+				(
+					p__arrested(ARREST,AGENT)
+				)
+			 &
+				(
+					p__d__instance(AGENT,c__GroupOfPeople)
+				)
+			 &
+				(
+					p__member(MEMBER,AGENT)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest5061, conjecture,
+	(?[FOG,LAND]: 
+		(
+			(
+				(
+					p__d__instance(LAND,c__LandArea)
+				)
+			 &
+				(
+					p__meetsSpatially(FOG,LAND)
+				)
+			)
+		)
+	)
+).
+

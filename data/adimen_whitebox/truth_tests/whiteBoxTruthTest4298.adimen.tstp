@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest4298, conjecture,
+	(?[RECTANGLE,ANGLE]: 
+		(
+			(
+				(
+					p__d__instance(ANGLE,c__TwoDimensionalAngle)
+				)
+			 &
+				(
+					p__d__instance(RECTANGLE,c__Rectangle)
+				)
+			 &
+				(
+					p__angleOfFigure(ANGLE,RECTANGLE)
+				)
+			)
+		)
+	)
+).
+

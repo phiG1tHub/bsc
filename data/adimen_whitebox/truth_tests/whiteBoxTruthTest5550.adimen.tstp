@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest5550, conjecture,
+	(?[NOD,HEAD]: 
+		(
+			(
+				(
+					p__d__instance(NOD,c__Nodding)
+				)
+			 &
+				(
+					p__patient(NOD,HEAD)
+				)
+			)
+		)
+	)
+).
+

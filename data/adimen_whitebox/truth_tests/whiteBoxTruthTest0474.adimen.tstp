@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest0474, conjecture,
+	(?[R]: 
+		(
+			~ (
+				p__subrelation(R,c__involvedInEvent)
+			)
+		)
+	)
+).
+

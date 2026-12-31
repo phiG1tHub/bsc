@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest0930, conjecture,
+	(?[INT]: 
+		(
+			p__greaterThan(INT,f__PredecessorFn1(INT))
+		)
+	)
+).
+

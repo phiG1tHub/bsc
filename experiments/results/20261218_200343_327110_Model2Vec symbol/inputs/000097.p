@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest0655, conjecture,
+	(?[AGENT,OBJ,PROCESS]: 
+		(
+			(
+				(
+					p__d__instance(PROCESS,c__Process)
+				)
+			 &
+				(
+					p__agent(PROCESS,AGENT)
+				)
+			 &
+				(
+					p__resource(PROCESS,OBJ)
+				)
+			)
+		)
+	)
+).
+include('../../symbol_meaning_proof_guidance/similarity_for_conjecture/adimen.sumo.tstp').

@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest7568, conjecture,
+	(?[I]: 
+		(
+			p__d__instance(I,c__Ironing)
+		)
+	)
+).
+

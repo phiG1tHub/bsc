@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest3334, conjecture,
+	(?[FORMULA,AGENT2]: 
+		(
+			~ (
+				p__holdsObligation(FORMULA,AGENT2)
+			)
+		)
+	)
+).
+

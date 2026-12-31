@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest5045, conjecture,
+	(?[BRASS]: 
+		(
+			~ (
+				p__d__instance(BRASS,c__Brass)
+			)
+		)
+	)
+).
+

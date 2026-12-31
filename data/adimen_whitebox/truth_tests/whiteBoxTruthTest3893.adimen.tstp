@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest3893, conjecture,
+	(?[O]: 
+		(
+			p__attribute(O,c__LevelShape)
+		)
+	)
+).
+

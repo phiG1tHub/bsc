@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest4378, conjecture,
+	(?[PERSON,HAT]: 
+		(
+			(![HEAD]: 
+				(
+					(
+						~ (
+							p__d__instance(HEAD,c__Head)
+						)
+					 |
+						~ (
+							p__part(HEAD,PERSON)
+						)
+					 |
+						~ (
+							p__meetsSpatially(HAT,HEAD)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

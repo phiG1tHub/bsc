@@ -1,0 +1,44 @@
+fof( whiteBoxTruthTest0999, conjecture,
+	(?[GRAPH,NODE2,NODE1,ARC,PATH]: 
+		(
+			(
+				p__links(NODE1,NODE2,ARC)
+			 |
+				(
+					(
+						p__subGraph(PATH,GRAPH)
+					)
+				 &
+					(
+						p__d__instance(PATH,c__GraphPath)
+					)
+				 &
+					(
+						(
+							(
+								(
+									( f__BeginNodeFn1(PATH) = NODE1 )
+								)
+							 &
+								(
+									( f__EndNodeFn1(PATH) = NODE2 )
+								)
+							)
+						 |
+							(
+								(
+									( f__BeginNodeFn1(PATH) = NODE2 )
+								)
+							 &
+								(
+									( f__EndNodeFn1(PATH) = NODE1 )
+								)
+							)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

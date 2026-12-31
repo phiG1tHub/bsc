@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest2649, conjecture,
+	(?[FREEZE]: 
+		(
+			~ (
+				p__d__instance(FREEZE,c__Freezing)
+			)
+		)
+	)
+).
+

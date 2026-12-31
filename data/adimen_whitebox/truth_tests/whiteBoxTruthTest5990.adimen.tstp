@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest5990, conjecture,
+	(?[ROOF]: 
+		(
+			~ (
+				p__d__instance(ROOF,c__Roof)
+			)
+		)
+	)
+).
+

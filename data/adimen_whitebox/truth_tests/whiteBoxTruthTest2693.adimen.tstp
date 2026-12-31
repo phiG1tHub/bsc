@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest2693, conjecture,
+	(?[STATE,LAND]: 
+		(
+			(
+				(
+					p__d__instance(LAND,c__StateOrProvince)
+				)
+			 &
+				(
+					p__properPart(STATE,LAND)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest0833, conjecture,
+	(?[NUMBER,INT,OTHERINT]: 
+		(
+			(
+				(
+					p__d__instance(OTHERINT,c__Integer)
+				)
+			 &
+				(
+					p__lessThanOrEqualTo(OTHERINT,NUMBER)
+				)
+			 &
+				(
+					p__greaterThan(OTHERINT,INT)
+				)
+			)
+		)
+	)
+).
+

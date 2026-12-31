@@ -1,0 +1,30 @@
+fof( whiteBoxTruthTest2328, conjecture,
+	(?[BIO]: 
+		(
+			(
+				(
+					~ (
+						p__d__instance(BIO,c__Organism)
+					)
+				)
+			 &
+				(
+					(![ORG]: 
+						(
+							(
+								~ (
+									p__d__instance(ORG,c__Organism)
+								)
+							 |
+								~ (
+									p__part(BIO,ORG)
+								)
+							)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

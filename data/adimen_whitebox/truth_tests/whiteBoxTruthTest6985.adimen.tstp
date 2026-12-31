@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest6985, conjecture,
+	(?[B,C,M]: 
+		(
+			(
+				(
+					p__d__instance(C,c__Cooking)
+				)
+			 &
+				(
+					p__resource(C,M)
+				)
+			 &
+				(
+					p__d__instance(M,c__Milk)
+				)
+			 &
+				(
+					p__result(C,B)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest5411, conjecture,
+	(?[EAR]: 
+		(
+			~ (
+				p__d__instance(EAR,c__Ear)
+			)
+		)
+	)
+).
+

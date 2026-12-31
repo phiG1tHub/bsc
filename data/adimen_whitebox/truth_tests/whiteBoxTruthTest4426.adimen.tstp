@@ -1,0 +1,34 @@
+fof( whiteBoxTruthTest4426, conjecture,
+	(?[S]: 
+		(
+			(![C]: 
+				(
+					(
+						~ (
+							p__d__instance(C,c__Object)
+						)
+					 |
+						~ (
+							p__part(S,C)
+						)
+					 |
+						(
+							(
+								~ (
+									p__d__instance(C,c__Shirt)
+								)
+							)
+						 &
+							(
+								~ (
+									p__d__instance(C,c__Coat)
+								)
+							)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

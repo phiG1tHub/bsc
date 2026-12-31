@@ -1,0 +1,54 @@
+fof( whiteBoxTruthTest4824, conjecture,
+	(?[BROOD]: 
+		(
+			(![TIME]: 
+				(
+					(
+						~ (
+							p__d__instance(TIME,c__TimeInterval)
+						)
+					 |
+						(?[MEMBER]: 
+							(
+								(
+									(
+										p__d__instance(MEMBER,c__SelfConnectedObject)
+									)
+								 &
+									(
+										p__d__instance(MEMBER,c__Agent)
+									)
+								 &
+									(
+										p__member(MEMBER,BROOD)
+									)
+								 &
+									(
+										(![BIRTH]: 
+											(
+												(
+													~ (
+														p__d__instance(BIRTH,c__Birth)
+													)
+												 |
+													~ (
+														p__experiencer(BIRTH,MEMBER)
+													)
+												 |
+													~ (
+														( TIME = f__WhenFn1(BIRTH) )
+													)
+												)
+											)
+										)
+									)
+								)
+							)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

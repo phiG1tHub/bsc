@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest4986, conjecture,
+	(?[N]: 
+		(
+			~ (
+				p__d__instance(N,c__Nitrogen)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest5456, conjecture,
+	(?[N]: 
+		(
+			(![D]: 
+				(
+					(
+						~ (
+							p__d__instance(D,c__DigitAppendage)
+						)
+					 |
+						~ (
+							p__part(N,D)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

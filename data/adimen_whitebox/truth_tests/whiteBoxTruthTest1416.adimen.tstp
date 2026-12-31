@@ -1,0 +1,40 @@
+fof( whiteBoxTruthTest1416, conjecture,
+	(?[INTERVAL,POINT,OTHERPOINT]: 
+		(
+			(
+				(
+					p__d__instance(INTERVAL,c__TimeInterval)
+				)
+			 &
+				(
+					p__d__instance(POINT,c__TimePoint)
+				)
+			 &
+				(
+					( f__BeginFn1(INTERVAL) = POINT )
+				)
+			 &
+				(
+					p__d__instance(OTHERPOINT,c__TimePoint)
+				)
+			 &
+				(
+					p__temporalPart(OTHERPOINT,INTERVAL)
+				)
+			 &
+				(
+					~ (
+						( OTHERPOINT = POINT )
+					)
+				)
+			 &
+				(
+					~ (
+						( OTHERPOINT = c__NegativeInfinity )
+					)
+				)
+			)
+		)
+	)
+).
+

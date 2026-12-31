@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest5262, conjecture,
+	(?[TRANSFER]: 
+		(
+			(![LUNG]: 
+				(
+					(
+						~ (
+							p__d__instance(LUNG,c__Lung)
+						)
+					 |
+						~ (
+							p__destination(TRANSFER,LUNG)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

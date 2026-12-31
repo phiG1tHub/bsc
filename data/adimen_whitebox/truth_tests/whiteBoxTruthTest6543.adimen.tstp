@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest6543, conjecture,
+	(?[RECIPIENT,AWARD,A]: 
+		(
+			(
+				(
+					p__d__instance(A,c__Awarding)
+				)
+			 &
+				(
+					p__destination(A,RECIPIENT)
+				)
+			 &
+				(
+					p__patient(A,AWARD)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest7313, conjecture,
+	(?[TRANSPORT,VEHICLE]: 
+		(
+			(
+				(
+					p__d__instance(VEHICLE,c__TransportationDevice)
+				)
+			 &
+				(
+					p__d__instance(TRANSPORT,c__TransportViaRoadVehicle)
+				)
+			 &
+				(
+					p__conveyance(TRANSPORT,VEHICLE)
+				)
+			)
+		)
+	)
+).
+

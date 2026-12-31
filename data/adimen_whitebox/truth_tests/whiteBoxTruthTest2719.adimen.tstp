@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest2719, conjecture,
+	(?[BACTERIUM,OBJ]: 
+		(
+			(
+				~ (
+					p__d__instance(OBJ,c__Object)
+				)
+			 |
+				~ (
+					p__d__instance(BACTERIUM,c__Bacterium)
+				)
+			 |
+				~ (
+					p__inhabits(BACTERIUM,OBJ)
+				)
+			)
+		)
+	)
+).
+

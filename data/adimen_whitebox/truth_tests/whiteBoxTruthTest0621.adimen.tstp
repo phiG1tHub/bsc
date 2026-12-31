@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest0621, conjecture,
+	(?[P1,P2]: 
+		(
+			p__earlier(f__WhenFn1(P1),f__WhenFn1(P2))
+		)
+	)
+).
+

@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest4661, conjecture,
+	(?[L,U]: 
+		(
+			p__landlord(L,U)
+		)
+	)
+).
+

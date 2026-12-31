@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest4851, conjecture,
+	(?[CO]: 
+		(
+			~ (
+				p__d__instance(CO,c__CommunicationOrganization)
+			)
+		)
+	)
+).
+

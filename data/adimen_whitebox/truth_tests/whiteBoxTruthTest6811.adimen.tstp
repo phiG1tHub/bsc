@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest6811, conjecture,
+	(?[COPY]: 
+		(
+			p__d__instance(COPY,c__Copying)
+		)
+	)
+).
+

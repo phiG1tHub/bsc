@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest1582, conjecture,
+	(?[WEEK]: 
+		(
+			~ (
+				p__d__instance(WEEK,c__Week)
+			)
+		)
+	)
+).
+

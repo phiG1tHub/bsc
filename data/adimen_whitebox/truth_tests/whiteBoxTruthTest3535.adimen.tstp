@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest3535, conjecture,
+	(?[THREATEN]: 
+		(
+			p__d__instance(THREATEN,c__Threatening)
+		)
+	)
+).
+

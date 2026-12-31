@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest2462, conjecture,
+	(?[DISSEMINATE]: 
+		(
+			~ (
+				p__d__instance(DISSEMINATE,c__Disseminating)
+			)
+		)
+	)
+).
+

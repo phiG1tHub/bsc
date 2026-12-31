@@ -1,0 +1,26 @@
+fof( whiteBoxTruthTest5513, conjecture,
+	(?[FACE,CHIN,PART]: 
+		(
+			(
+				~ (
+					p__d__instance(FACE,c__Object)
+				)
+			 |
+				~ (
+					p__d__instance(PART,c__Object)
+				)
+			 |
+				~ (
+					p__d__instance(CHIN,c__Chin)
+				)
+			 |
+				~ (
+					p__part(PART,FACE)
+				)
+			 |
+				p__part(PART,CHIN)
+			)
+		)
+	)
+).
+

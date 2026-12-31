@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest7777, conjecture,
+	(?[OBJ]: 
+		(
+			~ (
+				p__conforms(OBJ,c__AmericansWithDisabilitiesAct)
+			)
+		)
+	)
+).
+

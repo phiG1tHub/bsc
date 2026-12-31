@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest5022, conjecture,
+	(?[SOLUTION]: 
+		(
+			~ (
+				p__d__instance(SOLUTION,c__SalineSolution)
+			)
+		)
+	)
+).
+

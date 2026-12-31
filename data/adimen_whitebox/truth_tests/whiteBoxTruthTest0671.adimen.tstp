@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest0671, conjecture,
+	(?[PROC,AGENT]: 
+		(
+			p__hasSkill(PROC,AGENT)
+		)
+	)
+).
+

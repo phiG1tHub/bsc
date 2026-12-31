@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest6077, conjecture,
+	(?[EXPLOSION,PROC]: 
+		(
+			(
+				(
+					p__d__instance(PROC,c__ChemicalProcess)
+				)
+			 &
+				(
+					p__causes(PROC,EXPLOSION)
+				)
+			)
+		)
+	)
+).
+

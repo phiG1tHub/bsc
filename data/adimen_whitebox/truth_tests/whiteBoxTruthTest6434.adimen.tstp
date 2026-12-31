@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest6434, conjecture,
+	(?[LAND]: 
+		(
+			(![CRAFT,AREA]: 
+				(
+					(
+						~ (
+							p__d__instance(CRAFT,c__LandVehicle)
+						)
+					 |
+						~ (
+							p__d__instance(AREA,c__LandArea)
+						)
+					 |
+						~ (
+							p__instrument(LAND,CRAFT)
+						)
+					 |
+						~ (
+							p__located(CRAFT,AREA)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

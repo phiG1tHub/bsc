@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest2214, conjecture,
+	(?[FUND]: 
+		(
+			(![MONEY]: 
+				(
+					(
+						~ (
+							p__d__instance(MONEY,c__Currency)
+						)
+					 |
+						~ (
+							p__patient(FUND,MONEY)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

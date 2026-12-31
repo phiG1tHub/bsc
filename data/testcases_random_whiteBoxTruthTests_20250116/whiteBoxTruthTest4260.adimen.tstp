@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest4260, conjecture,
+	(?[B]: 
+		(
+			~ (
+				p__material(c__Clay,B)
+			)
+		)
+	)
+).
+

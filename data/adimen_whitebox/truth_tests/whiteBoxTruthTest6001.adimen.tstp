@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest6001, conjecture,
+	(?[BALCONY,WALL,LANDAREA]: 
+		(
+			(
+				(
+					p__d__instance(WALL,c__Object)
+				)
+			 &
+				(
+					p__meetsSpatially(WALL,BALCONY)
+				)
+			 &
+				(
+					p__d__instance(LANDAREA,c__LandArea)
+				)
+			 &
+				(
+					p__located(WALL,LANDAREA)
+				)
+			 &
+				(
+					p__orientation(BALCONY,LANDAREA,c__Above)
+				)
+			)
+		)
+	)
+).
+

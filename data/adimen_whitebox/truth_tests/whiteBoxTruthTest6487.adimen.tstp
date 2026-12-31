@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest6487, conjecture,
+	(?[T,A]: 
+		(
+			(
+				(
+					p__d__instance(A,c__Agriculture)
+				)
+			 &
+				(
+					p__subProcess(T,A)
+				)
+			)
+		)
+	)
+).
+

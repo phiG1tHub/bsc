@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest2936, conjecture,
+	(?[ARTIFACT2]: 
+		(
+			~ (
+				p__d__subclass(ARTIFACT2,c__Artifact)
+			)
+		)
+	)
+).
+

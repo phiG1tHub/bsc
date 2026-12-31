@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest7423, conjecture,
+	(?[S1,L1]: 
+		(
+			~ (
+				( L1 = f__StringLengthFn1(S1) )
+			)
+		)
+	)
+).
+

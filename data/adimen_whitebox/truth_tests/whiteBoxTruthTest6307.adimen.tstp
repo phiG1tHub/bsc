@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest6307, conjecture,
+	(?[SS]: 
+		(
+			~ (
+				p__d__instance(SS,c__SportServe)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest7733, conjecture,
+	(?[X]: 
+		(
+			~ (
+				p__refers(c__History,X)
+			)
+		)
+	)
+).
+

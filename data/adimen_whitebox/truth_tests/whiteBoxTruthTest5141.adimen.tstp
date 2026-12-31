@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest5141, conjecture,
+	(?[TUMOR,PART]: 
+		(
+			(
+				~ (
+					p__d__subclass(PART,c__Substance)
+				)
+			 |
+				~ (
+					p__d__instance(TUMOR,c__Tumor)
+				)
+			 |
+				~ (
+					p__material(PART,TUMOR)
+				)
+			)
+		)
+	)
+).
+

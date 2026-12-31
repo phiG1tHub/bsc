@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest1956, conjecture,
+	(?[CHILD,PARENT]: 
+		(
+			~ (
+				p__parent(CHILD,PARENT)
+			)
+		)
+	)
+).
+

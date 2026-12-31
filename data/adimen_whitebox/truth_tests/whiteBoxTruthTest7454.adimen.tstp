@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest7454, conjecture,
+	(?[LANG,STR,PLACE]: 
+		(
+			p__canonicalPlaceName(PLACE,LANG,STR)
+		)
+	)
+).
+

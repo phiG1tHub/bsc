@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest3087, conjecture,
+	(?[PARENT,CHILD,CLASS]: 
+		(
+			(
+				~ (
+					p__d__instance(PARENT,c__Organism)
+				)
+			 |
+				~ (
+					p__d__instance(CHILD,c__Organism)
+				)
+			 |
+				~ (
+					p__parent(CHILD,PARENT)
+				)
+			 |
+				~ (
+					p__d__subclass(CLASS,c__Organism)
+				)
+			 |
+				~ (
+					p__d__instance(PARENT,CLASS)
+				)
+			)
+		)
+	)
+).
+

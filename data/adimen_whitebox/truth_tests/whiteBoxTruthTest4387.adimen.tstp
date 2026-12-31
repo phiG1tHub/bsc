@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest4387, conjecture,
+	(?[H,T,L]: 
+		(
+			(
+				(
+					p__d__instance(L,c__Leg)
+				)
+			 &
+				(
+					p__part(L,H)
+				)
+			 &
+				(
+					p__contains(T,L)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest3428, conjecture,
+	(?[AMBULATE,AGENT]: 
+		(
+			(
+				(
+					p__d__instance(AGENT,c__Agent)
+				)
+			 &
+				(
+					p__d__instance(AMBULATE,c__Ambulating)
+				)
+			 &
+				(
+					p__agent(AMBULATE,AGENT)
+				)
+			)
+		)
+	)
+).
+

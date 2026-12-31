@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest2372, conjecture,
+	(?[SEPARATE]: 
+		(
+			p__d__instance(SEPARATE,c__Separating)
+		)
+	)
+).
+

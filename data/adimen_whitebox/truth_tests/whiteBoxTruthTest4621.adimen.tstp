@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest4621, conjecture,
+	(?[MEAS]: 
+		(
+			p__d__instance(MEAS,c__ConstantQuantity)
+		)
+	)
+).
+

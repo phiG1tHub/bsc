@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest7018, conjecture,
+	(?[X]: 
+		(
+			(![CHEM]: 
+				(
+					(
+						~ (
+							p__d__instance(CHEM,c__Substance)
+						)
+					 |
+						~ (
+							p__instrument(X,CHEM)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

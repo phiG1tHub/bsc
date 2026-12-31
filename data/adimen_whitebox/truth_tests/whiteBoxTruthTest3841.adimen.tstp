@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest3841, conjecture,
+	(?[RADAR]: 
+		(
+			p__capability(c__RadiatingElectromagnetic,c__agent,RADAR)
+		)
+	)
+).
+

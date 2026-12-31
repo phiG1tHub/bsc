@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest6022, conjecture,
+	(?[AREA]: 
+		(
+			(![SEAT]: 
+				(
+					(
+						~ (
+							p__d__instance(SEAT,c__Seat)
+						)
+					 |
+						~ (
+							p__located(SEAT,AREA)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest0703, conjecture,
+	(?[REGION,OBJ]: 
+		(
+			p__exactlyLocated(OBJ,REGION)
+		)
+	)
+).
+

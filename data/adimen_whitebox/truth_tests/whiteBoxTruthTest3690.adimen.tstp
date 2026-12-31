@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest3690, conjecture,
+	(?[PP]: 
+		(
+			p__d__instance(PP,c__PetroleumProduct)
+		)
+	)
+).
+

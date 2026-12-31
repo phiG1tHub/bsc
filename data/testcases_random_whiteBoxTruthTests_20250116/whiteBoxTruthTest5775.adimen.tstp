@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest5775, conjecture,
+	(?[SENTENCE]: 
+		(
+			p__d__instance(SENTENCE,c__Order)
+		)
+	)
+).
+

@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest0743, conjecture,
+	(?[CLASS1,CLASS2]: 
+		(
+			p__equivalentContentClass(CLASS1,CLASS2)
+		)
+	)
+).
+

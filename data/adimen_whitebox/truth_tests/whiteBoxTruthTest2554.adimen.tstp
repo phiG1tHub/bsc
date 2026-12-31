@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest2554, conjecture,
+	(?[MOVE]: 
+		(
+			(![CONTEST]: 
+				(
+					(
+						~ (
+							p__d__instance(CONTEST,c__Contest)
+						)
+					 |
+						~ (
+							p__subProcess(MOVE,CONTEST)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

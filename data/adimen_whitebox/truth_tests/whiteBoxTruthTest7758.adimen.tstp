@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest7758, conjecture,
+	(?[CRIB]: 
+		(
+			p__d__instance(CRIB,c__Crib)
+		)
+	)
+).
+

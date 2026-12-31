@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest0254, conjecture,
+	(?[ELECTRON]: 
+		(
+			p__d__instance(ELECTRON,c__Electron)
+		)
+	)
+).
+

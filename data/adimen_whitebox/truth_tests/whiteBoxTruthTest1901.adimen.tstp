@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest1901, conjecture,
+	(?[SUBPROC,PROC]: 
+		(
+			p__temporalPart(f__WhenFn1(SUBPROC),f__WhenFn1(PROC))
+		)
+	)
+).
+

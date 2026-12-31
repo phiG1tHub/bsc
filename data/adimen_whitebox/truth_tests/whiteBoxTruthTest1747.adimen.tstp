@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest1747, conjecture,
+	(?[S,CP,PART]: 
+		(
+			(
+				(
+					(
+						~ (
+							p__part(PART,S)
+						)
+					 |
+						p__part(PART,CP)
+					)
+				)
+			 &
+				(
+					(
+						~ (
+							p__part(PART,CP)
+						)
+					 |
+						p__part(PART,S)
+					)
+				)
+			)
+		)
+	)
+).
+

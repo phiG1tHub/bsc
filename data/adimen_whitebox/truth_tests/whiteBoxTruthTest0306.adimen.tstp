@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest0306, conjecture,
+	(?[STRING]: 
+		(
+			p__d__instance(STRING,c__SymbolicString)
+		)
+	)
+).
+

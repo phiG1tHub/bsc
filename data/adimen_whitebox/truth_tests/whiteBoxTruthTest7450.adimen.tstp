@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest7450, conjecture,
+	(?[LANG,STR,PLACE]: 
+		(
+			(
+				~ (
+					p__d__instance(STR,c__SymbolicString)
+				)
+			 |
+				~ (
+					p__d__instance(LANG,c__Language)
+				)
+			 |
+				~ (
+					p__d__instance(PLACE,c__Region)
+				)
+			 |
+				~ (
+					p__canonicalPlaceName(PLACE,LANG,STR)
+				)
+			)
+		)
+	)
+).
+

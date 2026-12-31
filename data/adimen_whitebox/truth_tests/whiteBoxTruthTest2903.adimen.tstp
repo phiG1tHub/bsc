@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest2903, conjecture,
+	(?[TEXT]: 
+		(
+			p__d__subclass(TEXT,c__ContentBearingObject)
+		)
+	)
+).
+

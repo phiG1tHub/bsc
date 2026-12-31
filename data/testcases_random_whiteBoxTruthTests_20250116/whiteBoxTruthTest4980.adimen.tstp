@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest4980, conjecture,
+	(?[P2]: 
+		(
+			~ (
+				p__d__instance(P2,c__Hydrogen)
+			)
+		)
+	)
+).
+

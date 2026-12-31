@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest6350, conjecture,
+	(?[ARRIVE]: 
+		(
+			p__d__instance(ARRIVE,c__Arriving)
+		)
+	)
+).
+

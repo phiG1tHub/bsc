@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest3778, conjecture,
+	(?[PROC]: 
+		(
+			p__d__instance(PROC,c__Defecation)
+		)
+	)
+).
+

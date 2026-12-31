@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest7554, conjecture,
+	(?[NUMBER,AGENT]: 
+		(
+			p__siteForContact(NUMBER,AGENT)
+		)
+	)
+).
+

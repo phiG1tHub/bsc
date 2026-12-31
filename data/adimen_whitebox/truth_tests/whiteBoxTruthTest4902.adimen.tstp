@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest4902, conjecture,
+	(?[AREA,QUANTITY2,QUANTITY1]: 
+		(
+			~ (
+				( f__PerCapitaFn2(QUANTITY1,AREA) = QUANTITY2 )
+			)
+		)
+	)
+).
+

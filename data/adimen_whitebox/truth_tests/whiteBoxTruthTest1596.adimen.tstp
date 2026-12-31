@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest1596, conjecture,
+	(?[WEEK,DAY1,DAY2]: 
+		(
+			(
+				(
+					p__d__instance(DAY1,c__Friday)
+				)
+			 &
+				(
+					p__d__instance(DAY2,c__Saturday)
+				)
+			 &
+				(
+					p__d__instance(WEEK,c__Week)
+				)
+			 &
+				(
+					p__temporalPart(DAY1,WEEK)
+				)
+			 &
+				(
+					p__temporalPart(DAY2,WEEK)
+				)
+			)
+		)
+	)
+).
+

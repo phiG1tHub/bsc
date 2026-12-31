@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest7325, conjecture,
+	(?[DRIVING,TRANSPORT,DRIVER]: 
+		(
+			(
+				(
+					p__d__instance(DRIVER,c__Agent)
+				)
+			 &
+				(
+					p__d__instance(DRIVING,c__Driving)
+				)
+			 &
+				(
+					p__subProcess(TRANSPORT,DRIVING)
+				)
+			 &
+				(
+					p__d__instance(TRANSPORT,c__Transportation)
+				)
+			 &
+				(
+					p__agent(DRIVING,DRIVER)
+				)
+			)
+		)
+	)
+).
+

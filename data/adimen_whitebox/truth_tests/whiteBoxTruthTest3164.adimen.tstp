@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest3164, conjecture,
+	(?[PLAN,OBJ]: 
+		(
+			(
+				(
+					p__d__instance(PLAN,c__Plan)
+				)
+			 &
+				(
+					p__d__instance(OBJ,c__ContentBearingObject)
+				)
+			 &
+				(
+					p__containsInformation(OBJ,PLAN)
+				)
+			)
+		)
+	)
+).
+

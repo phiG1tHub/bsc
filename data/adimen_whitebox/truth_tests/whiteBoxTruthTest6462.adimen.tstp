@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest6462, conjecture,
+	(?[Rock]: 
+		(
+			(![Mineral]: 
+				(
+					(
+						~ (
+							p__d__instance(Mineral,c__Mineral)
+						)
+					 |
+						~ (
+							p__part(Mineral,Rock)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

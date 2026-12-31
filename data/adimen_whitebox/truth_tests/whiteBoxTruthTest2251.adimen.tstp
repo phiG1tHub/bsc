@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest2251, conjecture,
+	(?[TRANS,OBJ]: 
+		(
+			(
+				(
+					p__patient(TRANS,OBJ)
+				)
+			 &
+				(
+					p__d__instance(OBJ,c__FinancialInstrument)
+				)
+			)
+		)
+	)
+).
+

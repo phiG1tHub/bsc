@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest2349, conjecture,
+	(?[PROCESS,PATIENT]: 
+		(
+			~ (
+				p__time(PATIENT,f__EndFn1(f__WhenFn1(PROCESS)))
+			)
+		)
+	)
+).
+

@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest0751, conjecture,
+	(?[CLASS1,CLASS2]: 
+		(
+			(
+				(
+					p__subsumesContentClass(CLASS1,CLASS2)
+				)
+			 &
+				(
+					p__subsumesContentClass(CLASS2,CLASS1)
+				)
+			)
+		)
+	)
+).
+

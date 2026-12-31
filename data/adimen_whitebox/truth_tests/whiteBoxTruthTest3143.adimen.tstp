@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest3143, conjecture,
+	(?[POL,PROC]: 
+		(
+			(
+				(
+					p__d__instance(PROC,c__PoliticalProcess)
+				)
+			 &
+				(
+					p__agent(PROC,POL)
+				)
+			)
+		)
+	)
+).
+

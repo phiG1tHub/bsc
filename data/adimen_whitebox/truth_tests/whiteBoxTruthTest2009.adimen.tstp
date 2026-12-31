@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest2009, conjecture,
+	(?[SUBSTANCE]: 
+		(
+			p__d__instance(SUBSTANCE,c__BiologicallyActiveSubstance)
+		)
+	)
+).
+

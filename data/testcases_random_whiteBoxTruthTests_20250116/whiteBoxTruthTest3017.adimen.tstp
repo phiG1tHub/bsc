@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest3017, conjecture,
+	(?[COMP2,COMP1]: 
+		(
+			(
+				~ (
+					p__d__instance(COMP2,c__EngineeringComponent)
+				)
+			 |
+				~ (
+					p__d__instance(COMP1,c__EngineeringComponent)
+				)
+			 |
+				~ (
+					p__connectedEngineeringComponents(COMP1,COMP2)
+				)
+			)
+		)
+	)
+).
+

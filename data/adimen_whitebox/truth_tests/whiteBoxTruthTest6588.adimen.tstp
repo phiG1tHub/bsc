@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest6588, conjecture,
+	(?[NIGHT]: 
+		(
+			(![RISE,SET]: 
+				(
+					(
+						~ (
+							p__d__instance(RISE,c__Sunrise)
+						)
+					 |
+						~ (
+							p__d__instance(SET,c__Sunset)
+						)
+					 |
+						~ (
+							p__starts(SET,NIGHT)
+						)
+					 |
+						~ (
+							p__finishes(RISE,NIGHT)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

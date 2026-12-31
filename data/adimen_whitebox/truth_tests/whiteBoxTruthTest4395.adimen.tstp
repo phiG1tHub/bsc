@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest4395, conjecture,
+	(?[PERSON,SHOE,FOOT]: 
+		(
+			(
+				(
+					p__d__instance(FOOT,c__Foot)
+				)
+			 &
+				(
+					p__part(FOOT,PERSON)
+				)
+			 &
+				(
+					p__meetsSpatially(SHOE,FOOT)
+				)
+			)
+		)
+	)
+).
+

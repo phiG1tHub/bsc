@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest6955, conjecture,
+	(?[FOOD]: 
+		(
+			(
+				~ (
+					p__d__instance(FOOD,c__Object)
+				)
+			 |
+				~ (
+					p__attribute(FOOD,c__CookedAttribute)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest2586, conjecture,
+	(?[TASTE]: 
+		(
+			~ (
+				p__d__instance(TASTE,c__Tasting)
+			)
+		)
+	)
+).
+

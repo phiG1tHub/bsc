@@ -1,0 +1,12 @@
+fof( whiteBoxTruthTest3494, conjecture,
+	(?[S2START,S1START]: 
+		(
+			(
+				p__before(S1START,S2START)
+			 |
+				p__before(S2START,S1START)
+			)
+		)
+	)
+).
+

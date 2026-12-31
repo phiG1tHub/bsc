@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest6019, conjecture,
+	(?[W]: 
+		(
+			p__d__instance(W,c__WashBasin)
+		)
+	)
+).
+

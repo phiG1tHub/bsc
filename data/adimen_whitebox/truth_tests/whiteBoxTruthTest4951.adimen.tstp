@@ -1,0 +1,36 @@
+fof( whiteBoxTruthTest4951, conjecture,
+	(?[U1,U2,W,A1,A2]: 
+		(
+			(
+				(
+					p__d__instance(A1,c__GeopoliticalArea)
+				)
+			 &
+				(
+					p__d__instance(A2,c__GeopoliticalArea)
+				)
+			 &
+				(
+					p__d__instance(W,c__War)
+				)
+			 &
+				(
+					p__contestParticipant(W,A1)
+				)
+			 &
+				(
+					p__contestParticipant(W,A2)
+				)
+			 &
+				(
+					p__subOrganization(U1,f__GovernmentFn1(A1))
+				)
+			 &
+				(
+					p__subOrganization(U2,f__GovernmentFn1(A2))
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest5689, conjecture,
+	(?[COMPACT,COMM]: 
+		(
+			(
+				(
+					p__d__instance(COMM,c__Committing)
+				)
+			 &
+				(
+					p__represents(COMM,COMPACT)
+				)
+			)
+		)
+	)
+).
+

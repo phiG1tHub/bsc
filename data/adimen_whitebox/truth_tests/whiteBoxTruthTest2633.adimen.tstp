@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest2633, conjecture,
+	(?[TYPE,MELT]: 
+		(
+			p__meltingPoint(TYPE,MELT)
+		)
+	)
+).
+

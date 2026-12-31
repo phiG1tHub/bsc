@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest5507, conjecture,
+	(?[B,T]: 
+		(
+			(
+				(
+					p__d__instance(T,c__Torso)
+				)
+			 &
+				(
+					p__part(B,f__FrontFn1(T))
+				)
+			)
+		)
+	)
+).
+

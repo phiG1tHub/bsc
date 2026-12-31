@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest0755, conjecture,
+	(?[CLASS1,INFO,OBJ1]: 
+		(
+			(
+				(
+					p__d__instance(OBJ1,c__ContentBearingPhysical)
+				)
+			 &
+				(
+					p__d__instance(OBJ1,CLASS1)
+				)
+			 &
+				(
+					p__containsInformation(OBJ1,INFO)
+				)
+			)
+		)
+	)
+).
+

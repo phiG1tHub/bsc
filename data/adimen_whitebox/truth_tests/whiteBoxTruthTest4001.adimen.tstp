@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest4001, conjecture,
+	(?[P,F]: 
+		(
+			(
+				(
+					p__d__instance(F,c__Face)
+				)
+			 &
+				(
+					p__represents(P,F)
+				)
+			)
+		)
+	)
+).
+

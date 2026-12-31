@@ -1,0 +1,36 @@
+fof( whiteBoxTruthTest1764, conjecture,
+	(?[OBJ1,OBJ2,OBJ3,PART]: 
+		(
+			(
+				(
+					p__d__instance(OBJ2,c__Object)
+				)
+			 &
+				(
+					p__d__instance(OBJ1,c__Object)
+				)
+			 &
+				(
+					p__d__instance(OBJ3,c__Object)
+				)
+			 &
+				(
+					( OBJ3 = f__MereologicalSumFn2(OBJ1,OBJ2) )
+				)
+			 &
+				(
+					p__d__instance(PART,c__Object)
+				)
+			 &
+				(
+					(
+						p__part(PART,OBJ1)
+					 |
+						p__part(PART,OBJ2)
+					)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest3832, conjecture,
+	(?[PS]: 
+		(
+			p__d__instance(PS,c__PowerSource)
+		)
+	)
+).
+

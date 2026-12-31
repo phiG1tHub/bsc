@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest4441, conjecture,
+	(?[LEATHER,MAKE,SKIN]: 
+		(
+			(
+				(
+					p__d__instance(MAKE,c__Making)
+				)
+			 &
+				(
+					p__resource(MAKE,SKIN)
+				)
+			 &
+				(
+					p__d__instance(SKIN,c__Skin)
+				)
+			 &
+				(
+					p__result(MAKE,LEATHER)
+				)
+			)
+		)
+	)
+).
+

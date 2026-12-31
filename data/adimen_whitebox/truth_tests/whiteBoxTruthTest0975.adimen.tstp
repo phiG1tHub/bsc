@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest0975, conjecture,
+	(?[SUPERCLASS]: 
+		(
+			p__d__instance(SUPERCLASS,c__PairwiseDisjointClass)
+		)
+	)
+).
+

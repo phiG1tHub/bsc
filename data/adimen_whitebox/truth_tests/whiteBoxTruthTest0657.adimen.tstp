@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest0657, conjecture,
+	(?[AGENT,OBJ]: 
+		(
+			p__exploits(OBJ,AGENT)
+		)
+	)
+).
+

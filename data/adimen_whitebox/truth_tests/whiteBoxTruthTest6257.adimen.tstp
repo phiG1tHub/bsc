@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest6257, conjecture,
+	(?[DS]: 
+		(
+			(![S]: 
+				(
+					(
+						~ (
+							p__d__instance(S,c__Human)
+						)
+					 |
+						~ (
+							p__student(S,DS)
+						)
+					 |
+						~ (
+							p__home(S,DS)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

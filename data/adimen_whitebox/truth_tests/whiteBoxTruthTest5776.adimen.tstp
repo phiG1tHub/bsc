@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest5776, conjecture,
+	(?[X]: 
+		(
+			p__d__instance(X,c__AudioRecording)
+		)
+	)
+).
+

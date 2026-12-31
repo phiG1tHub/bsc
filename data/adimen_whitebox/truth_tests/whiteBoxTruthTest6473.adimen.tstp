@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest6473, conjecture,
+	(?[Humus,Soil]: 
+		(
+			(
+				(
+					p__d__instance(Soil,c__Soil)
+				)
+			 &
+				(
+					p__part(Humus,Soil)
+				)
+			)
+		)
+	)
+).
+

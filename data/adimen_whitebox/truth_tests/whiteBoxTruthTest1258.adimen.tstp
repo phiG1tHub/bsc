@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest1258, conjecture,
+	(?[QUANTITY]: 
+		(
+			~ (
+				p__d__instance(QUANTITY,c__TimeDependentQuantity)
+			)
+		)
+	)
+).
+

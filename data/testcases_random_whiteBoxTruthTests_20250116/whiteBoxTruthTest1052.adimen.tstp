@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest1052, conjecture,
+	(?[GRAPH]: 
+		(
+			p__d__instance(GRAPH,c__PseudoGraph)
+		)
+	)
+).
+

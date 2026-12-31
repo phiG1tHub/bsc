@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest4022, conjecture,
+	(?[O]: 
+		(
+			~ (
+				p__d__instance(O,c__Oil)
+			)
+		)
+	)
+).
+

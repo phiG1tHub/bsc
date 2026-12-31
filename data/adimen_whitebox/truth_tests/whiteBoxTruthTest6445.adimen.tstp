@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest6445, conjecture,
+	(?[FLY,CRAFT]: 
+		(
+			(
+				(
+					p__d__instance(CRAFT,c__Aircraft)
+				)
+			 &
+				(
+					p__patient(FLY,CRAFT)
+				)
+			)
+		)
+	)
+).
+

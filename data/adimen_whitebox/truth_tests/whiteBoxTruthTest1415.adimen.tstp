@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest1415, conjecture,
+	(?[THING,POS]: 
+		(
+			(
+				~ (
+					p__d__instance(POS,c__TimePosition)
+				)
+			 |
+				~ (
+					p__d__instance(THING,c__Physical)
+				)
+			 |
+				~ (
+					p__time(THING,POS)
+				)
+			)
+		)
+	)
+).
+

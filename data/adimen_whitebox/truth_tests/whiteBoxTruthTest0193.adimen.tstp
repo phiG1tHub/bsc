@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest0193, conjecture,
+	(?[OBJ]: 
+		(
+			~ (
+				p__side(f__FrontFn1(OBJ),OBJ)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest0494, conjecture,
+	(?[FORMULA1,FORMULA2]: 
+		(
+			(
+				(
+					p__d__instance(FORMULA1,c__Formula)
+				)
+			 &
+				(
+					p__d__instance(FORMULA2,c__Formula)
+				)
+			)
+		)
+	)
+).
+

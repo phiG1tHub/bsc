@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest2593, conjecture,
+	(?[OBJ,ATTR]: 
+		(
+			(
+				(
+					p__d__instance(ATTR,c__SoundAttribute)
+				)
+			 &
+				(
+					p__attribute(OBJ,ATTR)
+				)
+			)
+		)
+	)
+).
+

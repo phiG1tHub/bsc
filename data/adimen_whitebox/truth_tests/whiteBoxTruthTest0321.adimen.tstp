@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest0321, conjecture,
+	(?[LANG]: 
+		(
+			p__d__instance(LANG,c__AnimalLanguage)
+		)
+	)
+).
+

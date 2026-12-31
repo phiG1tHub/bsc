@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest3024, conjecture,
+	(?[CONNECTION]: 
+		(
+			p__d__instance(CONNECTION,c__EngineeringConnection)
+		)
+	)
+).
+

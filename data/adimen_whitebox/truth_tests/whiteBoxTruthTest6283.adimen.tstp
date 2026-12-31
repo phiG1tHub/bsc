@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest6283, conjecture,
+	(?[STRIKE]: 
+		(
+			p__d__instance(STRIKE,c__LaborStriking)
+		)
+	)
+).
+

@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest4589, conjecture,
+	(?[SPIT]: 
+		(
+			p__d__instance(SPIT,c__Spitting)
+		)
+	)
+).
+

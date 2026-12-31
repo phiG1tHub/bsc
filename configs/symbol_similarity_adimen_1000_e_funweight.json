@@ -1,0 +1,11 @@
+{
+  "extends": "symbol_similarity_adimen_1000_mean_vector.json",
+  "runner": {
+    "experiment_label": "adimen-1000-symbol-similarity-numberbatch-e-funweight"
+  },
+  "agent": {
+    "options": {
+      "symbol_score_aggregation": "e_funweight"
+    }
+  }
+}

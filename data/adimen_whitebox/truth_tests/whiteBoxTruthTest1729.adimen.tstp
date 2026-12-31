@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest1729, conjecture,
+	(?[DIRECT]: 
+		(
+			p__d__instance(DIRECT,c__PositionalAttribute)
+		)
+	)
+).
+

@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest3497, conjecture,
+	(?[AMBULATE,STEP,AGENT]: 
+		(
+			(
+				~ (
+					p__d__instance(AGENT,c__Agent)
+				)
+			 |
+				~ (
+					p__d__instance(AMBULATE,c__Ambulating)
+				)
+			 |
+				~ (
+					p__d__instance(STEP,c__Stepping)
+				)
+			 |
+				~ (
+					p__subProcess(STEP,AMBULATE)
+				)
+			 |
+				~ (
+					p__agent(AMBULATE,AGENT)
+				)
+			)
+		)
+	)
+).
+

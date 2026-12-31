@@ -1,0 +1,38 @@
+fof( whiteBoxTruthTest3487, conjecture,
+	(?[AMBULATE,DURATION,STEP1,STEPN]: 
+		(
+			(
+				(
+					p__d__instance(STEP1,c__Stepping)
+				)
+			 &
+				(
+					p__d__instance(STEPN,c__Stepping)
+				)
+			 &
+				(
+					p__subProcess(STEP1,AMBULATE)
+				)
+			 &
+				(
+					p__subProcess(STEPN,AMBULATE)
+				)
+			 &
+				(
+					p__starts(f__WhenFn1(STEP1),DURATION)
+				)
+			 &
+				(
+					p__finishes(f__WhenFn1(STEPN),DURATION)
+				)
+			 &
+				(
+					~ (
+						( STEP1 = STEPN )
+					)
+				)
+			)
+		)
+	)
+).
+

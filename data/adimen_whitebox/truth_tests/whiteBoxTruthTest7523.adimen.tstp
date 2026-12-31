@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest7523, conjecture,
+	(?[POSTPLACE,ROADWAY]: 
+		(
+			(
+				(
+					p__d__instance(ROADWAY,c__Roadway)
+				)
+			 &
+				(
+					p__d__instance(POSTPLACE,c__PostalPlace)
+				)
+			 &
+				(
+					p__postStreet(POSTPLACE,ROADWAY)
+				)
+			)
+		)
+	)
+).
+

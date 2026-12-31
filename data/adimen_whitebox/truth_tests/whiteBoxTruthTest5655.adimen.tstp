@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest5655, conjecture,
+	(?[L,W,I]: 
+		(
+			(
+				(
+					p__d__instance(I,c__Proposition)
+				)
+			 &
+				(
+					p__d__instance(W,c__Word)
+				)
+			 &
+				(
+					p__containsInformation(W,I)
+				)
+			 &
+				(
+					p__subProposition(I,L)
+				)
+			)
+		)
+	)
+).
+

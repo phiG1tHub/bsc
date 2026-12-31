@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest5508, conjecture,
+	(?[NECK]: 
+		(
+			(![HEAD]: 
+				(
+					(
+						~ (
+							p__d__instance(HEAD,c__Head)
+						)
+					 |
+						~ (
+							p__connected(NECK,HEAD)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

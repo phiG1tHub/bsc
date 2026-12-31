@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest2555, conjecture,
+	(?[MOVE,CONTEST]: 
+		(
+			(
+				(
+					p__d__instance(CONTEST,c__Contest)
+				)
+			 &
+				(
+					p__subProcess(MOVE,CONTEST)
+				)
+			)
+		)
+	)
+).
+

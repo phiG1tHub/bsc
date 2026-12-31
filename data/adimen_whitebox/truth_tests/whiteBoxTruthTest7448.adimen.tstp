@@ -1,0 +1,32 @@
+fof( whiteBoxTruthTest7448, conjecture,
+	(?[S2,S1,S3,S4]: 
+		(
+			(
+				~ (
+					p__d__instance(S4,c__SymbolicString)
+				)
+			 |
+				~ (
+					p__d__instance(S2,c__SymbolicString)
+				)
+			 |
+				~ (
+					p__d__instance(S1,c__SymbolicString)
+				)
+			 |
+				~ (
+					p__d__instance(S3,c__SymbolicString)
+				)
+			 |
+				~ (
+					p__precedesInString(S1,S2,S4)
+				)
+			 |
+				~ (
+					p__precedesInString(S2,S3,S4)
+				)
+			)
+		)
+	)
+).
+

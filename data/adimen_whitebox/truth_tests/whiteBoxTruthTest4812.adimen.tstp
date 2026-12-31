@@ -1,0 +1,18 @@
+fof( whiteBoxTruthTest4812, conjecture,
+	(?[DESCENDANTS,PERSON,MEMBER]: 
+		(
+			(
+				(
+					p__member(MEMBER,DESCENDANTS)
+				)
+			 &
+				(
+					~ (
+						p__ancestor(MEMBER,PERSON)
+					)
+				)
+			)
+		)
+	)
+).
+

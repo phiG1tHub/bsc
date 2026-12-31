@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest7057, conjecture,
+	(?[CD]: 
+		(
+			p__d__instance(CD,c__CuttingDevice)
+		)
+	)
+).
+

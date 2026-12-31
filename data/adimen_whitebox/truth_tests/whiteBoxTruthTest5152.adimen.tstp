@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest5152, conjecture,
+	(?[SWEAT]: 
+		(
+			(![PART]: 
+				(
+					(
+						~ (
+							p__d__instance(PART,c__SodiumChloride)
+						)
+					 |
+						~ (
+							p__part(PART,SWEAT)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

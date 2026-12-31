@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest1910, conjecture,
+	(?[PROC,ORG]: 
+		(
+			~ (
+				p__experiencer(PROC,ORG)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest2928, conjecture,
+	(?[PRODUCT]: 
+		(
+			p__d__instance(PRODUCT,c__Product)
+		)
+	)
+).
+

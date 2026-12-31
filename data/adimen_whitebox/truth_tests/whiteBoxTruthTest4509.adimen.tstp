@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest4509, conjecture,
+	(?[PATIENT,DOCTOR]: 
+		(
+			p__patientMedical(PATIENT,DOCTOR)
+		)
+	)
+).
+

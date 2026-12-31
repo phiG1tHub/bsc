@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest7190, conjecture,
+	(?[P1,P2]: 
+		(
+			(
+				~ (
+					p__d__instance(P2,c__Human)
+				)
+			 |
+				~ (
+					p__d__instance(P1,c__Human)
+				)
+			 |
+				~ (
+					p__cousin(P1,P2)
+				)
+			)
+		)
+	)
+).
+

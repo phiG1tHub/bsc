@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest1182, conjecture,
+	(?[QUANT]: 
+		(
+			~ (
+				p__d__instance(QUANT,c__CurrencyMeasure)
+			)
+		)
+	)
+).
+

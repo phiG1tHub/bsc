@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest0871, conjecture,
+	(?[NUMBER2,NUMBER,NUMBER1]: 
+		(
+			(
+				(
+					p__d__instance(NUMBER2,c__Quantity)
+				)
+			 &
+				(
+					p__d__instance(NUMBER1,c__Quantity)
+				)
+			 &
+				(
+					p__d__instance(NUMBER,c__Quantity)
+				)
+			 &
+				(
+					( f__AdditionFn2(f__MultiplicationFn2(f__FloorFn1(f__DivisionFn2(NUMBER1,NUMBER2)),NUMBER2),NUMBER) = NUMBER1 )
+				)
+			)
+		)
+	)
+).
+

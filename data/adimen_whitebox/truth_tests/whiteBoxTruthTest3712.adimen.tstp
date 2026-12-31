@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest3712, conjecture,
+	(?[DEVICE]: 
+		(
+			p__d__instance(DEVICE,c__SwitchDevice)
+		)
+	)
+).
+

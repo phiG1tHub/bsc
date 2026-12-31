@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest0841, conjecture,
+	(?[N2,N1]: 
+		(
+			~ (
+				p__multiplicativeFactor(N1,N2)
+			)
+		)
+	)
+).
+

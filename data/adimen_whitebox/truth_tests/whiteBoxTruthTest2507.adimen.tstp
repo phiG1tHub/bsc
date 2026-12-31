@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest2507, conjecture,
+	(?[DECLARE]: 
+		(
+			p__d__instance(DECLARE,c__Declaring)
+		)
+	)
+).
+

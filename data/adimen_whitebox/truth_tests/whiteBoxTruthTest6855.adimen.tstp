@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest6855, conjecture,
+	(?[P]: 
+		(
+			p__attribute(P,c__FarmHand)
+		)
+	)
+).
+

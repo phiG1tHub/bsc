@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest7976, conjecture,
+	(?[M]: 
+		(
+			p__attribute(M,c__CoinOperated)
+		)
+	)
+).
+

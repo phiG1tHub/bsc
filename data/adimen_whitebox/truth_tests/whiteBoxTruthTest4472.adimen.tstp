@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest4472, conjecture,
+	(?[CC]: 
+		(
+			(![R,D]: 
+				(
+					(
+						~ (
+							p__d__instance(R,c__RemovingClothing)
+						)
+					 |
+						~ (
+							p__d__instance(D,c__Dressing)
+						)
+					 |
+						~ (
+							p__subProcess(R,CC)
+						)
+					 |
+						~ (
+							p__subProcess(D,CC)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

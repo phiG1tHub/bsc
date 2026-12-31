@@ -1,0 +1,30 @@
+fof( whiteBoxTruthTest0092, conjecture,
+	(?[CLASS1,CLASS2]: 
+		(
+			(
+				~ (
+					p__d__instance(CLASS1,c__SetOrClass)
+				)
+			 |
+				~ (
+					p__d__instance(CLASS2,c__SetOrClass)
+				)
+			 |
+				(?[INST]: 
+					(
+						(
+							(
+								p__instance(INST,CLASS1)
+							)
+						 &
+							(
+								p__instance(INST,CLASS2)
+							)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

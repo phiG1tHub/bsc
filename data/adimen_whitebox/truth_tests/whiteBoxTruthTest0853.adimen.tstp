@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest0853, conjecture,
+	(?[NUMBER1,NUMBER,NUMBER2]: 
+		(
+			(
+				~ (
+					( NUMBER = NUMBER1 )
+				)
+			 |
+				~ (
+					( NUMBER = NUMBER2 )
+				)
+			)
+		)
+	)
+).
+

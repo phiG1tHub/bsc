@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest6047, conjecture,
+	(?[LAB]: 
+		(
+			~ (
+				p__d__instance(LAB,c__Laboratory)
+			)
+		)
+	)
+).
+

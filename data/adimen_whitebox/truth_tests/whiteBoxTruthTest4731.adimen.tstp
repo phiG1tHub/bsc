@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest4731, conjecture,
+	(?[I,C]: 
+		(
+			(
+				(
+					p__d__instance(C,c__Proposition)
+				)
+			 &
+				(
+					p__insured(C,I)
+				)
+			)
+		)
+	)
+).
+

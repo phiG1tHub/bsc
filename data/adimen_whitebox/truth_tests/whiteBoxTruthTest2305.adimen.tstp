@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest2305, conjecture,
+	(?[VOTE]: 
+		(
+			~ (
+				p__d__instance(VOTE,c__Voting)
+			)
+		)
+	)
+).
+

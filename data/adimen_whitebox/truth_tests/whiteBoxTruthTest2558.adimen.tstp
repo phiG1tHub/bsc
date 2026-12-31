@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest2558, conjecture,
+	(?[ATTACK]: 
+		(
+			(![CONTEST]: 
+				(
+					(
+						~ (
+							p__d__instance(CONTEST,c__ViolentContest)
+						)
+					 |
+						~ (
+							p__subProcess(ATTACK,CONTEST)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

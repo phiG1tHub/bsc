@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest6348, conjecture,
+	(?[LEAVE]: 
+		(
+			(![GO]: 
+				(
+					(
+						~ (
+							p__d__instance(GO,c__Translocation)
+						)
+					 |
+						~ (
+							p__subProcess(LEAVE,GO)
+						)
+					 |
+						~ (
+							p__starts(f__WhenFn1(LEAVE),f__WhenFn1(GO))
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

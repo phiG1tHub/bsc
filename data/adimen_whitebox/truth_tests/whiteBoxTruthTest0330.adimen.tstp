@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest0330, conjecture,
+	(?[PROC,LANG,AGENT]: 
+		(
+			(
+				(
+					p__d__instance(AGENT,c__Agent)
+				)
+			 &
+				(
+					p__d__instance(PROC,c__Process)
+				)
+			 &
+				(
+					p__d__instance(LANG,c__ComputerLanguage)
+				)
+			 &
+				(
+					p__agent(PROC,AGENT)
+				)
+			 &
+				(
+					p__instrument(PROC,LANG)
+				)
+			)
+		)
+	)
+).
+

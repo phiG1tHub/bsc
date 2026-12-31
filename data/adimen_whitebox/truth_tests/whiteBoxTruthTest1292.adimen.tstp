@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest1292, conjecture,
+	(?[ANGLE,NUMBER]: 
+		(
+			(
+				(
+					p__d__instance(NUMBER,c__RealNumber)
+				)
+			 &
+				(
+					p__d__instance(ANGLE,c__Object)
+				)
+			 &
+				(
+					p__measure(ANGLE,f__MeasureFn2(NUMBER,c__AngularDegree))
+				)
+			)
+		)
+	)
+).
+

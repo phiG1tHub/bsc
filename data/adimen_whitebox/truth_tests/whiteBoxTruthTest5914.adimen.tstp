@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest5914, conjecture,
+	(?[ACCOUNT]: 
+		(
+			p__d__instance(ACCOUNT,c__HistoricalAccount)
+		)
+	)
+).
+

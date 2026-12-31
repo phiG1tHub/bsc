@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest6593, conjecture,
+	(?[SET]: 
+		(
+			p__d__instance(SET,c__Sunset)
+		)
+	)
+).
+

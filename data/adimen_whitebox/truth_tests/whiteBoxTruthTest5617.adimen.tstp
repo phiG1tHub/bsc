@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest5617, conjecture,
+	(?[SHOOT,PHOTO,CAMERA]: 
+		(
+			(
+				(
+					p__d__instance(PHOTO,c__Photograph)
+				)
+			 &
+				(
+					p__result(SHOOT,PHOTO)
+				)
+			 &
+				(
+					p__instrument(SHOOT,CAMERA)
+				)
+			 &
+				(
+					p__d__instance(CAMERA,c__Camera)
+				)
+			)
+		)
+	)
+).
+

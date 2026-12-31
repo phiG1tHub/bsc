@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest5230, conjecture,
+	(?[R]: 
+		(
+			p__d__instance(R,c__Retina)
+		)
+	)
+).
+

@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest5375, conjecture,
+	(?[X,A]: 
+		(
+			(![PART]: 
+				(
+					(
+						~ (
+							p__d__instance(PART,c__Object)
+						)
+					 |
+						~ (
+							p__properPart(PART,A)
+						)
+					 |
+						~ (
+							p__orientation(PART,X,c__Outside)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

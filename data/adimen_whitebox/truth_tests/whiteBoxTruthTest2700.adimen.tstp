@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest2700, conjecture,
+	(?[ALGA,WATER]: 
+		(
+			~ (
+				p__inhabits(ALGA,WATER)
+			)
+		)
+	)
+).
+

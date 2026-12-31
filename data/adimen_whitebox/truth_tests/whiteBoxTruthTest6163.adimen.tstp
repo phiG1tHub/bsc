@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest6163, conjecture,
+	(?[FORMULA,OBJECT,STATING,AGENT]: 
+		(
+			(
+				(
+					p__d__instance(AGENT,c__Agent)
+				)
+			 &
+				(
+					p__d__instance(STATING,c__Stating)
+				)
+			 &
+				(
+					p__agent(STATING,AGENT)
+				)
+			 &
+				(
+					p__patient(STATING,FORMULA)
+				)
+			 &
+				(
+					p__refers(STATING,OBJECT)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest7538, conjecture,
+	(?[CC,WHOLE]: 
+		(
+			p__telecomCountryCode(CC,WHOLE)
+		)
+	)
+).
+

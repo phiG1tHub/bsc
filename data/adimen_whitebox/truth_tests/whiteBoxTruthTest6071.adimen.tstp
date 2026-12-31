@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest6071, conjecture,
+	(?[ANTENNA]: 
+		(
+			~ (
+				p__d__instance(ANTENNA,c__Antenna)
+			)
+		)
+	)
+).
+

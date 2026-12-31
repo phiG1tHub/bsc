@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest6433, conjecture,
+	(?[LAND]: 
+		(
+			~ (
+				p__d__instance(LAND,c__LandTransportation)
+			)
+		)
+	)
+).
+

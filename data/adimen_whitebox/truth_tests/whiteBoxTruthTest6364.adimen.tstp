@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest6364, conjecture,
+	(?[V,O]: 
+		(
+			~ (
+				p__onboard(O,V)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest1235, conjecture,
+	(?[QUANT,UNIT]: 
+		(
+			( f__UnitFn1(QUANT) = UNIT )
+		)
+	)
+).
+

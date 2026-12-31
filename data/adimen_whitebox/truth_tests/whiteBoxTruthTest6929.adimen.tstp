@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest6929, conjecture,
+	(?[BLEED,INJURY]: 
+		(
+			(
+				(
+					p__d__instance(INJURY,c__Injuring)
+				)
+			 &
+				(
+					p__causes(INJURY,BLEED)
+				)
+			)
+		)
+	)
+).
+

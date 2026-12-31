@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest4964, conjecture,
+	(?[BOARD]: 
+		(
+			p__d__instance(BOARD,c__OrganizationalBoard)
+		)
+	)
+).
+

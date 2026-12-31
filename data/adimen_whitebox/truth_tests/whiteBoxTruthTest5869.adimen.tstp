@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest5869, conjecture,
+	(?[TEXT]: 
+		(
+			p__d__subclass(TEXT,c__Periodical)
+		)
+	)
+).
+

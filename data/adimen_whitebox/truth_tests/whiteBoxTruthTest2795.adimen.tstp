@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest2795, conjecture,
+	(?[STRUCTURE,ANIMAL]: 
+		(
+			(
+				~ (
+					p__d__instance(ANIMAL,c__Object)
+				)
+			 |
+				~ (
+					p__d__instance(STRUCTURE,c__AnimalAnatomicalStructure)
+				)
+			 |
+				~ (
+					p__properPart(STRUCTURE,ANIMAL)
+				)
+			)
+		)
+	)
+).
+

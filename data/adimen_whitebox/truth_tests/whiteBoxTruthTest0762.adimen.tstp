@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest0762, conjecture,
+	(?[OBJ1,OBJ2]: 
+		(
+			~ (
+				p__equivalentContentInstance(OBJ1,OBJ2)
+			)
+		)
+	)
+).
+

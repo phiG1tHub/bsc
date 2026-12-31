@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest1031, conjecture,
+	(?[ARC1,NODE]: 
+		(
+			( f__TerminalNodeFn1(ARC1) = NODE )
+		)
+	)
+).
+

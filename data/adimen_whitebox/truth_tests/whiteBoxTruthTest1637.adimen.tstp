@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest1637, conjecture,
+	(?[CLASS,TIME,INSTANCE]: 
+		(
+			(
+				(
+					p__d__instance(INSTANCE,c__TimePosition)
+				)
+			 &
+				(
+					p__d__instance(INSTANCE,CLASS)
+				)
+			 &
+				(
+					p__temporalPart(TIME,INSTANCE)
+				)
+			)
+		)
+	)
+).
+

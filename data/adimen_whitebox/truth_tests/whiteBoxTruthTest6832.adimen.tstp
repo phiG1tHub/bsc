@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest6832, conjecture,
+	(?[FM]: 
+		(
+			(![M,F]: 
+				(
+					(
+						~ (
+							p__d__instance(M,c__MotionPicture)
+						)
+					 |
+						~ (
+							p__result(FM,M)
+						)
+					 |
+						~ (
+							p__d__instance(F,c__PhotographicFilm)
+						)
+					 |
+						~ (
+							p__resource(FM,F)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest4571, conjecture,
+	(?[ANIMAL,BITE]: 
+		(
+			(
+				~ (
+					p__d__instance(ANIMAL,c__Agent)
+				)
+			 |
+				~ (
+					p__d__instance(BITE,c__Biting)
+				)
+			 |
+				~ (
+					p__agent(BITE,ANIMAL)
+				)
+			)
+		)
+	)
+).
+

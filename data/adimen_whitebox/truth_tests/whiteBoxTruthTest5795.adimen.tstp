@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest5795, conjecture,
+	(?[REC,DS]: 
+		(
+			p__stored(REC,DS)
+		)
+	)
+).
+

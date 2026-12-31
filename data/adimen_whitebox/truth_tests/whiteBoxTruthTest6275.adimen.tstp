@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest6275, conjecture,
+	(?[CLASS]: 
+		(
+			p__d__subclass(CLASS,c__GeopoliticalArea)
+		)
+	)
+).
+

@@ -1,0 +1,12 @@
+fof( whiteBoxTruthTest4207, conjecture,
+	(?[PART]: 
+		(
+			(
+				p__d__instance(PART,c__Paper)
+			 |
+				p__d__instance(PART,c__Fabric)
+			)
+		)
+	)
+).
+

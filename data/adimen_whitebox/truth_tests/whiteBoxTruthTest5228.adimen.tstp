@@ -1,0 +1,32 @@
+fof( whiteBoxTruthTest5228, conjecture,
+	(?[SKIN]: 
+		(
+			(![SURFACE,ANIMAL]: 
+				(
+					(
+						~ (
+							p__d__instance(SURFACE,c__SelfConnectedObject)
+						)
+					 |
+						~ (
+							p__surface(SURFACE,ANIMAL)
+						)
+					 |
+						~ (
+							p__part(SKIN,ANIMAL)
+						)
+					 |
+						~ (
+							p__d__instance(ANIMAL,c__Animal)
+						)
+					 |
+						~ (
+							p__overlapsSpatially(SKIN,SURFACE)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

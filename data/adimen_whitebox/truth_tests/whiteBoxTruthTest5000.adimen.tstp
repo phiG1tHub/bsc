@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest5000, conjecture,
+	(?[CA,CB,C]: 
+		(
+			(
+				(
+					p__d__instance(CA,c__ChemicalAcid)
+				)
+			 &
+				(
+					p__d__instance(CB,c__ChemicalBase)
+				)
+			 &
+				(
+					p__d__instance(C,c__ChemicalProcess)
+				)
+			 &
+				(
+					p__patient(C,CA)
+				)
+			 &
+				(
+					p__patient(C,CB)
+				)
+			)
+		)
+	)
+).
+

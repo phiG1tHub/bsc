@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest3916, conjecture,
+	(?[MEASURE,THERMOMETER,QUANTITY]: 
+		(
+			(
+				(
+					p__d__instance(MEASURE,c__Measuring)
+				)
+			 &
+				(
+					p__result(MEASURE,QUANTITY)
+				)
+			 &
+				(
+					p__instrument(MEASURE,THERMOMETER)
+				)
+			 &
+				(
+					p__d__instance(THERMOMETER,c__Thermometer)
+				)
+			)
+		)
+	)
+).
+

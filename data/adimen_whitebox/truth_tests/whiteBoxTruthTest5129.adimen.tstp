@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest5129, conjecture,
+	(?[M,P]: 
+		(
+			(
+				(
+					p__d__instance(P,c__TherapeuticProcess)
+				)
+			 &
+				(
+					p__instrument(P,M)
+				)
+			)
+		)
+	)
+).
+

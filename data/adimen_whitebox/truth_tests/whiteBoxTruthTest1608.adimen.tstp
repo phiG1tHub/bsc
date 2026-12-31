@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest1608, conjecture,
+	(?[TIME1,TIME2]: 
+		(
+			(![DURATION]: 
+				(
+					(
+						~ (
+							p__d__instance(DURATION,c__TimeDuration)
+						)
+					 |
+						~ (
+							p__duration(TIME1,DURATION)
+						)
+					 |
+						~ (
+							p__duration(TIME2,DURATION)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

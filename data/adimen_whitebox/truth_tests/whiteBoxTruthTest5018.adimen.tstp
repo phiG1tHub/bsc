@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest5018, conjecture,
+	(?[SOLUTION,PART]: 
+		(
+			(
+				(
+					p__d__instance(PART,c__Object)
+				)
+			 &
+				(
+					p__d__instance(SOLUTION,c__SalineSolution)
+				)
+			 &
+				(
+					p__properPart(PART,SOLUTION)
+				)
+			)
+		)
+	)
+).
+

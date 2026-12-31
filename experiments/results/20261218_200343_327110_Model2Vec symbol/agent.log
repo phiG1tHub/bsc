@@ -1,0 +1,482 @@
+Listening on 127.0.0.1:12345
+Accepted connection from ('127.0.0.1', 57568)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+initializing GuidanceWithHybridSimilarity
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 57572)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+initializing GuidanceWithHybridSimilarity
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 43748)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+initializing GuidanceWithHybridSimilarity
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000002.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 43764)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+initializing GuidanceWithHybridSimilarity
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 38056)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+initializing GuidanceWithHybridSimilarity
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000004.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 38064)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+initializing GuidanceWithHybridSimilarity
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000005.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 51212)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+initializing GuidanceWithHybridSimilarity
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000006.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 51224)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+initializing GuidanceWithHybridSimilarity
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000007.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 51236)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+initializing GuidanceWithHybridSimilarity
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 57096)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+initializing GuidanceWithHybridSimilarity
+Connection lost: [Errno 104] Connection reset by peer
+Accepted connection from ('127.0.0.1', 46218)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+initializing GuidanceWithHybridSimilarity
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000010.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 46228)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+initializing GuidanceWithHybridSimilarity
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 57058)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+initializing GuidanceWithHybridSimilarity
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000012.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 57060)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+initializing GuidanceWithHybridSimilarity
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000013.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 43938)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+initializing GuidanceWithHybridSimilarity
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000014.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 43952)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+initializing GuidanceWithHybridSimilarity
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 57126)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+initializing GuidanceWithHybridSimilarity
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000016.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 57130)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+initializing GuidanceWithHybridSimilarity
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000017.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 57136)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+initializing GuidanceWithHybridSimilarity
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000018.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 36192)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+initializing GuidanceWithHybridSimilarity
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000019.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 55912)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+initializing GuidanceWithHybridSimilarity
+Accepted connection from ('127.0.0.1', 41864)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+initializing GuidanceWithHybridSimilarity
+End of input; waiting for another connection
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000021.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 54998)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+initializing GuidanceWithHybridSimilarity
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000022.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 46914)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+initializing GuidanceWithHybridSimilarity
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000023.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 42974)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+initializing GuidanceWithHybridSimilarity
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 46614)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+initializing GuidanceWithHybridSimilarity
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000025.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 36628)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+initializing GuidanceWithHybridSimilarity
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000026.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 36634)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+initializing GuidanceWithHybridSimilarity
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000027.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 36640)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+initializing GuidanceWithHybridSimilarity
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000028.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 36646)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+initializing GuidanceWithHybridSimilarity
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000029.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 52540)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+initializing GuidanceWithHybridSimilarity
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000030.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 47376)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+initializing GuidanceWithHybridSimilarity
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000031.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 47392)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+initializing GuidanceWithHybridSimilarity
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 57086)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+initializing GuidanceWithHybridSimilarity
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 52096)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+initializing GuidanceWithHybridSimilarity
+Connection lost: [Errno 104] Connection reset by peer
+Accepted connection from ('127.0.0.1', 52698)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+initializing GuidanceWithHybridSimilarity
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000035.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 57184)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+initializing GuidanceWithHybridSimilarity
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000036.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 40024)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+initializing GuidanceWithHybridSimilarity
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000037.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 57754)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+initializing GuidanceWithHybridSimilarity
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000038.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 56766)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+initializing GuidanceWithHybridSimilarity
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000039.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 48760)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+initializing GuidanceWithHybridSimilarity
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000040.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 48774)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+initializing GuidanceWithHybridSimilarity
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000041.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 50862)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+initializing GuidanceWithHybridSimilarity
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000042.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 33880)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+initializing GuidanceWithHybridSimilarity
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000043.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 33894)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+initializing GuidanceWithHybridSimilarity
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000044.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 33900)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+initializing GuidanceWithHybridSimilarity
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000045.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 36316)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+initializing GuidanceWithHybridSimilarity
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000046.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 45316)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+initializing GuidanceWithHybridSimilarity
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000047.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 37132)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+initializing GuidanceWithHybridSimilarity
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000048.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 38002)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+initializing GuidanceWithHybridSimilarity
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000049.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 54044)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+initializing GuidanceWithHybridSimilarity
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000050.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 52736)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+initializing GuidanceWithHybridSimilarity
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000051.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 47710)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+initializing GuidanceWithHybridSimilarity
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000052.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 57536)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+initializing GuidanceWithHybridSimilarity
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000053.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 57550)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+initializing GuidanceWithHybridSimilarity
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000054.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 57554)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+initializing GuidanceWithHybridSimilarity
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000055.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 57556)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+initializing GuidanceWithHybridSimilarity
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000056.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 57564)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+initializing GuidanceWithHybridSimilarity
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000057.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 53320)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+initializing GuidanceWithHybridSimilarity
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000058.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 53336)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+initializing GuidanceWithHybridSimilarity
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000059.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 53348)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+initializing GuidanceWithHybridSimilarity
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000060.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 40528)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+initializing GuidanceWithHybridSimilarity
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000061.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 40534)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+initializing GuidanceWithHybridSimilarity
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000062.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 40544)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+initializing GuidanceWithHybridSimilarity
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000063.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 40558)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+initializing GuidanceWithHybridSimilarity
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000064.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 40560)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+initializing GuidanceWithHybridSimilarity
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000065.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 40562)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+initializing GuidanceWithHybridSimilarity
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 43552)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+initializing GuidanceWithHybridSimilarity
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 46108)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+initializing GuidanceWithHybridSimilarity
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000068.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 46112)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+initializing GuidanceWithHybridSimilarity
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 35228)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+initializing GuidanceWithHybridSimilarity
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 33398)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+initializing GuidanceWithHybridSimilarity
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000071.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 57144)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+initializing GuidanceWithHybridSimilarity
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000072.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 57146)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+initializing GuidanceWithHybridSimilarity
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000073.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 57156)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+initializing GuidanceWithHybridSimilarity
+Connection lost: [Errno 104] Connection reset by peer
+Accepted connection from ('127.0.0.1', 47664)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+initializing GuidanceWithHybridSimilarity
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 42134)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+initializing GuidanceWithHybridSimilarity
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000076.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 42142)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+initializing GuidanceWithHybridSimilarity
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000077.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 42144)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+initializing GuidanceWithHybridSimilarity
+Connection lost: [Errno 104] Connection reset by peer
+Accepted connection from ('127.0.0.1', 36064)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+initializing GuidanceWithHybridSimilarity
+Connection lost: [Errno 104] Connection reset by peer
+Accepted connection from ('127.0.0.1', 41290)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+initializing GuidanceWithHybridSimilarity
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 46428)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+initializing GuidanceWithHybridSimilarity
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000081.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 46434)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+initializing GuidanceWithHybridSimilarity
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000082.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 53846)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+initializing GuidanceWithHybridSimilarity
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000083.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 53856)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+initializing GuidanceWithHybridSimilarity
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000084.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 53870)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+initializing GuidanceWithHybridSimilarity
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000085.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 53884)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+initializing GuidanceWithHybridSimilarity
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000086.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 53888)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+initializing GuidanceWithHybridSimilarity
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000087.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 49792)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+initializing GuidanceWithHybridSimilarity
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000088.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 49796)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+initializing GuidanceWithHybridSimilarity
+Connection lost: [Errno 104] Connection reset by peer
+Accepted connection from ('127.0.0.1', 44260)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+initializing GuidanceWithHybridSimilarity
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 33794)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+initializing GuidanceWithHybridSimilarity
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 33448)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+initializing GuidanceWithHybridSimilarity
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000092.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 33456)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+initializing GuidanceWithHybridSimilarity
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000093.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 39506)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+initializing GuidanceWithHybridSimilarity
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000094.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 39508)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+initializing GuidanceWithHybridSimilarity
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 42174)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+initializing GuidanceWithHybridSimilarity
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000096.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 42178)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+initializing GuidanceWithHybridSimilarity
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 56842)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+initializing GuidanceWithHybridSimilarity
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000098.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 39840)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+initializing GuidanceWithHybridSimilarity
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000099.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 39844)
+initializing GuidanceWithOptimizedSentenceEmbeddings
+initializing GuidanceWithHybridSimilarity
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000100.p'}
+End of input; waiting for another connection
+/usr/lib/python3.14/multiprocessing/resource_tracker.py:396: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown: {'/loky-2980628-qp_ch29p'}
+  warnings.warn(

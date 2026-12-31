@@ -1,0 +1,22 @@
+fof( whiteBoxTruthTest1035, conjecture,
+	(?[NODE,ARC]: 
+		(
+			(![OTHER]: 
+				(
+					(
+						~ (
+							p__d__instance(OTHER,c__GraphArc)
+						)
+					 |
+						~ (
+							( f__InitialNodeFn1(OTHER) = NODE )
+						)
+					 |
+						( OTHER = ARC )
+					)
+				)
+			)
+		)
+	)
+).
+

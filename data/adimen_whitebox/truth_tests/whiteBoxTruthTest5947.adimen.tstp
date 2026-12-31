@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest5947, conjecture,
+	(?[LADDER]: 
+		(
+			~ (
+				p__d__instance(LADDER,c__Ladder)
+			)
+		)
+	)
+).
+

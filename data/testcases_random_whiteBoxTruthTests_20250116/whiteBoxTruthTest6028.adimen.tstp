@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest6028, conjecture,
+	(?[ROOM]: 
+		(
+			(![BED]: 
+				(
+					(
+						~ (
+							p__d__instance(BED,c__Bed)
+						)
+					 |
+						~ (
+							p__located(BED,ROOM)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

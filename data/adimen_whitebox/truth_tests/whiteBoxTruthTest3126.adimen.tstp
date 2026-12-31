@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest3126, conjecture,
+	(?[GROUP]: 
+		(
+			p__d__instance(GROUP,c__BeliefGroup)
+		)
+	)
+).
+

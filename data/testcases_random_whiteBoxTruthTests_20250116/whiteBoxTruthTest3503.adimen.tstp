@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest3503, conjecture,
+	(?[P,W]: 
+		(
+			(
+				(
+					p__d__instance(W,c__WaterArea)
+				)
+			 &
+				(
+					p__eventLocated(P,W)
+				)
+			)
+		)
+	)
+).
+

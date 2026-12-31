@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest2841, conjecture,
+	(?[PHRASE,VERB]: 
+		(
+			(
+				(
+					p__d__instance(VERB,c__Object)
+				)
+			 &
+				(
+					p__d__instance(VERB,c__Verb)
+				)
+			 &
+				(
+					p__part(VERB,PHRASE)
+				)
+			)
+		)
+	)
+).
+

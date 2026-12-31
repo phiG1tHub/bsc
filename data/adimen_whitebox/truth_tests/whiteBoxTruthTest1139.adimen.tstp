@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest1139, conjecture,
+	(?[AC,PC]: 
+		(
+			p__abstractCounterpart(AC,PC)
+		)
+	)
+).
+

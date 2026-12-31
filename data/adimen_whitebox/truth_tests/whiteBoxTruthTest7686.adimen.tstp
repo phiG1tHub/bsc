@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest7686, conjecture,
+	(?[OBJ2]: 
+		(
+			p__d__instance(OBJ2,c__VisualContentBearingObject)
+		)
+	)
+).
+

@@ -1,0 +1,60 @@
+fof( whiteBoxTruthTest7785, conjecture,
+	(?[X]: 
+		(
+			(![TEL1,TEL2,ORIGIN,DEST]: 
+				(
+					(
+						~ (
+							p__d__instance(ORIGIN,c__ContactSite)
+						)
+					 |
+						~ (
+							p__d__instance(DEST,c__ContactSite)
+						)
+					 |
+						~ (
+							p__d__instance(TEL1,c__Agent)
+						)
+					 |
+						~ (
+							p__d__instance(TEL2,c__Agent)
+						)
+					 |
+						~ (
+							p__origin(X,ORIGIN)
+						)
+					 |
+						~ (
+							p__destination(X,DEST)
+						)
+					 |
+						~ (
+							p__siteForContact(ORIGIN,TEL1)
+						)
+					 |
+						~ (
+							p__siteForContact(DEST,TEL2)
+						)
+					 |
+						~ (
+							p__d__instance(TEL1,c__Telephone)
+						)
+					 |
+						~ (
+							p__d__instance(TEL2,c__Telephone)
+						)
+					 |
+						~ (
+							p__instrument(X,TEL1)
+						)
+					 |
+						~ (
+							p__instrument(X,TEL2)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest7372, conjecture,
+	(?[B]: 
+		(
+			p__d__instance(B,c__Biopsy)
+		)
+	)
+).
+

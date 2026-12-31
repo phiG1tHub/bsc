@@ -1,0 +1,36 @@
+fof( whiteBoxTruthTest7989, conjecture,
+	(?[PROCESS,AGENT,PROCESSSTART,AGENTEND]: 
+		(
+			(
+				(
+					p__d__instance(PROCESS,c__Process)
+				)
+			 &
+				(
+					p__d__instance(PROCESSSTART,c__TimePoint)
+				)
+			 &
+				(
+					p__d__instance(AGENT,c__Agent)
+				)
+			 &
+				(
+					p__d__instance(AGENTEND,c__TimePoint)
+				)
+			 &
+				(
+					( PROCESSSTART = f__BeginFn1(f__WhenFn1(PROCESS)) )
+				)
+			 &
+				(
+					( AGENTEND = f__EndFn1(f__WhenFn1(AGENT)) )
+				)
+			 &
+				(
+					p__suffers(PROCESS,AGENT)
+				)
+			)
+		)
+	)
+).
+

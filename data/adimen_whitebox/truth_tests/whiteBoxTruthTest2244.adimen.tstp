@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest2244, conjecture,
+	(?[GET]: 
+		(
+			p__d__instance(GET,c__UnilateralGetting)
+		)
+	)
+).
+

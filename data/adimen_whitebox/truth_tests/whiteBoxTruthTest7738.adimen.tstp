@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest7738, conjecture,
+	(?[X,GRP]: 
+		(
+			(
+				(
+					p__d__instance(GRP,c__Group)
+				)
+			 &
+				(
+					p__hasUniform(GRP,X)
+				)
+			)
+		)
+	)
+).
+

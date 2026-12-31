@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest6880, conjecture,
+	(?[DOCTOR]: 
+		(
+			(![PROCESS1,PROCESS2]: 
+				(
+					(
+						~ (
+							p__d__subclass(PROCESS1,c__DiagnosticProcess)
+						)
+					 |
+						~ (
+							p__d__subclass(PROCESS2,c__TherapeuticProcess)
+						)
+					 |
+						~ (
+							p__capability(PROCESS1,c__agent,DOCTOR)
+						)
+					 |
+						~ (
+							p__capability(PROCESS2,c__agent,DOCTOR)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

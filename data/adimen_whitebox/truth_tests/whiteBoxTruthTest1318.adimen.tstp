@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest1318, conjecture,
+	(?[C,R]: 
+		(
+			~ (
+				p__radius(C,R)
+			)
+		)
+	)
+).
+

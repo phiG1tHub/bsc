@@ -1,0 +1,22 @@
+fof( whiteBoxTruthTest4200, conjecture,
+	(?[C]: 
+		(
+			(![O]: 
+				(
+					(
+						~ (
+							p__d__instance(O,c__Container)
+						)
+					 |
+						( C = O )
+					 |
+						~ (
+							p__part(C,O)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest1533, conjecture,
+	(?[PHYS1,PHYS2]: 
+		(
+			p__cooccur(PHYS1,PHYS2)
+		)
+	)
+).
+

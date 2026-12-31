@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest3825, conjecture,
+	(?[DEVICE]: 
+		(
+			p__capability(c__SurfaceChange,c__instrument,DEVICE)
+		)
+	)
+).
+

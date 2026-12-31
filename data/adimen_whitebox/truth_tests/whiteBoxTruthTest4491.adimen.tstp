@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest4491, conjecture,
+	(?[OBJ1,OBJ2,A]: 
+		(
+			(
+				(
+					p__d__instance(A,c__MetallicAlloy)
+				)
+			 &
+				(
+					p__connects(A,OBJ1,OBJ2)
+				)
+			)
+		)
+	)
+).
+

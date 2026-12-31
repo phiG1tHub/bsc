@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest6607, conjecture,
+	(?[SPRING]: 
+		(
+			p__d__instance(SPRING,c__SpringSeason)
+		)
+	)
+).
+

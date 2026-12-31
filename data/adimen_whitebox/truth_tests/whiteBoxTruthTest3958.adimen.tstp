@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest3958, conjecture,
+	(?[T]: 
+		(
+			p__d__instance(T,c__Thunder)
+		)
+	)
+).
+

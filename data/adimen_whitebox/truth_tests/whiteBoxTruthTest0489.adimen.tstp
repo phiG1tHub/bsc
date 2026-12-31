@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest0489, conjecture,
+	(?[FORMULA1,FORMULA2]: 
+		(
+			p__decreasesLikelihood(FORMULA1,FORMULA2)
+		)
+	)
+).
+

@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest5178, conjecture,
+	(?[B]: 
+		(
+			p__d__instance(B,c__BloodTypeO)
+		)
+	)
+).
+

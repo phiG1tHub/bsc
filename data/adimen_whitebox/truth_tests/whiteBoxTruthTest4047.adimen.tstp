@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest4047, conjecture,
+	(?[T]: 
+		(
+			~ (
+				p__d__instance(T,c__Tracing)
+			)
+		)
+	)
+).
+

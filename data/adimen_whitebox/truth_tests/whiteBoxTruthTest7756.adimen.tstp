@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest7756, conjecture,
+	(?[X,CRIB]: 
+		(
+			(
+				(
+					p__d__instance(CRIB,c__Crib)
+				)
+			 &
+				(
+					p__located(CRIB,X)
+				)
+			)
+		)
+	)
+).
+

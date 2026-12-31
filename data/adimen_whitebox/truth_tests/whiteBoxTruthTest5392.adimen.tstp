@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest5392, conjecture,
+	(?[P]: 
+		(
+			~ (
+				p__d__instance(P,c__Peeling)
+			)
+		)
+	)
+).
+

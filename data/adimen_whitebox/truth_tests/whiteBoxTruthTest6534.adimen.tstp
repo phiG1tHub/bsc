@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest6534, conjecture,
+	(?[SHARE]: 
+		(
+			~ (
+				p__d__instance(SHARE,c__Sharing)
+			)
+		)
+	)
+).
+

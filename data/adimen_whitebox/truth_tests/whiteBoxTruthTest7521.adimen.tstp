@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest7521, conjecture,
+	(?[AREA,PLACE,GEO]: 
+		(
+			(
+				(
+					p__d__instance(AREA,c__PostcodeArea)
+				)
+			 &
+				(
+					p__d__instance(PLACE,c__PostalPlace)
+				)
+			 &
+				(
+					p__postPostcodeArea(PLACE,AREA)
+				)
+			 &
+				(
+					p__geographicSubregion(AREA,GEO)
+				)
+			 &
+				(
+					p__d__instance(GEO,c__StateOrProvince)
+				)
+			)
+		)
+	)
+).
+

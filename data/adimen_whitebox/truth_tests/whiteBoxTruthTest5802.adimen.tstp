@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest5802, conjecture,
+	(?[DSTORE,DATA]: 
+		(
+			(
+				(
+					p__d__instance(DATA,c__ContentBearingObject)
+				)
+			 &
+				(
+					p__stored(DATA,DSTORE)
+				)
+			)
+		)
+	)
+).
+

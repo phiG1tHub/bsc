@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest7054, conjecture,
+	(?[B]: 
+		(
+			(![CD]: 
+				(
+					(
+						~ (
+							p__d__instance(CD,c__CuttingDevice)
+						)
+					 |
+						~ (
+							p__part(B,CD)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest5864, conjecture,
+	(?[PROGRAM,NUMBER,EPISODE]: 
+		(
+			~ (
+				( EPISODE = f__SeriesVolumeFn2(PROGRAM,NUMBER) )
+			)
+		)
+	)
+).
+

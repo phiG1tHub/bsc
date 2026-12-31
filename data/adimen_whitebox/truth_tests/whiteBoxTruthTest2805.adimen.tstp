@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest2805, conjecture,
+	(?[COVER,BODY]: 
+		(
+			(
+				(
+					p__d__instance(BODY,c__Object)
+				)
+			 &
+				(
+					p__superficialPart(COVER,BODY)
+				)
+			 &
+				(
+					(
+						p__d__instance(BODY,c__Organism)
+					 |
+						p__d__instance(BODY,c__BodyPart)
+					)
+				)
+			)
+		)
+	)
+).
+

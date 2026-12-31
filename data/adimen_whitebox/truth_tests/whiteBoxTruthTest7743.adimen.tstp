@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest7743, conjecture,
+	(?[X]: 
+		(
+			(![PROC,DESIGN]: 
+				(
+					(
+						~ (
+							p__d__instance(PROC,c__IntentionalProcess)
+						)
+					 |
+						~ (
+							p__result(PROC,DESIGN)
+						)
+					 |
+						~ (
+							p__represents(X,DESIGN)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

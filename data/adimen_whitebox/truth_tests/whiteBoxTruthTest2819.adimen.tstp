@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest2819, conjecture,
+	(?[VERT]: 
+		(
+			p__d__instance(VERT,c__Vertebrate)
+		)
+	)
+).
+

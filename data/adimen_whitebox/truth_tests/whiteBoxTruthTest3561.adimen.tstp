@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest3561, conjecture,
+	(?[CLUB]: 
+		(
+			p__d__instance(CLUB,c__Club)
+		)
+	)
+).
+

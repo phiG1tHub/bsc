@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest0543, conjecture,
+	(?[CLASS]: 
+		(
+			p__d__subclass(CLASS,c__Integer)
+		)
+	)
+).
+

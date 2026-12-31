@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest7354, conjecture,
+	(?[D]: 
+		(
+			p__d__instance(D,c__Canine)
+		)
+	)
+).
+

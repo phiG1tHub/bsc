@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest1362, conjecture,
+	(?[DEPTH,OBJ1,OBJ2]: 
+		(
+			~ (
+				p__depth(OBJ1,OBJ2,DEPTH)
+			)
+		)
+	)
+).
+

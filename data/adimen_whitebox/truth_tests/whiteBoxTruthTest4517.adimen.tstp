@@ -1,0 +1,36 @@
+fof( whiteBoxTruthTest4517, conjecture,
+	(?[DISEASE]: 
+		(
+			(![AGENT]: 
+				(
+					(
+						~ (
+							p__d__instance(AGENT,c__Microorganism)
+						)
+					 |
+						(?[VICTIM]: 
+							(
+								(
+									(
+										p__d__instance(VICTIM,c__Object)
+									)
+								 &
+									(
+										p__attribute(VICTIM,DISEASE)
+									)
+								 &
+									(
+										~ (
+											p__located(AGENT,VICTIM)
+										)
+									)
+								)
+							)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

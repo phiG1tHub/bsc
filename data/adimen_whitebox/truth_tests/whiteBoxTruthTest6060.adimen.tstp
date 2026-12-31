@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest6060, conjecture,
+	(?[RADIO]: 
+		(
+			p__d__instance(RADIO,c__RadioReceiver)
+		)
+	)
+).
+

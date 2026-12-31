@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest7465, conjecture,
+	(?[UNITSTR,BLDG]: 
+		(
+			(![UNIT]: 
+				(
+					(
+						~ (
+							p__d__instance(UNIT,c__Room)
+						)
+					 |
+						~ (
+							p__names(UNITSTR,UNIT)
+						)
+					 |
+						~ (
+							p__located(UNIT,BLDG)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

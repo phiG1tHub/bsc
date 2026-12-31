@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest1611, conjecture,
+	(?[INTERVALTYPE]: 
+		(
+			p__d__subclass(INTERVALTYPE,c__TimeInterval)
+		)
+	)
+).
+

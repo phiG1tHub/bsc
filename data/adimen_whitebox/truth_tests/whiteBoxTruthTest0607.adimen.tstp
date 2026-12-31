@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest0607, conjecture,
+	(?[RELATION,CLASS]: 
+		(
+			p__equivalenceRelationOn(RELATION,CLASS)
+		)
+	)
+).
+

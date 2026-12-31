@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest4888, conjecture,
+	(?[STEEPLE]: 
+		(
+			p__d__instance(STEEPLE,c__Steeple)
+		)
+	)
+).
+

@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest6651, conjecture,
+	(?[PERSON,PROP]: 
+		(
+			(
+				(
+					p__d__instance(PROP,c__Formula)
+				)
+			 &
+				(
+					p__disapproves(PERSON,PROP)
+				)
+			)
+		)
+	)
+).
+

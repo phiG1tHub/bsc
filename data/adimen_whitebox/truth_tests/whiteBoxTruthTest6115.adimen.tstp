@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest6115, conjecture,
+	(?[P,A]: 
+		(
+			(
+				~ (
+					p__d__instance(A,c__Process)
+				)
+			 |
+				~ (
+					p__d__instance(P,c__DramaticPerformance)
+				)
+			 |
+				~ (
+					p__subProcess(A,P)
+				)
+			)
+		)
+	)
+).
+

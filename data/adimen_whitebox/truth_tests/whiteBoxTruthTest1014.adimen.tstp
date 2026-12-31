@@ -1,0 +1,68 @@
+fof( whiteBoxTruthTest1014, conjecture,
+	(?[GRAPH]: 
+		(
+			(![NODE1,NODE2,NODE3,ARC1,ARC2]: 
+				(
+					(
+						~ (
+							p__d__instance(NODE1,c__GraphNode)
+						)
+					 |
+						~ (
+							p__d__instance(NODE2,c__GraphNode)
+						)
+					 |
+						~ (
+							p__d__instance(NODE3,c__GraphNode)
+						)
+					 |
+						~ (
+							p__d__instance(ARC1,c__GraphArc)
+						)
+					 |
+						~ (
+							p__d__instance(ARC2,c__GraphArc)
+						)
+					 |
+						~ (
+							p__graphPart(NODE1,GRAPH)
+						)
+					 |
+						~ (
+							p__graphPart(NODE2,GRAPH)
+						)
+					 |
+						~ (
+							p__graphPart(NODE3,GRAPH)
+						)
+					 |
+						~ (
+							p__graphPart(ARC1,GRAPH)
+						)
+					 |
+						~ (
+							p__graphPart(ARC2,GRAPH)
+						)
+					 |
+						~ (
+							p__links(NODE1,NODE2,ARC1)
+						)
+					 |
+						~ (
+							p__links(NODE2,NODE3,ARC2)
+						)
+					 |
+						( NODE1 = NODE2 )
+					 |
+						( NODE2 = NODE3 )
+					 |
+						( NODE1 = NODE3 )
+					 |
+						( ARC1 = ARC2 )
+					)
+				)
+			)
+		)
+	)
+).
+

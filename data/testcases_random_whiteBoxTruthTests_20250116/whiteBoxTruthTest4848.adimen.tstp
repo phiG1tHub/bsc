@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest4848, conjecture,
+	(?[S,T1]: 
+		(
+			~ (
+				p__contestParticipant(S,T1)
+			)
+		)
+	)
+).
+

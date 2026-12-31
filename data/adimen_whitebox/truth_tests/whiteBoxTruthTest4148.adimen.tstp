@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest4148, conjecture,
+	(?[CLAY]: 
+		(
+			~ (
+				p__d__instance(CLAY,c__Clay)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest6144, conjecture,
+	(?[RESOLUTION]: 
+		(
+			(![AGENT,MEETING]: 
+				(
+					(
+						~ (
+							p__d__instance(AGENT,c__Organization)
+						)
+					 |
+						~ (
+							p__agent(RESOLUTION,AGENT)
+						)
+					 |
+						~ (
+							p__subProcess(RESOLUTION,MEETING)
+						)
+					 |
+						~ (
+							p__d__instance(MEETING,c__FormalMeeting)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

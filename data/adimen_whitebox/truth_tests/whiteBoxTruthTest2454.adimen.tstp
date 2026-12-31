@@ -1,0 +1,30 @@
+fof( whiteBoxTruthTest2454, conjecture,
+	(?[INTERACTION,AGENT1,AGENT2]: 
+		(
+			(
+				(
+					p__involvedInEvent(INTERACTION,AGENT1)
+				)
+			 &
+				(
+					p__involvedInEvent(INTERACTION,AGENT2)
+				)
+			 &
+				(
+					p__d__instance(AGENT1,c__Agent)
+				)
+			 &
+				(
+					p__d__instance(AGENT2,c__Agent)
+				)
+			 &
+				(
+					~ (
+						( AGENT1 = AGENT2 )
+					)
+				)
+			)
+		)
+	)
+).
+

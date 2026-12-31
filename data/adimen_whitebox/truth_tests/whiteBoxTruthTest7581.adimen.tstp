@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest7581, conjecture,
+	(?[M]: 
+		(
+			(
+				(
+					p__d__instance(M,c__Microwave)
+				)
+			 &
+				(
+					p__attribute(M,c__DeviceOn)
+				)
+			)
+		)
+	)
+).
+

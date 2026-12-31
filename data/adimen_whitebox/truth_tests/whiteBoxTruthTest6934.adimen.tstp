@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest6934, conjecture,
+	(?[CLOSE]: 
+		(
+			~ (
+				p__d__instance(CLOSE,c__ClosingContract)
+			)
+		)
+	)
+).
+

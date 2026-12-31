@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest5563, conjecture,
+	(?[S]: 
+		(
+			~ (
+				p__d__instance(S,c__Sinking)
+			)
+		)
+	)
+).
+

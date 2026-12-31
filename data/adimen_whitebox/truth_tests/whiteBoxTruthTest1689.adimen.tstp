@@ -1,0 +1,30 @@
+fof( whiteBoxTruthTest1689, conjecture,
+	(?[COLL,OBJ1,OBJ2]: 
+		(
+			(
+				~ (
+					p__d__instance(COLL,c__Collection)
+				)
+			 |
+				~ (
+					p__d__instance(OBJ1,c__SelfConnectedObject)
+				)
+			 |
+				~ (
+					p__d__instance(OBJ2,c__SelfConnectedObject)
+				)
+			 |
+				~ (
+					p__member(OBJ1,COLL)
+				)
+			 |
+				~ (
+					p__member(OBJ2,COLL)
+				)
+			 |
+				( OBJ1 = OBJ2 )
+			)
+		)
+	)
+).
+

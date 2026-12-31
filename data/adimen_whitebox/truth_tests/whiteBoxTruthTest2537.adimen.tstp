@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest2537, conjecture,
+	(?[WAR,AGENT]: 
+		(
+			(
+				~ (
+					p__d__instance(AGENT,c__Agent)
+				)
+			 |
+				~ (
+					p__d__instance(AGENT,c__Collection)
+				)
+			 |
+				~ (
+					p__d__instance(WAR,c__War)
+				)
+			 |
+				~ (
+					p__agent(WAR,AGENT)
+				)
+			)
+		)
+	)
+).
+

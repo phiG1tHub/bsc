@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest2471, conjecture,
+	(?[AGENT,EXPRESS]: 
+		(
+			(
+				(
+					p__d__instance(AGENT,c__Agent)
+				)
+			 &
+				(
+					p__d__instance(EXPRESS,c__Expressing)
+				)
+			 &
+				(
+					p__agent(EXPRESS,AGENT)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest2534, conjecture,
+	(?[BATTLE]: 
+		(
+			~ (
+				p__d__instance(BATTLE,c__Battle)
+			)
+		)
+	)
+).
+

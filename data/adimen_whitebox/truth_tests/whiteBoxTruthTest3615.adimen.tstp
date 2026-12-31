@@ -1,0 +1,36 @@
+fof( whiteBoxTruthTest3615, conjecture,
+	(?[CASE,CARTRIDGE,BULLET,K]: 
+		(
+			(
+				(
+					p__d__instance(CARTRIDGE,c__BulletCartridge)
+				)
+			 &
+				(
+					p__d__instance(BULLET,c__Bullet)
+				)
+			 &
+				(
+					p__d__instance(K,c__Keeping)
+				)
+			 &
+				(
+					p__properPart(CASE,CARTRIDGE)
+				)
+			 &
+				(
+					p__properPart(BULLET,CARTRIDGE)
+				)
+			 &
+				(
+					p__agent(K,CASE)
+				)
+			 &
+				(
+					p__patient(K,BULLET)
+				)
+			)
+		)
+	)
+).
+

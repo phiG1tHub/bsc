@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest1279, conjecture,
+	(?[NUMBER]: 
+		(
+			( f__MeasureFn2(NUMBER,c__Pint) = f__MeasureFn2(f__DivisionFn2(NUMBER,c__2),c__Quart) )
+		)
+	)
+).
+

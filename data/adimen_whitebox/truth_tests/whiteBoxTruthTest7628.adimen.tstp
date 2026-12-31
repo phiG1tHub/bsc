@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest7628, conjecture,
+	(?[X,Y,TEMPX,TEMPY]: 
+		(
+			(
+				(
+					p__measure(X,TEMPX)
+				)
+			 &
+				(
+					p__d__instance(TEMPX,c__TemperatureMeasure)
+				)
+			 &
+				(
+					p__measure(Y,TEMPY)
+				)
+			 &
+				(
+					p__d__instance(TEMPY,c__TemperatureMeasure)
+				)
+			 &
+				(
+					p__greaterThan(TEMPY,TEMPX)
+				)
+			)
+		)
+	)
+).
+

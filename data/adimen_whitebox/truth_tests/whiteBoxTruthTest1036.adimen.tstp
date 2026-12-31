@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest1036, conjecture,
+	(?[NODE,ARC]: 
+		(
+			~ (
+				( f__InitialNodeFn1(ARC) = NODE )
+			)
+		)
+	)
+).
+

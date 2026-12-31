@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest2368, conjecture,
+	(?[COMBINE]: 
+		(
+			p__d__instance(COMBINE,c__Combining)
+		)
+	)
+).
+

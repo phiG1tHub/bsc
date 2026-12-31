@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest4908, conjecture,
+	(?[DISTRICT]: 
+		(
+			(![CITY]: 
+				(
+					(
+						~ (
+							p__d__instance(CITY,c__City)
+						)
+					 |
+						~ (
+							p__geopoliticalSubdivision(DISTRICT,CITY)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

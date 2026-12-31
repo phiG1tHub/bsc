@@ -1,0 +1,3 @@
+<component name="DependencyValidationManager">
+  <scope name="src, tests and evaluation" pattern="file:src//*&amp;&amp;!file:src/TPTP-v9.2.1//*||file:tests//*||file:evaluation//*||file:experiments//*" />
+</component>

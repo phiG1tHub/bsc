@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest5346, conjecture,
+	(?[LIP]: 
+		(
+			p__d__instance(LIP,c__Lip)
+		)
+	)
+).
+

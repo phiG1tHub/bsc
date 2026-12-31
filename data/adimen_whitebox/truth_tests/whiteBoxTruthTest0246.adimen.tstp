@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest0246, conjecture,
+	(?[SUBSTANCE,PROCESS]: 
+		(
+			p__result(PROCESS,SUBSTANCE)
+		)
+	)
+).
+

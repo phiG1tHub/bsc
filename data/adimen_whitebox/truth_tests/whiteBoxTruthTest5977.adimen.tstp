@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest5977, conjecture,
+	(?[WAY,ARTIFACT]: 
+		(
+			(
+				(
+					p__d__instance(ARTIFACT,c__Object)
+				)
+			 &
+				(
+					p__part(WAY,ARTIFACT)
+				)
+			 &
+				(
+					(
+						p__d__instance(ARTIFACT,c__Building)
+					 |
+						p__d__instance(ARTIFACT,c__Room)
+					)
+				)
+			)
+		)
+	)
+).
+

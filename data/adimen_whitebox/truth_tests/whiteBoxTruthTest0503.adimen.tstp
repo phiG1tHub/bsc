@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest0503, conjecture,
+	(?[REL,AGENT,THING]: 
+		(
+			(
+				~ (
+					p__d__instance(REL,c__BinaryRelation)
+				)
+			 |
+				~ (
+					p__d__instance(REL,c__ObjectAttitude)
+				)
+			 |
+				~ (
+					p__d__holds3(REL,AGENT,THING)
+				)
+			)
+		)
+	)
+).
+

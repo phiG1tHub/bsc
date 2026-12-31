@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest3635, conjecture,
+	(?[L,A]: 
+		(
+			p__axis(A,L)
+		)
+	)
+).
+

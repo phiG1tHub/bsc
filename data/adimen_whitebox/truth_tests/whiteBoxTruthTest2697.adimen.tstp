@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest2697, conjecture,
+	(?[ALGA]: 
+		(
+			~ (
+				p__d__instance(ALGA,c__Alga)
+			)
+		)
+	)
+).
+

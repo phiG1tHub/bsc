@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest2204, conjecture,
+	(?[AGENT2,AGENT1,OBJ]: 
+		(
+			(![GET]: 
+				(
+					(
+						~ (
+							p__d__instance(GET,c__Getting)
+						)
+					 |
+						~ (
+							p__agent(GET,AGENT2)
+						)
+					 |
+						~ (
+							p__origin(GET,AGENT1)
+						)
+					 |
+						~ (
+							p__patient(GET,OBJ)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

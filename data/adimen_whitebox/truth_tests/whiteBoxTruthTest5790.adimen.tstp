@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest5790, conjecture,
+	(?[REC]: 
+		(
+			(![DS]: 
+				(
+					(
+						~ (
+							p__d__instance(DS,c__DataStorageDevice)
+						)
+					 |
+						~ (
+							p__stored(REC,DS)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

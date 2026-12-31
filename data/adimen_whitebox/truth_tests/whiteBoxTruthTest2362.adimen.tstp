@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest2362, conjecture,
+	(?[ATTACH]: 
+		(
+			p__d__instance(ATTACH,c__Attaching)
+		)
+	)
+).
+

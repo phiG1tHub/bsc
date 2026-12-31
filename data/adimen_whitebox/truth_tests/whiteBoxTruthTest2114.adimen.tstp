@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest2114, conjecture,
+	(?[CORD]: 
+		(
+			~ (
+				p__d__instance(CORD,c__VocalCords)
+			)
+		)
+	)
+).
+

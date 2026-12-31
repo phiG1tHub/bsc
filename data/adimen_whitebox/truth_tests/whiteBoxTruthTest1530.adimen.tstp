@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest1530, conjecture,
+	(?[PHYS1,PHYS2]: 
+		(
+			~ (
+				( f__WhenFn1(PHYS1) = f__WhenFn1(PHYS2) )
+			)
+		)
+	)
+).
+

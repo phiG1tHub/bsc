@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest6744, conjecture,
+	(?[SHRUG,SHOULDER]: 
+		(
+			(
+				(
+					p__d__instance(SHRUG,c__Shrugging)
+				)
+			 &
+				(
+					p__patient(SHRUG,SHOULDER)
+				)
+			)
+		)
+	)
+).
+

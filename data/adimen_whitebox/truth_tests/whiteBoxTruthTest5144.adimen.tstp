@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest5144, conjecture,
+	(?[T]: 
+		(
+			p__d__instance(T,c__Tendon)
+		)
+	)
+).
+

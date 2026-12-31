@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest1481, conjecture,
+	(?[POINT1,POINT2,POINT3]: 
+		(
+			p__temporallyBetweenOrEqual(POINT1,POINT2,POINT3)
+		)
+	)
+).
+

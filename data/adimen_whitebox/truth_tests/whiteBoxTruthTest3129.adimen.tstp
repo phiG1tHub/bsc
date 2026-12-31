@@ -1,0 +1,34 @@
+fof( whiteBoxTruthTest3129, conjecture,
+	(?[GROUP,BELIEF]: 
+		(
+			(
+				(
+					p__d__instance(BELIEF,c__Formula)
+				)
+			 &
+				(
+					(![MEMB]: 
+						(
+							(
+								~ (
+									p__d__instance(MEMB,c__SelfConnectedObject)
+								)
+							 |
+								~ (
+									p__d__instance(MEMB,c__CognitiveAgent)
+								)
+							 |
+								~ (
+									p__member(MEMB,GROUP)
+								)
+							 |
+								p__believes(MEMB,BELIEF)
+							)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

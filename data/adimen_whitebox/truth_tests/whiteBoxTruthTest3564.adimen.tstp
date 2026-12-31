@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest3564, conjecture,
+	(?[O,Y]: 
+		(
+			~ (
+				p__dateEstablished(O,f__YearFn1(Y))
+			)
+		)
+	)
+).
+

@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest5274, conjecture,
+	(?[C]: 
+		(
+			(![A,V]: 
+				(
+					(
+						~ (
+							p__d__instance(A,c__Artery)
+						)
+					 |
+						~ (
+							p__d__instance(V,c__Vein)
+						)
+					 |
+						~ (
+							p__connects(C,A,V)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

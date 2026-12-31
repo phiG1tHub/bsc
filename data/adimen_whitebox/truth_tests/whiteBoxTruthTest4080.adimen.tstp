@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest4080, conjecture,
+	(?[W]: 
+		(
+			~ (
+				p__capability(c__DirectionChange,c__instrument,W)
+			)
+		)
+	)
+).
+

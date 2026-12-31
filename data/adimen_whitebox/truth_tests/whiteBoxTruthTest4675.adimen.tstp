@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest4675, conjecture,
+	(?[UNIT]: 
+		(
+			p__d__instance(UNIT,c__SingleFamilyResidence)
+		)
+	)
+).
+

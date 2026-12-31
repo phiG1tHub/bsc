@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest7482, conjecture,
+	(?[PLACE,CITY]: 
+		(
+			p__postCity(PLACE,CITY)
+		)
+	)
+).
+

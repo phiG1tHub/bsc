@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest5490, conjecture,
+	(?[TOE]: 
+		(
+			(![FOOT]: 
+				(
+					(
+						~ (
+							p__d__instance(FOOT,c__Foot)
+						)
+					 |
+						~ (
+							p__part(TOE,FOOT)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

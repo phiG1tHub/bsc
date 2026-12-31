@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest3886, conjecture,
+	(?[H,H1]: 
+		(
+			~ (
+				p__lessThan(H1,f__MultiplicationFn2(c__3,H))
+			)
+		)
+	)
+).
+

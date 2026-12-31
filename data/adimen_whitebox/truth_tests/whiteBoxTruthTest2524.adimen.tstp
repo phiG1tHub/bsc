@@ -1,0 +1,22 @@
+fof( whiteBoxTruthTest2524, conjecture,
+	(?[COOPERATE,PURP]: 
+		(
+			(![AGENT]: 
+				(
+					(
+						~ (
+							p__d__instance(AGENT,c__CognitiveAgent)
+						)
+					 |
+						~ (
+							p__agent(COOPERATE,AGENT)
+						)
+					 |
+						p__hasPurposeForAgent(COOPERATE,PURP,AGENT)
+					)
+				)
+			)
+		)
+	)
+).
+

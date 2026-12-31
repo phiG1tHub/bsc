@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest6706, conjecture,
+	(?[WAR]: 
+		(
+			p__d__instance(WAR,c__CivilWar)
+		)
+	)
+).
+

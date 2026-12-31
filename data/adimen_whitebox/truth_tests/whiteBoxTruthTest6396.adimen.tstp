@@ -1,0 +1,32 @@
+fof( whiteBoxTruthTest6396, conjecture,
+	(?[DEPTH,AREA]: 
+		(
+			(![BOTTOM,TOP]: 
+				(
+					(
+						~ (
+							p__d__instance(BOTTOM,c__SelfConnectedObject)
+						)
+					 |
+						~ (
+							p__d__instance(TOP,c__SelfConnectedObject)
+						)
+					 |
+						~ (
+							p__depth(TOP,BOTTOM,DEPTH)
+						)
+					 |
+						~ (
+							p__top(TOP,AREA)
+						)
+					 |
+						~ (
+							p__bottom(BOTTOM,AREA)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

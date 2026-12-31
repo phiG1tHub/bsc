@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest7279, conjecture,
+	(?[S]: 
+		(
+			(![P,H]: 
+				(
+					(
+						~ (
+							p__experiencer(S,H)
+						)
+					 |
+						~ (
+							p__d__instance(H,c__Human)
+						)
+					 |
+						~ (
+							p__destination(S,P)
+						)
+					 |
+						~ (
+							p__d__instance(P,c__Seat)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

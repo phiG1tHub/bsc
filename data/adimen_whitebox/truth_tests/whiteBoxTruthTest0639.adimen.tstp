@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest0639, conjecture,
+	(?[SIT1,SIT2]: 
+		(
+			p__causesProposition(SIT1,SIT2)
+		)
+	)
+).
+

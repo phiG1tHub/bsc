@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest6234, conjecture,
+	(?[SCHOOL]: 
+		(
+			~ (
+				p__d__instance(SCHOOL,c__HighSchool)
+			)
+		)
+	)
+).
+

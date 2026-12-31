@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest1390, conjecture,
+	(?[POINT,OTHERPOINT]: 
+		(
+			~ (
+				p__temporallyBetween(POINT,OTHERPOINT,c__PositiveInfinity)
+			)
+		)
+	)
+).
+

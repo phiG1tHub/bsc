@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest5984, conjecture,
+	(?[C]: 
+		(
+			(![R]: 
+				(
+					(
+						~ (
+							p__d__instance(R,c__SelfConnectedObject)
+						)
+					 |
+						~ (
+							p__top(C,R)
+						)
+					 |
+						~ (
+							p__d__instance(R,c__Room)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

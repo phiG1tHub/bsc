@@ -1,0 +1,40 @@
+fof( whiteBoxTruthTest7597, conjecture,
+	(?[X]: 
+		(
+			(![FIRE,DISCOVER,WM]: 
+				(
+					(
+						~ (
+							p__d__instance(DISCOVER,c__Discovering)
+						)
+					 |
+						~ (
+							p__d__instance(FIRE,c__Fire)
+						)
+					 |
+						~ (
+							p__instrument(DISCOVER,X)
+						)
+					 |
+						~ (
+							p__patient(DISCOVER,FIRE)
+						)
+					 |
+						~ (
+							p__d__instance(WM,c__WaterMotion)
+						)
+					 |
+						~ (
+							p__origin(WM,X)
+						)
+					 |
+						~ (
+							p__causes(DISCOVER,WM)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

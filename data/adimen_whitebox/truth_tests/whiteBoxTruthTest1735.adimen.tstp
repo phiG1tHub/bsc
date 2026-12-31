@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest1735, conjecture,
+	(?[OBJECT,WIDTH,SIDE1,SIDE2]: 
+		(
+			(
+				(
+					p__d__instance(SIDE1,c__SelfConnectedObject)
+				)
+			 &
+				(
+					p__d__instance(SIDE2,c__SelfConnectedObject)
+				)
+			 &
+				(
+					p__side(SIDE1,OBJECT)
+				)
+			 &
+				(
+					p__side(SIDE2,OBJECT)
+				)
+			 &
+				(
+					p__distance(SIDE1,SIDE2,WIDTH)
+				)
+			)
+		)
+	)
+).
+

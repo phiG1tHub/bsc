@@ -1,0 +1,34 @@
+fof( whiteBoxTruthTest4204, conjecture,
+	(?[TAPE]: 
+		(
+			(![PART]: 
+				(
+					(
+						~ (
+							p__d__instance(PART,c__Object)
+						)
+					 |
+						~ (
+							p__part(PART,TAPE)
+						)
+					 |
+						(
+							(
+								~ (
+									p__d__instance(PART,c__Paper)
+								)
+							)
+						 &
+							(
+								~ (
+									p__d__instance(PART,c__Fabric)
+								)
+							)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

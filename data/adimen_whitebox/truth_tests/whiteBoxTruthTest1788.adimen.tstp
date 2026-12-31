@@ -1,0 +1,28 @@
+fof( whiteBoxTruthTest1788, conjecture,
+	(?[OBJ3,OBJ1,OBJ2,PART]: 
+		(
+			(
+				(
+					p__d__instance(OBJ2,c__Object)
+				)
+			 &
+				(
+					p__d__instance(OBJ1,c__Object)
+				)
+			 &
+				(
+					p__d__instance(OBJ3,c__Object)
+				)
+			 &
+				(
+					( OBJ3 = f__MereologicalDifferenceFn2(OBJ1,OBJ2) )
+				)
+			 &
+				(
+					p__d__instance(PART,c__Object)
+				)
+			)
+		)
+	)
+).
+

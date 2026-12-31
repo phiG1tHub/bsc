@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest6730, conjecture,
+	(?[A]: 
+		(
+			~ (
+				p__attribute(A,c__Deaf)
+			)
+		)
+	)
+).
+

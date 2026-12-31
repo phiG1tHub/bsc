@@ -1,0 +1,38 @@
+fof( whiteBoxTruthTest6690, conjecture,
+	(?[DIALYSIS]: 
+		(
+			(![SOLUTION,SUBSTANCE1,SUBSTANCE2]: 
+				(
+					(
+						~ (
+							p__resource(DIALYSIS,SOLUTION)
+						)
+					 |
+						~ (
+							p__d__instance(SOLUTION,c__Solution)
+						)
+					 |
+						~ (
+							p__result(DIALYSIS,SUBSTANCE1)
+						)
+					 |
+						~ (
+							p__d__instance(SUBSTANCE1,c__PureSubstance)
+						)
+					 |
+						~ (
+							p__result(DIALYSIS,SUBSTANCE2)
+						)
+					 |
+						~ (
+							p__d__instance(SUBSTANCE2,c__PureSubstance)
+						)
+					 |
+						( SUBSTANCE1 = SUBSTANCE2 )
+					)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest6921, conjecture,
+	(?[WORK,PERSON,INST]: 
+		(
+			(
+				(
+					p__d__instance(INST,WORK)
+				)
+			 &
+				(
+					p__d__instance(INST,c__Working)
+				)
+			 &
+				(
+					p__agent(INST,PERSON)
+				)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest5621, conjecture,
+	(?[CAMERA]: 
+		(
+			p__d__instance(CAMERA,c__Camera)
+		)
+	)
+).
+

@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest3899, conjecture,
+	(?[T]: 
+		(
+			p__attribute(T,c__SymmetricShape)
+		)
+	)
+).
+

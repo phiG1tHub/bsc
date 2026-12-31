@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest3822, conjecture,
+	(?[DEVICE]: 
+		(
+			p__d__instance(DEVICE,c__FileDevice)
+		)
+	)
+).
+

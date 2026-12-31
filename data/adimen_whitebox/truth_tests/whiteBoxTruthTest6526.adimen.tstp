@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest6526, conjecture,
+	(?[DIRECT,ACT]: 
+		(
+			(
+				(
+					p__d__instance(DIRECT,c__DramaticDirecting)
+				)
+			 &
+				(
+					p__patient(DIRECT,ACT)
+				)
+			)
+		)
+	)
+).
+

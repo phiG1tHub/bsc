@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest0519, conjecture,
+	(?[AGENT,OBJECT]: 
+		(
+			p__wants(AGENT,OBJECT)
+		)
+	)
+).
+

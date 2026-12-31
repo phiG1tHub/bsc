@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest7512, conjecture,
+	(?[AREA]: 
+		(
+			~ (
+				p__d__instance(AREA,c__PostcodeArea)
+			)
+		)
+	)
+).
+

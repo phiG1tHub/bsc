@@ -1,0 +1,34 @@
+fof( whiteBoxTruthTest4280, conjecture,
+	(?[POLYGON,PART]: 
+		(
+			(
+				(
+					~ (
+						p__sideOfFigure(PART,POLYGON)
+					)
+				)
+			 &
+				(
+					(![SIDE]: 
+						(
+							(
+								~ (
+									p__d__instance(SIDE,c__OneDimensionalFigure)
+								)
+							 |
+								~ (
+									p__sideOfFigure(SIDE,POLYGON)
+								)
+							 |
+								~ (
+									p__geometricPart(PART,SIDE)
+								)
+							)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

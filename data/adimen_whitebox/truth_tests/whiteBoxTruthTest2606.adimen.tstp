@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest2606, conjecture,
+	(?[REGION]: 
+		(
+			~ (
+				p__attribute(REGION,c__Illuminated)
+			)
+		)
+	)
+).
+

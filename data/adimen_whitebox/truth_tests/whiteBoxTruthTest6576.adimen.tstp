@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest6576, conjecture,
+	(?[NUMBER]: 
+		(
+			~ (
+				( f__MeasureFn2(NUMBER,c__CenturyDuration) = f__MeasureFn2(f__MultiplicationFn2(NUMBER,c__100),c__YearDuration) )
+			)
+		)
+	)
+).
+

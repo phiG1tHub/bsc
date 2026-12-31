@@ -1,0 +1,26 @@
+fof( whiteBoxTruthTest4274, conjecture,
+	(?[LINE,CIRCLE,POINT1,POINT2]: 
+		(
+			(
+				(
+					p__d__instance(POINT2,c__GeometricPoint)
+				)
+			 &
+				(
+					p__pointOfFigure(POINT2,LINE)
+				)
+			 &
+				(
+					p__pointOfFigure(POINT2,CIRCLE)
+				)
+			 &
+				(
+					~ (
+						( POINT1 = POINT2 )
+					)
+				)
+			)
+		)
+	)
+).
+

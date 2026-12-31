@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest7265, conjecture,
+	(?[OBJ,ROLE,CLASS,TIME,PLACE]: 
+		(
+			~ (
+				p__playsRoleInEventOfType(OBJ,ROLE,CLASS,TIME,PLACE)
+			)
+		)
+	)
+).
+

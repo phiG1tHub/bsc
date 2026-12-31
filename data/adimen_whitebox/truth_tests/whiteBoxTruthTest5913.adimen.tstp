@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest5913, conjecture,
+	(?[H]: 
+		(
+			p__d__instance(H,c__Holiday)
+		)
+	)
+).
+

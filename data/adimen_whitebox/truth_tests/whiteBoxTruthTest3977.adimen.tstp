@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest3977, conjecture,
+	(?[L,V]: 
+		(
+			p__part(L,f__BackFn1(V))
+		)
+	)
+).
+

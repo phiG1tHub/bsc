@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest7090, conjecture,
+	(?[C,VEH]: 
+		(
+			(![DRIVE]: 
+				(
+					(
+						~ (
+							p__d__instance(DRIVE,c__Driving)
+						)
+					 |
+						~ (
+							p__overlapsTemporally(f__WhenFn1(DRIVE),f__WhenFn1(C))
+						)
+					 |
+						~ (
+							p__patient(DRIVE,VEH)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

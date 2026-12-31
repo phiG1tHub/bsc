@@ -1,0 +1,32 @@
+fof( whiteBoxTruthTest6890, conjecture,
+	(?[H]: 
+		(
+			(![T,EV]: 
+				(
+					(
+						~ (
+							p__d__subclass(T,c__Text)
+						)
+					 |
+						~ (
+							p__d__instance(EV,c__Process)
+						)
+					 |
+						~ (
+							p__overlapsTemporally(f__WhenFn1(EV),f__WhenFn1(H))
+						)
+					 |
+						~ (
+							p__authors(H,T)
+						)
+					 |
+						~ (
+							p__refers(T,EV)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

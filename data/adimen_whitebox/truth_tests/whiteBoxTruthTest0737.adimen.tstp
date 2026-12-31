@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest0737, conjecture,
+	(?[REP]: 
+		(
+			p__d__instance(REP,c__LinguisticExpression)
+		)
+	)
+).
+

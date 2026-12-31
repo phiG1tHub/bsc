@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest1342, conjecture,
+	(?[OBJ2,OBJ1,QUANT]: 
+		(
+			(
+				(
+					p__d__instance(QUANT,c__LengthMeasure)
+				)
+			 &
+				(
+					p__d__instance(OBJ2,c__Physical)
+				)
+			 &
+				(
+					p__d__instance(OBJ1,c__Physical)
+				)
+			 &
+				(
+					p__distance(OBJ1,OBJ2,QUANT)
+				)
+			)
+		)
+	)
+).
+

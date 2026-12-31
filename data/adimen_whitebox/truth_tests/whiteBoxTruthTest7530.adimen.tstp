@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest7530, conjecture,
+	(?[WHOLE]: 
+		(
+			p__d__instance(WHOLE,c__TelecomNumber)
+		)
+	)
+).
+

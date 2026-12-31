@@ -1,0 +1,24 @@
+fof( whiteBoxTruthTest6308, conjecture,
+	(?[SS]: 
+		(
+			(![S]: 
+				(
+					(
+						~ (
+							p__d__instance(S,c__Sport)
+						)
+					 |
+						~ (
+							p__subProcess(SS,S)
+						)
+					 |
+						~ (
+							p__starts(f__WhenFn1(SS),f__WhenFn1(S))
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

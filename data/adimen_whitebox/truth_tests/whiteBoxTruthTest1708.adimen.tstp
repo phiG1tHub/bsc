@@ -1,0 +1,10 @@
+fof( whiteBoxTruthTest1708, conjecture,
+	(?[OBJ2,OBJ1]: 
+		(
+			~ (
+				p__superficialPart(OBJ1,OBJ2)
+			)
+		)
+	)
+).
+

@@ -1,0 +1,16 @@
+fof( whiteBoxTruthTest7467, conjecture,
+	(?[PLACE,FLR]: 
+		(
+			(
+				(
+					p__d__instance(FLR,c__SymbolicString)
+				)
+			 &
+				(
+					p__floorCode(FLR,PLACE)
+				)
+			)
+		)
+	)
+).
+

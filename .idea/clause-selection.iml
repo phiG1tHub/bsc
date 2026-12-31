@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module external.system.id="pyproject.toml" type="PYTHON_MODULE" version="4">
+  <component name="NewModuleRootManager">
+    <content url="file://$MODULE_DIR$">
+      <sourceFolder url="file://$MODULE_DIR$/src" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/tests" isTestSource="true" />
+      <sourceFolder url="file://$MODULE_DIR$/evaluation" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/experiments" isTestSource="false" />
+      <excludeFolder url="file://$MODULE_DIR$/.agents" />
+      <excludeFolder url="file://$MODULE_DIR$/.codex" />
+      <excludeFolder url="file://$MODULE_DIR$/.devcontainer" />
+      <excludeFolder url="file://$MODULE_DIR$/.github" />
+      <excludeFolder url="file://$MODULE_DIR$/.pytest_cache" />
+      <excludeFolder url="file://$MODULE_DIR$/.venv" />
+      <excludeFolder url="file://$MODULE_DIR$/evaluation/venv" />
+      <excludeFolder url="file://$MODULE_DIR$/iprover" />
+      <excludeFolder url="file://$MODULE_DIR$/iprover-gnn-server" />
+      <excludeFolder url="file://$MODULE_DIR$/old" />
+      <excludeFolder url="file://$MODULE_DIR$/Protokolle" />
+      <excludeFolder url="file://$MODULE_DIR$/seven" />
+      <excludeFolder url="file://$MODULE_DIR$/src/TPTP-v9.2.1" />
+      <excludeFolder url="file://$MODULE_DIR$/symbol_meaning_proof_guidance" />
+      <excludeFolder url="file://$MODULE_DIR$/evaluation/.plot-venv" />
+      <excludeFolder url="file://$MODULE_DIR$/experiments/results" />
+    </content>
+    <orderEntry type="jdk" jdkName="~/Desktop/bsc/.venv" jdkType="Python SDK" />
+    <orderEntry type="sourceFolder" forTests="false" />
+    <orderEntry type="module" module-name="embeddings-bench" exported="" />
+  </component>
+  <component name="PyDocumentationSettings">
+    <option name="format" value="NUMPY" />
+    <option name="myDocStringFormat" value="NumPy" />
+  </component>
+  <component name="TestRunnerService">
+    <option name="PROJECT_TEST_RUNNER" value="py.test" />
+  </component>
+</module>

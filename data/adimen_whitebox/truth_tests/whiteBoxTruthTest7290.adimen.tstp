@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest7290, conjecture,
+	(?[ARREST]: 
+		(
+			p__d__instance(ARREST,c__PlacingUnderArrest)
+		)
+	)
+).
+

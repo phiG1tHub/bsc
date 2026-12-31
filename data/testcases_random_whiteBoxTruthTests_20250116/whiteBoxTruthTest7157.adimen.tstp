@@ -1,0 +1,20 @@
+fof( whiteBoxTruthTest7157, conjecture,
+	(?[ONT]: 
+		(
+			(![TAX]: 
+				(
+					(
+						~ (
+							p__d__instance(TAX,c__Taxonomy)
+						)
+					 |
+						~ (
+							p__abstractPart(TAX,ONT)
+						)
+					)
+				)
+			)
+		)
+	)
+).
+

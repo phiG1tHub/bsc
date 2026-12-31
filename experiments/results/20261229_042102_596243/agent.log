@@ -1,0 +1,249 @@
+Listening on 127.0.0.1:12345
+Accepted connection from ('127.0.0.1', 58902)
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 58914)
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 35922)
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000002.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 43620)
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 39618)
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 44104)
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000005.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 51080)
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000006.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 51090)
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000007.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 51106)
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 57650)
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 50846)
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000010.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 50858)
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 53330)
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000012.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 53336)
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000013.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 38662)
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000014.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 38666)
+Connection lost: [Errno 104] Connection reset by peer
+Accepted connection from ('127.0.0.1', 40364)
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 41816)
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 46660)
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 56522)
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 55702)
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 57388)
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 52734)
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000022.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 39664)
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 56976)
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 53402)
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000025.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 53416)
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000026.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 37710)
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000027.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 37726)
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 34600)
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 47262)
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 50760)
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000031.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 56210)
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 50920)
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 47436)
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000034.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 51126)
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 53068)
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 40284)
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 39052)
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 46938)
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 60670)
+Connection lost: [Errno 104] Connection reset by peer
+Accepted connection from ('127.0.0.1', 58816)
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 34714)
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 50762)
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000043.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 50768)
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000044.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 50150)
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000045.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 35918)
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 44744)
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 49088)
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 49880)
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 40738)
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000050.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 45526)
+Connection lost: [Errno 104] Connection reset by peer
+Accepted connection from ('127.0.0.1', 53466)
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000052.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 53470)
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000053.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 53480)
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000054.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 53488)
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000055.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 50926)
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000056.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 50940)
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000057.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 45462)
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000058.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 45468)
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000059.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 45484)
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 50168)
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000061.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 50178)
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000062.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 38212)
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000063.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 38214)
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000064.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 38226)
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000065.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 38234)
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 44376)
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 51694)
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 53254)
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000069.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 48984)
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 60808)
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000071.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 40610)
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000072.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 59148)
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000073.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 59162)
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 45972)
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 40346)
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000076.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 40356)
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000077.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 45216)
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 35244)
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 53796)
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 32802)
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 58702)
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 36896)
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000083.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 36912)
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000084.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 36920)
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000085.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 36930)
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000086.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 36936)
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000087.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 55096)
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000088.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 55110)
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 47056)
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 57340)
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 55144)
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000092.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 55148)
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 55924)
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000094.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 51118)
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 57656)
+SZS: {'tag': 'szs_result_out', 'szs_status': '% SZS status Theorem for 000096.p'}
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 53234)
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 57156)
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 35428)
+End of input; waiting for another connection
+Accepted connection from ('127.0.0.1', 60086)
+End of input; waiting for another connection

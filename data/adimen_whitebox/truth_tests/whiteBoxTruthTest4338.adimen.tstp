@@ -1,0 +1,8 @@
+fof( whiteBoxTruthTest4338, conjecture,
+	(?[X]: 
+		(
+			( X = c__Gas )
+		)
+	)
+).
+
